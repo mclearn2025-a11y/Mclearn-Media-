@@ -84,4 +84,4 @@ function renderSubject(s){const nav=el("a");nav.href="#"+s.id;nav.append(el("b",
 subjects.forEach(renderSubject);
 subjects.forEach((s,idx)=>{const part=el("section");part.append(el("h3","Week "+(idx+1)+": "+s.name));const tasks=["Read all three starter lessons and work through examples.","Answer the six practice questions and review every explanation.","Revisit weaker concepts and write one original example; consult the official study guide."];tasks.forEach((task,j)=>{const key=s.id+"-"+j,row=el("div",undefined,"plan-row"),inp=el("input");inp.type="checkbox";inp.id="plan-"+key;inp.checked=state.plan[key]===true;const words=el("div"),label=el("label",task+" ");label.htmlFor=inp.id;const link=el("a","Open "+s.name);link.href="#"+s.id;words.append(label,link);row.append(inp,words);inp.addEventListener("change",()=>{state.plan[key]=inp.checked;save();update()});part.append(row)});get("plan").append(part)});
 if(!persistent)get("storage-note").textContent="Device storage unavailable; progress is available for this session only.";update();
-</script></body></html>
+</script><script src="access.js" defer></script></body></html>

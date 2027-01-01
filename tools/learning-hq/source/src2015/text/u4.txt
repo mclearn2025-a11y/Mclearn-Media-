@@ -1,0 +1,253 @@
+#U Treatment that works | The kinds of care, safe withdrawal, medicines, therapy and groups, and how to choose and pay for a good program.
+
+#L What treatment is | Match levels of care to needs, and explain what happens in a first visit.
+V Assessment | A full talk about health, use and life, used to plan care.
+V Outpatient | Care that you go to and then go home from.
+V Residential | Care in a place where you live for a time, with staff day and night.
+C:
+When people hear "treatment," they picture a building in the hills where someone goes for 28 days and comes home fixed. Real care is wider than that, and most of it happens while people sleep in their own beds.
+
+It starts with an assessment. Someone asks what you use, how much, how often and when you last used. They ask about your health, your mood, your home, your work, past treatment and what you want. Tell the truth. They cannot keep you safe with half the facts.
+
+Then they match you with a level of care. Outpatient means regular visits for counseling, medicine or both, in person or by video. Intensive outpatient means several hours on several days a week. Residential means that you live there for weeks or months, with staff day and night. Inpatient means a hospital, for people who need doctors close by. People can step up when things get hard, and step down as they get stronger.
+
+Which one is the best? The one that fits. A person with a safe home, a job and a mild problem may do well as an outpatient. A person who drinks heavily and has had seizures may need a hospital first. A person whose whole house uses may need to live somewhere else.
+
+Good care treats the whole person. It looks at mental health, pain, infections, sleep, housing, work, children and the law. It offers medicine when medicine helps. And it lasts. Long-term conditions need long-term care. Many people do best when they stay in some kind of care for months, and keep support for years.
+D:
+You may hear that a person must "want it" for treatment to work. It helps to want it. But the National Institute on Drug Abuse says that treatment does not have to be by choice to work. People who go because of a judge, a boss or a tired wife can do well. Wanting often grows after the fog lifts.
+
+Does it work? Yes, for many people, and not always the first time. It can help them stop or cut down, get healthier, go back to work and rebuild a family. It is not a cure in the way that a cast fixes an arm. It is more like care for asthma: a plan that you keep up and change as you go.
+
+What does a normal week look like in outpatient care? It may be one group on Monday night, a talk with your counselor on Wednesday, a short visit for medicine, and a support meeting on Saturday. You may give a urine sample now and then. In a good program it is used to guide the plan and not to shame you.
+
+There will be a day when you want to walk out. Many people have one. Tell someone before you go. "I want to leave" is a great thing to say in group. If you do leave, come back. A good program will let you in, and a better one will call you first.
+
+What if there is a wait? Ask, "What can I do in the meantime?" A regular doctor may be able to start medicine right away. Some emergency rooms can as well. Support groups meet tonight, and they have no wait. Keep naloxone with you. Call each morning to ask about an opening. People cancel, and the person who calls is often the one who gets the place.
+E:
+Denise thought that she would have to quit her job and leave her kids to "go to rehab." She put it off for three years.
+
+On the phone, a nurse asks some questions. "Do you get sick when you stop? Is home safe? Can you come on Tuesday and Thursday nights?" Denise says, "You mean that I can sleep at home?"
+
+She goes three nights a week for nine weeks, and then once a week. Her sister watches the children. At work they think that she is taking a class. In a way, she is.
+A: Make a small table with four rows: outpatient, intensive outpatient, residential, hospital. For each one, write who it might fit.
+P A friend has a safe home, a job and a drinking problem that is not heavy every day. Which level might an assessment suggest? | Often outpatient care, in person or by video. Only an assessment can say for sure.
+P There is a five-week wait. Name three things to do now. | Samples: ask a regular doctor to start medicine, go to a support group, call each morning about an opening, keep naloxone close.
+Q Which level of care is best? | *The one that fits the person's needs | An assessment helps to choose. || The one that costs the most money per night | Cost is not quality. || The one that is the farthest away from the family | Distance is not treatment. || Always 28 days in a building in the hills | There is no magic number.
+Q Your son will go only because a judge told him to. Can it work? | *Yes, people can do well even so | Wanting it may come later. || No, it works only for those who beg for it | Research says otherwise. || No, judges have no right to send anyone to treatment | Courts can order it. || Yes, but only if he is over the age of forty | Age is not the rule.
+Q Why tell the full truth in an assessment? | *They need it to keep you safe | Withdrawal risk depends on it. || They will give you a prize for the best story there | No. || They already know it all from the internet | They do not. || They must send all of it to your boss by Friday | Your records are protected.
+T:
+Forget the movies for a minute: the white robes, the gates, the 28 days.
+
+Let me show you what treatment looks like on a plain Tuesday night.
+X:
+If you hurt your knee, you might need rest, a brace, therapy or surgery. No one says that surgery is the only real care. You match the care to the knee.
+K Why do so many people think treatment means going away? | A strong answer talks about TV, ads and stories.
+K What could make a person stay on the day that they want to walk out? | A strong answer names a person, a reason or a plan made ahead.
+N Your sister says, "I'll go on Monday," and a bed is open today. What do you say? | *I'll drive you now. What do you need to pack? | Monday is fine, since it is only three more days | If you don't go this minute, then I'm done with you | Let's wait and see how you feel in the morning || A ready moment can pass quickly. Offer to do the next step with her.
+O You made the table | You can explain four levels of care
+R What would you have to work out to get care for yourself?
+W levels of care addiction treatment explained
+S NIDATREAT NIDATX NIAAANAV
+
+#L Safe withdrawal | Explain why medical help matters in withdrawal, and why it is only the first step.
+V Detox | A common word for medical care during withdrawal.
+V Seizure | A burst of wrong signals in the brain that may cause shaking and blackouts.
+V Taper | To lower a medicine slowly, with a prescriber.
+C:
+"I'll just sweat it out." People have died saying this. So let's be clear about who needs medical help and why.
+
+Alcohol. Shakes and sweats can begin within about eight hours of the last drink. For many people it is at its worst between one and three days in. Severe cases can bring seizures, fever, confusion and seeing things. It can kill, and it can be treated. Sedatives such as benzodiazepines carry the same kind of danger, and it may start later and last longer. For both of these, the rule is simple: a doctor first.
+
+Opioids. The person aches, sweats, vomits, cannot sleep and feels desperate. It is rarely deadly by itself in a healthy adult, but losing too much fluid can be dangerous. The greatest risk comes after: tolerance falls, the person uses again and overdoses. That is why experts advise going onto medicine such as buprenorphine or methadone rather than simply going through withdrawal.
+
+Stimulants. The body crashes. There is sleep, hunger and deep sadness. The danger is suicide. Ask about it, stay close and use 988.
+
+Some street drugs now hold sedatives such as medetomidine, and stopping can bring on severe withdrawal, with a racing heart and very high blood pressure. It needs a hospital. So tell the medics everything that you know about what was taken. They need the facts to treat it.
+
+What does medical care do? Staff check your heart, temperature and breathing. They give medicines to prevent seizures, ease pain and sickness and help you sleep. They give fluids and food. It usually takes some days. You should be as comfortable and safe as they can make you.
+D:
+Now the second half, which people skip. Withdrawal care is not treatment for addiction. It clears the substance out of the body. It does not change the cues, the stress, the house, the friends or the pain that was there before. If it stops there, many people are using again within weeks. So before the first day is over, ask, "What is the next step, and is it booked?"
+
+Ask about medicine before you leave. "Can I start buprenorphine here?" "Is there a medicine that could help me to stay away from alcohol?" "Will I go home with naloxone?" If the answer is no, ask who can help you with it this week. Write it down.
+
+If you are helping someone at home while you wait for care, know the 911 signs: a seizure, confusion, fever, seeing or hearing things, chest pain, fainting, vomiting that will not stop, or trouble breathing. Do not give them leftover pills to "take the edge off." Do not give them alcohol unless a medical person tells you to. If a heavy drinker cannot get care today, call a doctor, a nurse line or Poison Help and ask how to keep them safe until they can. If bad shaking starts, call 911.
+
+Pregnancy changes the plan. A pregnant woman who uses opioids should not stop suddenly. It can harm her and the baby, and it raises the risk of an overdose later. The advised care is medicine, buprenorphine or methadone, along with good prenatal care. Telling a doctor is frightening, and it is also how mothers and babies do well. Ask about state laws and your rights before or during the first visit, so that you are not surprised.
+
+And be kind in the hard days. Cool cloths, clean sheets, quiet and somebody in the next room. No big talks about the past. There will be time.
+E:
+Frank has had a pint a day for years. His brother Gil wants to help him quit at the lake cabin. No phone, fresh air and two hours from a town.
+
+Gil calls a nurse line to ask about vitamins. The nurse asks one question: "Has he ever had a seizure?" Gil goes cold. There was one, years ago. "Don't take him to the cabin," she says. "Take him to the hospital. Today is good."
+
+Frank spends four days there. They do go to the lake, in June, with soda and fishing rods. It is a much better trip.
+A: Make a chart with three columns: substance, main danger in withdrawal, what to do. Fill in alcohol, benzodiazepines, opioids and stimulants.
+P A man in alcohol withdrawal is hot, confused and picking at bugs that are not there. What do you do? | Call 911. It is a medical emergency.
+P Someone finishes five days of withdrawal care. What two questions should they ask before they go? | Samples: "What is the next step, and when?" "Can I start medicine now, and can I take naloxone home?"
+Q Which two kinds of withdrawal can cause deadly seizures? | *Alcohol and benzodiazepines | See a doctor before you stop. || Coffee and tea, when a person stops both at once | They can cause a headache. || Cannabis and sugar | These are not often dangerous. || Chocolate and cigarettes, above all in older men | They are not known for this.
+Q Why is detox by itself not enough? | *The causes and cues are still there | The next step is what lasts. || It is not painful enough to teach them a lesson | Pain is not the cure. || It is against the rules in most of the big cities | It is not. || The body gets used to hospitals and wants to stay | That is not the reason.
+Q What is advised for opioid use disorder in pregnancy? | *Medicine and good prenatal care | Do not stop suddenly. || Stop all opioids at once, at home and alone | It can harm her and the baby. || Say nothing to the doctor until after the birth | Care works best early. || Wait, since nothing can be done | A great deal can be done.
+T:
+There is a brave way to get through withdrawal and a dangerous one, and movies always show the dangerous one.
+
+Let me show you the brave one. It has clean sheets and a nurse.
+X:
+You would not pull out your own tooth to show that you are tough. You would want it out safely, and then you would want to know how to keep the others.
+K Where does the idea come from that suffering teaches a lesson? | A strong answer questions it and says what helps instead.
+K What would a good "day after" plan include? | A strong answer names a visit, medicine, people and a safe place.
+N Your friend is on day two without alcohol. He is shaking hard, and he thinks it is 1998. What do you do? | *Call 911 now | Let him rest, and check on him after work | Give him one of your own calming pills with a beer | Argue with him until he knows what year it is || Confusion and bad shaking in alcohol withdrawal are an emergency.
+O You filled in the chart | You know the 911 signs
+R Who would sit in the next room for you?
+W medical detox what to expect alcohol opioids
+S NLMWD FDABENZO CDCMEDET CDCPREG
+
+#L Medicines for recovery | Describe medicines for opioid, alcohol and nicotine problems, and answer "trading one drug for another."
+V Buprenorphine | A medicine that eases craving and withdrawal. Suboxone is one brand that contains it.
+V Methadone | A medicine given through special clinics for opioid use disorder.
+V Naltrexone | A medicine that blocks opioids and can also lower the urge to drink.
+C:
+If a medicine cut deaths from cancer, people would line up for it. We have medicines like that for opioid addiction, and most people who could use them never get them. In 2024, only about 17 in 100 people with an opioid use disorder got one. Let's fix that, one conversation at a time.
+
+For opioids there are three that the FDA has approved. Buprenorphine eases craving and withdrawal, and it has a ceiling that makes an overdose less likely than with other opioids. Doctors can prescribe it in a regular office, and since 2023 they no longer need a special waiver to do so. Methadone also eases craving and withdrawal. For this use, it comes from licensed clinics. Naltrexone blocks opioids. A person must be fully off opioids before they start it.
+
+Studies show that treatment with buprenorphine or methadone lowers the risk of dying from an overdose. The same has not been shown for naltrexone, though it helps some people to stay away from opioids.
+
+For alcohol there are also three that the FDA has approved: naltrexone, acamprosate and disulfiram. The first two can lower the urge to drink or help a person to stay stopped. The third makes you very sick if you drink, so it suits only some people. A regular doctor can prescribe them.
+
+For nicotine there are patches, gum, lozenges and prescription medicines. For stimulants and cannabis, no medicine has been approved yet. Talk therapy and rewards are the main tools.
+
+Which one is right? That is between a person and a prescriber. It depends on health, other medicines, pregnancy and daily life. This lesson will not tell you what to take or how much. It will help you ask.
+D:
+"Isn't that just trading one drug for another?" You will hear this from kind people. Here is a fair answer. Addiction is not the same as taking a medicine every day. Addiction is craving, losing control and wrecking your life. A person on a steady dose of medicine goes to work, picks up the kids, pays the bills and is not high. We do not tell a person with diabetes that insulin is a crutch.
+
+"When can they get off it?" Maybe someday, maybe never. There is no set date. Stopping too soon raises the risk of using again and of dying. It should be a slow choice made with the doctor, and not a goal set by a brother-in-law. If a program, a sober house or a group tells you that you must quit your prescribed medicine to belong, ask questions. You may have rights, and you can find a place that will welcome you.
+
+Be honest about the downsides. These medicines have side effects. They can be dangerous with alcohol or sedatives. Methadone takes more visits, mostly at the start. Medicines must be locked up, because even one dose can kill a child. Some people feel judged at the pharmacy. None of this is a reason not to ask. It is a reason to ask well.
+
+Good questions: "Which of these might fit me? How do I start, and will I have to be in withdrawal first? What are the side effects? What should I never mix it with? What if I miss a dose? What if I use? How long do people stay on it? What does it cost?"
+
+If the first doctor says, "I don't do that," say, "Who does?" FindTreatment.gov and the SAMHSA helpline, 1-800-662-4357, can tell you who offers it near you. Video visits can help if you live far from a clinic.
+E:
+Before he walks into his first meeting, Terrell's hands are in his pockets, around a small box. He has been on buprenorphine for eight weeks. He has slept. He has a job. He has not used.
+
+A man says, "You're not really in recovery if you're on that stuff." Terrell's face burns. He almost leaves. An older woman moves her purse off the chair beside her. "Sit here, baby. My son didn't take it. I wish to God he had."
+
+He sits. Later he finds another group, one where three other people have the same box in their pockets.
+A: Write a two-sentence answer to "You're just trading one drug for another." Say it out loud until it sounds like you.
+P Which two medicines have been shown to lower the risk of overdose death? | Buprenorphine and methadone.
+P Your regular doctor does not offer these medicines. What can you do? | Ask who does, search FindTreatment.gov, call 1-800-662-4357, or ask about video visits.
+Q What do buprenorphine and methadone do? | *Ease craving and lower the risk of death | They are treatment, not a swap. || Make a person high all day so that they will stay home | A steady dose does not do that. || Cure addiction in a single week for every patient | Nothing does that. || Put a person to sleep during withdrawal and no more | That is not what they do.
+Q What has to happen before a person starts naltrexone for opioids? | *They must be fully off opioids | It can bring on sudden, severe withdrawal. || They must take a large dose of opioids that same day | That is dangerous. || They must quit their job and move to a new town | No. || They must have been sober from everything for ten years | That is not the rule.
+Q Who should decide when to stop a recovery medicine? | *The person and their prescriber, over time | Stopping too soon raises the risk. || The person's brother-in-law, at the next cookout | He means well, but no. || A stranger on the internet with a very strong opinion | No. || The landlord of the building they live in | It is not the landlord's choice.
+T:
+There is a box in some people's pockets that they are ashamed of. And it is the thing that is keeping them alive.
+
+Let's take away the shame, and keep the facts.
+X:
+If you wear a life jacket for a year while you learn to swim, no one says that you are addicted to the jacket. And some waters are rough enough that you keep it on.
+K How would you explain the difference between a medicine and an addiction? | A strong answer compares control, harm and daily life.
+K Why do so few people get these medicines? | A strong answer names shame, lack of doctors, cost or not knowing.
+N Your nephew is doing well on methadone. Your mother says, "He needs to get off that." What do you say? | *It's keeping him alive, and that's for him and his doctor | You're right. I'll tell him to stop it this weekend | It's none of your business, and it never was | I'll hide it from him, and we'll see how he does || It backs him up and it is true. Stopping early can be deadly.
+O You have your two-sentence answer | You wrote three questions for a doctor
+R What medicine, if any, have you felt ashamed to take?
+W medications for opioid use disorder explained
+S NIDAMOUD CDCMOUD NSDUH24 NLMAUDTX
+
+#L Therapy, rewards and support groups | Compare talk therapies, rewards and support groups, and find one to try.
+V Motivational interviewing | A style of talk that helps a person find their own reasons to change.
+V Support group | People with the same problem who help each other.
+V Sponsor | In a 12-step group, a person in longer recovery who guides a newer one.
+C:
+Medicine quiets the noise. Then there is a life to build. This is where talk, skills and people come in.
+
+Here are the main kinds of therapy with good support behind them. Cognitive behavioral therapy helps you spot the thoughts and places that lead to use, and practice new moves. Motivational interviewing does not push. It helps you hear your own reasons. Contingency management gives small rewards for healthy steps, and it has the best results for stimulants. Family and couples therapy change how a home works. For trauma, there are safe treatments that can be done along with care for addiction.
+
+Then there are support groups. They are free, they are in nearly every town and online, and they meet at six in the morning and ten at night. Alcoholics Anonymous and Narcotics Anonymous use 12 steps, meetings and sponsors, and talk about a higher power, which members understand in many ways. SMART Recovery teaches skills and has no spiritual part. There are others for women, for veterans, for people of certain faiths and for families.
+
+Do they work? For alcohol, a large review in 2020 found that programs that link people to AA did as well as, or better than, other proven treatments at helping people stay sober. For other groups and other drugs there is less research, but many people say that it saved them. Support groups are not a replacement for medicine or for medical care. They go well with both.
+
+The best one is the one that you will go back to. Try a few. Meetings differ as much as churches or gyms do. If the first one is not for you, you did not fail at it. Try another on another night.
+D:
+What is a first meeting like? You walk in. Someone says hello. You can sit in the back and say nothing. If they go around the room, say, "I'm just listening tonight." People tell stories. Some are sad, and there is often a lot of laughing. Someone may hand you a list of phone numbers. That list is gold. Use one before you need it.
+
+Stay safe there, too. Groups are open to all, so use good sense. Meet new people in public. You owe no one money, sex or your secrets. The older advice is to choose a sponsor whom you could not fall in love with. If someone makes you feel unsafe, tell a group leader and go elsewhere. If anyone tells you to stop medicine that your doctor prescribed, thank them for their opinion, and do not do it.
+
+Peer support specialists are another kind of help. They are people in recovery who have been trained and are often paid to walk with others. They can go with you to court or a clinic, help with forms and answer a text at a bad hour. Studies show that they can help people stay in care and need fewer days in the hospital. Ask a program, "Do you have peers on staff?"
+
+For teens, look for groups made for their age. For people who are deaf, for people who speak another language and for people with a disability, ask about access. You have a right to ask.
+
+And what about faith? For many people it is the center of their recovery. For others, religion is tied to an old hurt. Both are true in the same room. Good helpers ask, "Is faith something that helps you?" and then listen to the answer. A prayer and a prescription can go in the same week.
+E:
+Omar sits in the parking lot for two meetings in a row. He watches people go in. On the third night, a man knocks on his window. "First time's the worst. I'll walk in with you."
+
+He hates it. Too much talk about God. He tells his counselor, "It's not for me." "Fine," she says. "There's one on Thursdays with worksheets."
+
+Worksheets! He is an accountant. He goes back each Thursday for a year. But he still calls the man from the parking lot, every Sunday.
+A: Find two support groups you could visit or send a friend to: one in person and one online. Write down the day, time and place.
+P Your friend went to one meeting and hated it. What could you say? | Sample: "That one wasn't for you. There are other kinds. Want to try a different one on Thursday? I'll ride along."
+P Match the need: "I use when I'm alone at night." Name two kinds of help. | Samples: cognitive behavioral therapy to plan for nights, an online meeting, a peer or sponsor to call.
+Q What does motivational interviewing do? | *Helps people find their own reasons | Those last longer than yours. || Interviews the person for a job at the treatment center | It is a style of counseling. || Shouts at people until they feel ready to change | It does not push. || Gives a medicine by video | It is talk, not medicine.
+Q What did the 2020 review find about AA and programs that link to it? | *They did as well as, or better than, other treatments for staying sober | This was for alcohol. || They cure every kind of addiction in ninety days | That was not found. || They work only for people over sixty who go to church | That was not found. || They do harm to nearly all of those who go | That was not found.
+Q A group member tells you to stop your prescribed medicine. What should you do? | *Keep taking it, and talk with your doctor | It is a medical choice. || Stop it that night, since he has been sober for years | It could be dangerous. || Give the rest of it to him, so that he can throw it out | Never share medicine. || Argue with him until the meeting has to end early | You can just move on.
+T:
+Somewhere near you tonight, in a church basement or on a screen, there are people laughing about the worst day of their lives.
+
+You would be welcome there. Let me tell you what it is like, so that the door is not so heavy.
+X:
+Some people learn to cook from a book, some from a class and some at their aunt's elbow. Nobody argues about whether the soup is real.
+K What would make a first meeting easier for you? | A strong answer names a small step, such as going with a friend.
+K How can a person use faith and medicine together? | A strong answer respects both.
+N A man at your first meeting offers you a ride home, and you feel uneasy. What do you say? | *No, thanks. I have a ride. See you next week | Yes, since it would be rude to say no to him | Tell him that you know what he is really after | Leave, and never go to any other group again || Trust your gut, stay polite and keep the good part of the night.
+O You found two groups | You can describe three kinds of therapy
+R Who has walked in with you when a door was heavy?
+W what happens at a first recovery meeting
+S COCHRANE SAMHSAPEER NIAAANAV
+
+#L Choosing a good program and paying for it | Check a program with five questions, spot bad ones, and find ways to pay.
+V License | Official permission from the state to provide care.
+V Evidence-based | Shown by good research to work.
+V Body brokering | Paying someone to send patients to a program. It is often illegal.
+C:
+You would not hire a roofer who would not show you his license. Use the same sense here. Most programs are run by caring people. Some are not very good, and a few are crooked.
+
+Ask five questions. One: "Are you licensed by the state, and is the program accredited?" Two: "Do you offer medicines for opioid and alcohol problems, here or through a partner?" If they say, "We don't believe in that," look further. Three: "What treatment do you use, and how will you fit it to me?" Four: "How do you work with my family, if I want that?" Five: "What happens after I finish?" These come close to what federal health agencies tell people to ask.
+
+Watch for red flags. They promise a cure or a success rate of 90 percent. They offer you free flights, free rent or cash to come. They push you to sign today. They will not tell you the price. They answer the phone as "a helpline" but will not say who they are. They tell you to drop your insurance or buy a new plan. They tell you to stop prescribed medicine with no doctor involved. They cut off all contact with family and give no medical reason.
+
+Ads at the top of a web search are paid for. Start in a place that does not sell anything. FindTreatment.gov is run by the federal government. You can search by ZIP code, by kind of care, and by how you will pay. The SAMHSA helpline, 1-800-662-4357, is open day and night, in English and Spanish, and you can text your ZIP code to 435748. In Mississippi, the Department of Mental Health helpline is 1-877-210-8513, at any hour. It can tell you about programs that the state has certified.
+D:
+Now the money. Do not let it stop you before you ask. If you have insurance, call the number on your card. "What does my plan cover for substance use treatment? Which programs are in network? Do I need approval first?" By federal law, most plans that cover it must treat it much like other medical care. If you are turned down, ask for the reason in writing, and appeal.
+
+Medicaid covers treatment in every state, though what it covers differs. Medicare covers many services. Veterans can call their local VA. Members of many tribes can ask their tribal or Indian Health Service clinic. Every state gets federal money for people who cannot pay. Ask, "Do you have state-funded places? Do you have a sliding scale?" Community health centers set their fees by income. Pregnant women and people who inject drugs often go to the front of the line.
+
+Keep the job, if you can. Many workers can take unpaid leave for treatment under the Family and Medical Leave Act. Ask the assistance program for help with the forms. Call legal aid about a landlord, court dates or child custody.
+
+Make a one-page folder before you call: your name and birth date, insurance card, list of medicines, substances used and when you last used, health conditions, the name of one support person and questions. Keep it by the phone. People who are ill should not have to be good at paperwork. If you are the helper, do this part.
+
+Once the person is in, keep checking. Is it clean? Are staff respectful? Is there a plan with their name on it? Is the plan changing? You may complain to the program, the state licensing office or the insurance company. In Mississippi, the same state helpline takes complaints. Good programs want to know.
+E:
+The voice on the phone is warm. "We can fly you to the beach tonight. It's all free. Just give me your insurance number." Pam has been up with her son for two nights. She has the card in her hand.
+
+On the fridge is her list of five questions. "Are you licensed, and in what state?" she asks. "Ma'am, do you want to save your son's life or not?"
+
+She hangs up, shaking. Then she opens FindTreatment.gov. The clinic is eleven miles away. It has no beach. It has a nurse who says, "Yes, we're licensed. Here's the number, so you can check. Can he come at nine?"
+A: Look up one program on FindTreatment.gov. Write the answers to the five questions, or the questions that you would still need to ask by phone.
+P Name three red flags in a program. | Samples: promises a cure, free flights or cash, pressure to sign today, will not give a price, tells you to stop your medicine.
+P You have no insurance. Where could you start? | Samples: SAMHSA helpline, FindTreatment.gov, a community health center, state-funded places, Medicaid, or in Mississippi 1-877-210-8513.
+Q Which answer should worry you? | *"We promise a 90 percent cure rate." | No honest program can promise that. || "Yes, we have a state license. Here is the number." | It is a good sign. || "We can start medicine on your first day." | It is a good sign. || "Let's talk about what you will need after you finish here." | It is a good sign.
+Q Where is a good place to begin a search? | *FindTreatment.gov | It is run by the federal government. || The first ad that pops up with a picture of a beach | Ads are paid for. || A stranger who offers you cash if you will go to his center | It may be a crime. || A number on a sign that someone taped to a light pole | You do not know who it is.
+Q What does federal law say about most insurance plans that cover addiction care? | *They must treat it much like other care | This is called parity. || They may refuse to cover it as a punishment for using | They may not. || They have to pay for a trip to a center near the ocean | No. || They must cover it only after three overdoses | There is no such rule.
+T:
+At two in the morning, a scared parent will give their card number to anyone with a kind voice. Some people know that, and they are waiting by the phone.
+
+So let's write five questions and put them on your fridge tonight.
+X:
+When your roof is leaking, the man who knocks and says, "Cash, right now, and I'll fix it forever" is not the one you hire. You ask for a license and call the last person he worked for.
+K Why do bad programs push so hard for a quick yes? | A strong answer says that questions would show what they are.
+K Which part of the search could you take over for someone who is ill? | A strong answer names forms, calls, rides or child care.
+N A program is licensed and close by, but says, "We don't allow buprenorphine." Your brother takes it and is doing well. What do you do? | *Look for one that supports his medicine | Tell him to stop it, so that he can get a place there | Hide it in his bag, and hope that no one will look | Sign him up, and let him sort it out with the staff || The medicine lowers his risk of dying. A good program will work with it.
+O The five questions are on your fridge | You looked up one real program
+R Who do you call when you need to know if something is honest?
+W how to choose a good addiction treatment program
+S FINDTX SAMHSA MSDMH DOLMH

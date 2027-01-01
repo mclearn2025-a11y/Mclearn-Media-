@@ -1,0 +1,2946 @@
+[
+  {
+    "id": "aut-001",
+    "title": "Autism: spectrum, identity and diversity",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 35,
+    "objective": "Explain autism as a developmental disability and distinguish personal profiles from stereotypes.",
+    "reading": [
+      "Autism is a developmental disability related to differences in the way the brain develops. It can affect communication, interaction, sensory experience, attention, learning and daily life. It is not an infection or a sign of bad parenting. Autistic children grow into autistic adults; their skills, environments and support needs change with time. Neurodiversity refers to natural differences in how people think, learn and experience the world.",
+      "The word spectrum does not mean a straight line from “a little autistic” to “very autistic.” Imagine a profile with multiple dimensions: sensory comfort, expression, comprehension, motor planning, flexible planning and daily living. Two people with the same diagnosis can be quite different. One may speak fluently while struggling to organize a meal; another may use a communication device and excel at navigating the city. A person can need intensive support and still have interests, opinions and abilities.",
+      "Ask what terms a person prefers. Many prefer autistic person, while others prefer person with autism. Avoid treating a diagnosis as their only identity. Focus on actual access needs instead of making assumptions based on a label, appearance or eye contact. A diagnosis requires qualified assessment, not a checklist in this learning course.",
+      "For example, imagine a community art class with Mina, who talks readily and needs low lighting, and Omar, who types his responses and benefits from clear instructions. Both are members of the class, neither needs to perform autism in a stereotyped way. Offer flexible supports to each and judge learning by the agreed task rather than performance of social conventions.",
+      "Instructor demonstration: Place five labeled index cards on the table: communication, sensory comfort, planning, social interaction, and daily living. Create two fictional profiles using the cards. For Malik, write that he uses detailed spoken language, prefers a quiet workspace, finds multi-step instructions difficult, enjoys one-on-one conversations, and needs help planning meals. For Rina, write that she types on her own device, enjoys bright artwork, understands a printed plan, prefers familiar peers, and needs help navigating unexpected bus changes. Do not assign numeric rankings or a single severity score. Ask the class which adjustment might help Malik complete a project: a written sequence of steps or a demand to speak more fluently? The sequence fits the actual barrier. Which adjustment might help Rina board the bus: an accessible route plan with a contingency for delay, or a demand that she maintain eye contact while listening? Again, the route plan is relevant. Both could also need other accommodations not shown. Learn the distinction between observed performance, a person's reported experience, environmental demands and assumptions. An observation is a concrete description such as 'Rina used a typed answer'; an assumption is an interpretation such as 'Rina cannot understand.' Replace assumptions with questions. As independent practice, invent a fictional community activity, identify one task and list two ways someone might participate. Explain how both meet the same goal. The instructor checks that each way preserves communication access and does not require a particular social appearance. Anyone with personal questions about autism can seek a qualified clinician, school evaluation team or experienced disability support organization; receiving education here does not require disclosure."
+    ],
+    "visual": [
+      {
+        "label": "One spectrum, many profiles",
+        "text": "Communication, sensory comfort, motor planning, organization and interests each vary."
+      },
+      {
+        "label": "From label to action",
+        "text": "Ask → listen → identify barrier → offer choice → check whether access improved."
+      },
+      {
+        "label": "Revisit the profile",
+        "text": "When the setting changes, redraw the support map with the person rather than relying on yesterday’s assumptions."
+      }
+    ],
+    "practice": {
+      "scenario": "Two autism-labeled classmates need different supports. Mina wants less noise, Omar wants more typing time.",
+      "prompt": "How should their instructor respond?",
+      "choices": [
+        "Offer individual supports and ask what helps.",
+        "Require both to use spoken responses.",
+        "Give both the same quiet-room schedule.",
+        "Rank their autism by speaking skill."
+      ],
+      "answer": 0,
+      "feedback": [
+        "Correct: the same label does not predict identical needs.",
+        "A spoken requirement can block genuine participation.",
+        "One common support might not address typing access.",
+        "Speech is not a proxy for a whole person."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What best describes autism?",
+        "choices": [
+          "A varied, lifelong developmental disability.",
+          "A short-lived reaction to stressful events",
+          "A personality trait chosen in childhood",
+          "A learning preference shared identically"
+        ],
+        "answer": 0,
+        "steps": [
+          "Start with development.",
+          "Separate identity from choice.",
+          "Remember that profiles differ."
+        ],
+        "visual": "Development → individual profile → support",
+        "tutor": "Look for the option explaining lifelong diversity.",
+        "feedback": [
+          "Correct: autism is developmental and profiles vary.",
+          "Stress is distinct from autism.",
+          "Autism is not chosen.",
+          "People on the spectrum are diverse."
+        ]
+      },
+      {
+        "prompt": "Two people share a diagnosis but use different learning tools. What follows?",
+        "choices": [
+          "Their assessments must be incorrect.",
+          "Match support to individual needs.",
+          "They should swap tools to be fair.",
+          "One person needs no further support."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify the barrier.",
+          "Ask about each preference.",
+          "Choose equitable supports."
+        ],
+        "visual": "Same label → distinct barriers → distinct access",
+        "tutor": "Fairness can require different tools.",
+        "feedback": [
+          "Different presentations do not invalidate diagnosis.",
+          "Correct: supports are individualized.",
+          "Identical access is not always equitable.",
+          "A tool choice does not establish total needs."
+        ]
+      },
+      {
+        "prompt": "A student uses little speech and accurately completes puzzles. What should staff infer?",
+        "choices": [
+          "Little speech reliably measures comprehension.",
+          "A verbal test is the only fair assessment.",
+          "Speech alone cannot establish overall ability.",
+          "Puzzle skill proves no communication support is needed."
+        ],
+        "answer": 2,
+        "steps": [
+          "Notice demonstrated skill.",
+          "Separate expression from comprehension.",
+          "Offer a reliable response format."
+        ],
+        "visual": "Expression ≠ intelligence",
+        "tutor": "Consider what the assessment is actually measuring.",
+        "feedback": [
+          "Speech may be physically difficult.",
+          "Alternative response methods can be accessible.",
+          "Correct: speech and understanding are distinct.",
+          "Strength in one area does not erase other needs."
+        ]
+      },
+      {
+        "prompt": "An adult requests identity-first language. What is the appropriate choice?",
+        "choices": [
+          "Avoid referring to autism at all.",
+          "Always insist on person-first wording.",
+          "Use the wording chosen by coworkers.",
+          "Respect their requested identity wording."
+        ],
+        "answer": 3,
+        "steps": [
+          "Ask about preference.",
+          "Respect the answer.",
+          "Avoid imposing a universal rule."
+        ],
+        "visual": "Ask → listen → respect",
+        "tutor": "The individual is the best source of their preference.",
+        "feedback": [
+          "Silence can prevent necessary discussion.",
+          "People differ in preferred language.",
+          "Others should not choose their identity.",
+          "Correct: the person’s preference matters."
+        ]
+      },
+      {
+        "prompt": "A friend asks whether a short online quiz proves autism. What is the best reply?",
+        "choices": [
+          "Diagnosis needs a qualified assessment.",
+          "One answer pattern proves autism.",
+          "A friend can confirm it by observation.",
+          "Any sensory sensitivity confirms autism."
+        ],
+        "answer": 0,
+        "steps": [
+          "Recognize limits of education.",
+          "Avoid diagnostic shortcuts.",
+          "Suggest professional assessment if desired."
+        ],
+        "visual": "Concern → qualified evaluation → support",
+        "tutor": "The class teaches literacy, not diagnosis.",
+        "feedback": [
+          "Correct: diagnosis involves professional evaluation.",
+          "A few quiz answers are not clinical evidence.",
+          "Observation alone cannot confirm diagnosis.",
+          "Sensory differences can have many explanations."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC — About Autism Spectrum Disorder",
+        "url": "https://www.cdc.gov/autism/about/"
+      },
+      {
+        "title": "NIMH — Autism spectrum disorder",
+        "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — About autism",
+        "url": "https://autisticadvocacy.org/about-asan/about-autism/"
+      }
+    ]
+  },
+  {
+    "id": "aut-002",
+    "title": "Strengths, support needs and respectful goals",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 35,
+    "objective": "Build an individual support profile without equating ability, independence or speech.",
+    "reading": [
+      "Strengths may include creativity, sustained interests, precision, unusual problem-solving or a strong memory, but none is required for autism. Support needs can be subtle or substantial. A strengths-based approach invites the person to identify valued activities, while being honest about barriers. Never demand a “special talent” as the price of acceptance.",
+      "Support needs can fluctuate with sleep, pain, environment, demands and unfamiliar situations. Someone who independently shops on a quiet morning may need assistance in a crowded store that evening. Good support anticipates variability without punishing it. A communication or daily living difficulty is not a failure of character.",
+      "Choose goals around participation and quality of life. For a student who wants to join a science club, a worthwhile goal could be access to experiments with a reliable communication method and comfortable seating. A goal to appear indistinguishable from peers, such as suppressing harmless movement, may not improve the student’s life. A support plan can identify a valued activity, a barrier, a chosen adjustment and a check-in date.",
+      "Try a fictional planning exercise: list a person’s preferred activity and one demonstrated skill, ask what blocks participation, agree on a specific adjustment and decide how the person will communicate satisfaction or discomfort. Evaluate outcomes through the person’s experience, not the helper’s convenience.",
+      "Instructor demonstration: Use a four-column fictional support table, with the headings valued activity, current barrier, chosen support, and review evidence. Fill a row for Devon, who wants to complete a photography project but becomes overwhelmed when a partner changes the schedule verbally. The goal is selecting and editing five photographs. Possible supports are a printed sequence, a shared written update channel and a short break when a change occurs. Ask Devon in the scenario which option they prefer and test it; document the actual choice rather than assuming. One week later, Devon completes five photographs but reports exhausting themselves by concealing confusion. This is incomplete success: task completion matters but so does how sustainable and accessible it is. A better trial might add a clear way to ask for clarification or request that changes be written in advance. Notice that accommodation use is not evidence of lowered expectations. Another fictional participant, Kai, prefers a partner who reads steps aloud and helps prepare equipment. Both use support to reach meaningful goals; neither should be compared on the amount of assistance used. Invite learners to select a third fictional activity (e.g., cooking, volunteering or studying) and complete the table aloud, in writing or with symbols. Then ask them to change one detail, such as a noisy room, and revise the plan. The instructor checks three things: the adjustment targets a real barrier, the person can accept or refuse it, and the review outcome measures participation and comfort. If a difficulty persists or raises health and safety questions, a qualified professional can help develop accessible supports while retaining the person's priorities."
+    ],
+    "visual": [
+      {
+        "label": "Support profile",
+        "text": "Strengths | preferences | barriers | support now | how to review"
+      },
+      {
+        "label": "Quality-of-life loop",
+        "text": "Chosen goal → access adjustment → participation → feedback → refine"
+      },
+      {
+        "label": "Check sustainable access",
+        "text": "Review comfort, meaningful participation and effort after trying the chosen adjustment."
+      }
+    ],
+    "practice": {
+      "scenario": "Lee enjoys woodworking but the noisy workshop disrupts his concentration.",
+      "prompt": "Choose an appropriate support goal.",
+      "choices": [
+        "Require him to hide discomfort during class.",
+        "Ask about hearing protection and quieter sessions.",
+        "Remove him from woodworking permanently.",
+        "Judge his skill by group conversation."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Concealing discomfort is not improved access.",
+        "Correct: preserve the valued activity while addressing the barrier.",
+        "Permanent exclusion removes opportunity.",
+        "Conversation is not the woodworking skill."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which goal most directly supports quality of life?",
+        "choices": [
+          "Eliminate unusual harmless hand movements.",
+          "Join a chosen art group with needed support.",
+          "Complete every task without any assistance.",
+          "Look exactly like other art group attendees."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify what the person values.",
+          "Identify access barriers.",
+          "Measure participation, not conformity."
+        ],
+        "visual": "Goal → access → participation",
+        "tutor": "A goal should benefit the person, not just the observer.",
+        "feedback": [
+          "Harmless movements need not be suppressed.",
+          "Correct: participation in a personally valued activity is measurable.",
+          "Independence is not the only meaningful outcome.",
+          "Appearance is not the goal."
+        ]
+      },
+      {
+        "prompt": "A learner needs more help on a crowded day than yesterday. What is the best inference?",
+        "choices": [
+          "The same fixed support is always sufficient.",
+          "The learner is purposely becoming dependent.",
+          "Support needs may vary with circumstances.",
+          "Prior independence invalidates the request."
+        ],
+        "answer": 2,
+        "steps": [
+          "Compare context and demands.",
+          "Ask about present needs.",
+          "Adjust the support respectfully."
+        ],
+        "visual": "Context changes → support changes",
+        "tutor": "Distinguish a change in demands from a change in character.",
+        "feedback": [
+          "A fixed plan may miss changing barriers.",
+          "Intent cannot be inferred from variation.",
+          "Correct: needs can shift with demands.",
+          "Past performance does not determine current access."
+        ]
+      },
+      {
+        "prompt": "What is a strengths-based profile?",
+        "choices": [
+          "A list of only outstanding skills.",
+          "A ranking of independence among peers.",
+          "A prediction of success based on diagnosis.",
+          "Preferences, skills and access barriers."
+        ],
+        "answer": 3,
+        "steps": [
+          "Include a valued interest.",
+          "Describe actual barriers.",
+          "Review chosen supports."
+        ],
+        "visual": "Interest + skill + access",
+        "tutor": "Avoid profiles that erase difficulty or erase strengths.",
+        "feedback": [
+          "Exceptional talents are not required.",
+          "Ranking does not reveal individual needs.",
+          "Diagnosis alone cannot predict success.",
+          "Correct: a useful profile includes barriers and strengths."
+        ]
+      },
+      {
+        "prompt": "Which evidence would best evaluate a quieter workshop trial?",
+        "choices": [
+          "Comfort and participation improve.",
+          "Other participants no longer notice differences.",
+          "Staff record fewer requests for assistance.",
+          "The learner conceals signs of distress."
+        ],
+        "answer": 0,
+        "steps": [
+          "Use the agreed goal.",
+          "Ask how the person experienced it.",
+          "Compare access and task participation."
+        ],
+        "visual": "Trial → feedback → revise",
+        "tutor": "Listen to the person and observe meaningful outcomes.",
+        "feedback": [
+          "Correct: quality and access are the outcomes.",
+          "Not being noticed does not show benefit.",
+          "Fewer requests may mean access is harder.",
+          "Concealment may hide difficulty."
+        ]
+      },
+      {
+        "prompt": "A worker requests help with scheduling but excels at design. What should a supervisor do?",
+        "choices": [
+          "Decline help because design performance is strong.",
+          "Support scheduling and value design skills.",
+          "Require the worker to prove difficulties publicly.",
+          "Replace all design duties with easier work."
+        ],
+        "answer": 1,
+        "steps": [
+          "Distinguish task demands.",
+          "Retain valued responsibilities.",
+          "Agree on useful assistance."
+        ],
+        "visual": "Strength + barrier → targeted support",
+        "tutor": "Think about helping the task, not labeling the person.",
+        "feedback": [
+          "Strength does not erase other support needs.",
+          "Correct: support the barrier without removing meaningful work.",
+          "Public disclosure can violate dignity.",
+          "Unneeded reassignment can restrict opportunity."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Autistic Self Advocacy Network — About autism",
+        "url": "https://autisticadvocacy.org/about-asan/about-autism/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Self-determination",
+        "url": "https://autisticadvocacy.org/self-determination/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      },
+      {
+        "title": "NIMH — Autism spectrum disorder",
+        "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+      }
+    ]
+  },
+  {
+    "id": "aut-003",
+    "title": "Sensory environments and practical accommodations",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Identify sensory barriers and propose consensual, context-specific environmental adjustments.",
+    "reading": [
+      "Sensory experiences can involve hearing, sight, smell, touch, taste, movement, body position and internal bodily sensations. One person may seek strong movement to feel organized, another may feel pain from fluorescent lights, and a third may have both preferences depending on context. A sensory response is real even when other people are comfortable.",
+      "When a learner seems distracted, investigate the environment with them before making a judgment. Consider the teacher’s voice plus nearby chatter, light flicker, food smells, crowded movement and scratchy clothing. Ask whether moving seats, reducing noise, adjusting lighting, wearing comfortable clothing or using a chosen sensory tool helps. Let the person decline an option and change their mind.",
+      "Harmless stimming such as rocking or using a fidget may serve regulation, expression or enjoyment. Do not require a person to stop simply because others notice. If an action is harmful or distressing, seek a safer alternative with the person and qualified support as needed, rather than applying punishment. Avoid introducing equipment that changes safety awareness without considering the setting.",
+      "Design an accessible room: keep an uncluttered route out, identify an optional quiet area, provide written steps, make the sound level predictable and allow appropriate personal sensory aids. A quiet room must be freely chosen, not a place where someone is locked in or sent as punishment. Trial one change at a time, check the result with the person, then adjust.",
+      "Instructor demonstration: Sketch a room with an entry, tables, projector and quiet corner. Mark likely sound sources: the door, projector fan and group conversations. Mark light sources, possible crowding spots and the route to the exit. Ask fictional learner Morgan to choose between three seats, a quiet space, or staying with their original group. Morgan selects a seat away from the door and asks for instructions in writing. The teacher tries those changes and checks whether the learner can follow the activity with less effort. If the seat helps but glare from the projector remains difficult, offer another adjustment rather than treating the first trial as final. Use the vocabulary hyperreactivity (strong response to certain input), hyporeactivity (less noticeable response), and sensory seeking (wanting particular input) as descriptive concepts, not a diagnosis. A person may experience different responses to sound, light or touch, and an observer may not notice their discomfort. A safe accommodation is not simply the most intense form of sensory input; equipment such as headphones must allow the person to respond to necessary safety signals in a specific environment. An optional quiet space should be open and easy to leave, with a clear way to ask for help. It can coexist with opportunities for social participation. For independent work, select a fictional library, supermarket or workshop and produce an access map with at least two voluntary changes. Explain the barrier addressed by each change, who will decide if it helps, and how someone can communicate a new preference. A clinician or occupational therapist may help assess significant sensory or functional barriers, and new pain or unusual symptoms deserve appropriate healthcare evaluation rather than assumptions."
+    ],
+    "visual": [
+      {
+        "label": "Sensory map",
+        "text": "Noise | lighting | touch | movement | crowding | internal comfort"
+      },
+      {
+        "label": "Access audit",
+        "text": "Identify barrier → offer choices → trial voluntarily → measure comfort → revise"
+      },
+      {
+        "label": "Test the environment",
+        "text": "Invite the user to compare two safe settings and say which sensory adjustments they want to keep."
+      }
+    ],
+    "practice": {
+      "scenario": "At lunch a student covers their ears when chairs scrape and music starts.",
+      "prompt": "What is the best first adjustment?",
+      "choices": [
+        "Require them to stay until the room empties.",
+        "Increase volume so they adapt faster.",
+        "Offer a quieter seat or optional break.",
+        "Take away their preferred ear protection."
+      ],
+      "answer": 2,
+      "feedback": [
+        "Forcing exposure disregards comfort.",
+        "Extra intensity may increase distress.",
+        "Correct: reduce likely overload and offer choice.",
+        "Removing an access tool blocks regulation."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "A student avoids a bright screen but enjoys movement. What is the best interpretation?",
+        "choices": [
+          "All sensory input must be avoided.",
+          "Movement proves screen discomfort is not real.",
+          "Different senses can need different input.",
+          "Every autistic student needs the same settings."
+        ],
+        "answer": 2,
+        "steps": [
+          "Separate input types.",
+          "Ask about discomfort.",
+          "Choose a matched adjustment."
+        ],
+        "visual": "Light preference ≠ movement preference",
+        "tutor": "Do not turn a sensory preference into a universal rule.",
+        "feedback": [
+          "Some input may be helpful.",
+          "Preferences do not cancel each other.",
+          "Correct: sensory profiles can be mixed.",
+          "Individual assessment is needed."
+        ]
+      },
+      {
+        "prompt": "Which quiet-area design respects autonomy?",
+        "choices": [
+          "Locked room used after unwanted behavior.",
+          "Restricted room with mandatory time limits.",
+          "Space only offered after perfect participation.",
+          "Accessible space with voluntary entry and exit."
+        ],
+        "answer": 3,
+        "steps": [
+          "Check the route.",
+          "Check freedom to leave.",
+          "Keep access voluntary."
+        ],
+        "visual": "Optional quiet area ↔ main room",
+        "tutor": "A sensory break is not a punishment.",
+        "feedback": [
+          "Isolation is not an accommodation.",
+          "Arbitrary limits may block recovery.",
+          "Access should not be a reward for conformity.",
+          "Correct: a regulation space is an access option."
+        ]
+      },
+      {
+        "prompt": "A person rocks while listening and says it helps. What should staff do?",
+        "choices": [
+          "Allow the movement if it remains safe.",
+          "Replace it with mandatory spoken answers.",
+          "Treat it as proof of inattention.",
+          "Stop it whenever peers notice."
+        ],
+        "answer": 0,
+        "steps": [
+          "Ask what the movement does.",
+          "Assess actual safety.",
+          "Support useful regulation."
+        ],
+        "visual": "Movement + listening can coexist",
+        "tutor": "A behavior may have a helpful function.",
+        "feedback": [
+          "Correct: harmless regulation can support attention.",
+          "Speech does not replace regulation.",
+          "Movement does not prove inattention.",
+          "Visibility alone is not harm."
+        ]
+      },
+      {
+        "prompt": "An accommodation trial is not helping. What should happen next?",
+        "choices": [
+          "Conclude they cannot join the activity.",
+          "Ask the person and modify the trial.",
+          "Continue unchanged because it is standard.",
+          "Withdraw all other accessibility supports."
+        ],
+        "answer": 1,
+        "steps": [
+          "Check the observed outcome.",
+          "Invite feedback.",
+          "Change the adjustment."
+        ],
+        "visual": "Trial → review → adapt",
+        "tutor": "The goal is access, not completing a prescribed routine.",
+        "feedback": [
+          "One failed trial need not mean exclusion.",
+          "Correct: supports need iteration.",
+          "Standard does not mean effective.",
+          "Unrelated supports should not be removed."
+        ]
+      },
+      {
+        "prompt": "When choosing a sensory tool in a work area, what matters?",
+        "choices": [
+          "Matching the most popular tool online.",
+          "Selecting the loudest or strongest input.",
+          "Personal choice, access and work safety.",
+          "Using a tool without asking the worker."
+        ],
+        "answer": 2,
+        "steps": [
+          "Identify job demands.",
+          "Ask about preferred support.",
+          "Check the work environment for safety."
+        ],
+        "visual": "Person × task × environment",
+        "tutor": "A useful support fits the setting.",
+        "feedback": [
+          "Popularity cannot prove suitability.",
+          "More input is not always useful.",
+          "Correct: accommodations must fit both person and task.",
+          "Choice matters."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC — Signs and symptoms of autism",
+        "url": "https://www.cdc.gov/autism/signs-symptoms/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — About autism",
+        "url": "https://autisticadvocacy.org/about-asan/about-autism/"
+      },
+      {
+        "title": "National Autistic Society — Sensory differences",
+        "url": "https://www.autism.org.uk/learn/knowledge-hub/professional-practice/sensory-differences"
+      }
+    ]
+  },
+  {
+    "id": "aut-004",
+    "title": "Communication and AAC: every voice matters",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Recognize multimodal communication and practice responding to AAC without pressure or interference.",
+    "reading": [
+      "Communication can involve speech, sign, gesture, typing, pictures, facial expression, movement and communication devices. Augmentative and alternative communication (AAC) uses methods other than, or alongside, speech. Some people rely on AAC full-time and others use it only in situations when speech becomes difficult. AAC supports expression, and speaking ability does not reveal everything a person understands.",
+      "Address the person directly, even when a supporter is present. Use an accessible pace, allow processing time, listen or read the message and confirm unclear information gently. Do not speak for a person, take away their device, physically direct their selections, or require speech before honoring a request. Communication must remain accessible during meals, recreation, school and distress, not only during designated lessons.",
+      "A useful communication board provides more than requests for food or toys. A person needs ways to say no, ask for help, express pain, share comments, express humor, change topics, greet someone and report a problem. A speech-language pathologist can work with the person and team to choose individualized reliable methods. A backup may support access if a powered device is unavailable; never presume a generic board is sufficient for a person who has their own system.",
+      "Practice with a fictional example: Jordan types “not now” when asked to join a group. A responsive instructor says “Okay, would you like another activity or a break?” and waits. If Jordan later selects “join,” the instructor welcomes the change without demanding an explanation. Respecting refusal builds trust and allows accurate communication.",
+      "Instructor demonstration: Set up an imaginary communication board with core messages such as yes, no, stop, more, help, not now, like, dislike, question, and something is wrong. Add context-specific words such as project, break, music and finished. This is a teaching example, not a prescribed AAC system. A learner points to 'not now'; the conversational partner confirms the message and offers an optional alternative instead of requiring a spoken repeat. Later the person selects 'something is wrong'; the partner checks what they need in the most accessible format, allows time and seeks help if there is a safety concern. Notice how the same board enables refusal, opinions, requests and safety messages. Practice three roles in a fictional conversation: communicator, conversational partner, and observer. The observer notes whether the partner addressed the communicator, allowed time, refrained from touching selections and acknowledged the answer. Rotate roles voluntarily; do not pretend to have a disability or simulate someone's impairment. Instead practice the communication partner behaviors that help anyone participate. Learn the term communication access: the ability to send, receive and understand messages through available independent methods. A low-tech backup can be useful if a device runs out of power, but it must be chosen collaboratively and offer necessary vocabulary. An individual should not have to prove intelligence or spoken-language ability before receiving communication support. ASHA describes assessment and provision by speech-language pathologists, often in collaboration with the person and other relevant professionals. Consult qualified help if selecting access methods, and avoid anything that directs physical selections or attributes another person's words to the communicator."
+    ],
+    "visual": [
+      {
+        "label": "Communication continuum",
+        "text": "Gesture ↔ pictures ↔ signs ↔ typing ↔ speech device ↔ speech"
+      },
+      {
+        "label": "Respectful conversation",
+        "text": "Address directly → pause → receive message → check understanding → respect response"
+      },
+      {
+        "label": "Confirm meaning and access",
+        "text": "Check the completed message respectfully, and keep an appropriate backup communication method available."
+      }
+    ],
+    "practice": {
+      "scenario": "A learner taps “break” on her communication tablet while the group starts a lesson.",
+      "prompt": "What should the teacher do?",
+      "choices": [
+        "Ask her to say “break” aloud first.",
+        "Hold the tablet until she completes work.",
+        "Select the next message on her behalf.",
+        "Acknowledge the request and offer a break."
+      ],
+      "answer": 3,
+      "feedback": [
+        "Speech is not a condition of communication.",
+        "Device restriction blocks access.",
+        "Moving another person’s selection undermines authorship.",
+        "Correct: independent communication should be honored."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What is AAC?",
+        "choices": [
+          "A reward offered after spoken practice.",
+          "A single app required for all users.",
+          "An assessment that measures intelligence.",
+          "Ways to supplement or replace speech."
+        ],
+        "answer": 3,
+        "steps": [
+          "Identify the communication need.",
+          "Recognize aided and unaided methods.",
+          "Provide accessible expression."
+        ],
+        "visual": "AAC = many routes for expression",
+        "tutor": "The communication route may change by context.",
+        "feedback": [
+          "Communication is not conditional.",
+          "Different people need different tools.",
+          "AAC supports communication, not an intelligence test.",
+          "Correct: AAC includes many forms."
+        ]
+      },
+      {
+        "prompt": "A person pauses while typing a response. What is appropriate?",
+        "choices": [
+          "Wait and let them finish their message.",
+          "Repeat the same question rapidly.",
+          "Guess the remaining words and answer them.",
+          "Ask the support worker to respond instead."
+        ],
+        "answer": 0,
+        "steps": [
+          "Allow a pause.",
+          "Watch for the finished message.",
+          "Confirm only where needed."
+        ],
+        "visual": "Question → wait → message",
+        "tutor": "Think about the time required to type your own thought.",
+        "feedback": [
+          "Correct: processing and message composition take time.",
+          "Rapid repetition adds pressure.",
+          "Guessing may alter intended meaning.",
+          "The person is the communicator."
+        ]
+      },
+      {
+        "prompt": "What is missing from a board containing only snack choices?",
+        "choices": [
+          "A condition that speech comes first.",
+          "Words for refusal, ideas and help.",
+          "A timer limiting each message.",
+          "A reward for choosing the same snack."
+        ],
+        "answer": 1,
+        "steps": [
+          "Look beyond requests.",
+          "Include safety and refusal.",
+          "Enable social expression."
+        ],
+        "visual": "Request + refuse + comment + report",
+        "tutor": "Communication includes ideas and boundaries, not just wants.",
+        "feedback": [
+          "AAC should not require speech.",
+          "Correct: broad communication is essential.",
+          "Timers can prevent meaningful expression.",
+          "Repetition does not expand communication."
+        ]
+      },
+      {
+        "prompt": "Who should choose which AAC system a person uses?",
+        "choices": [
+          "The first employee available that day.",
+          "The provider with the most expensive tablet.",
+          "The person with a qualified AAC team.",
+          "Anyone who can physically guide the selections."
+        ],
+        "answer": 2,
+        "steps": [
+          "Center the communicator.",
+          "Assess access needs collaboratively.",
+          "Check reliability and independence."
+        ],
+        "visual": "Person + communication team → trial → refine",
+        "tutor": "The best system is the one the person can access reliably.",
+        "feedback": [
+          "Availability does not establish suitability.",
+          "Price does not determine access.",
+          "Correct: choice and professional support are important.",
+          "Physical guidance may undermine authentic authorship."
+        ]
+      },
+      {
+        "prompt": "A student uses speech at home and AAC in class. What follows?",
+        "choices": [
+          "The student is choosing to misbehave.",
+          "Home speech proves class support unnecessary.",
+          "AAC should stop because speech exists.",
+          "Both communication methods can be valid."
+        ],
+        "answer": 3,
+        "steps": [
+          "Compare communication settings.",
+          "Respect the chosen accessible mode.",
+          "Keep tools available."
+        ],
+        "visual": "Home speech | class AAC",
+        "tutor": "Speech and AAC do not compete.",
+        "feedback": [
+          "Intent cannot be inferred from mode.",
+          "Contexts have different demands.",
+          "Speaking in one context does not remove need in another.",
+          "Correct: AAC may be situational."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ASHA — Augmentative and Alternative Communication",
+        "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      },
+      {
+        "title": "ASHA — Autism and autism spectrum disorder",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Self-determination",
+        "url": "https://autisticadvocacy.org/self-determination/"
+      }
+    ]
+  },
+  {
+    "id": "aut-005",
+    "title": "Affirming support, masking and emotional safety",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 35,
+    "objective": "Recognize masking pressure and use support that respects identity, consent and well-being.",
+    "reading": [
+      "Autistic people may hide differences, rehearse social interactions or suppress movements to fit expectations. This is often called masking or camouflaging. Some individuals choose strategies that help them navigate particular situations, but the expectation that they must constantly appear nonautistic can be exhausting. Respect a person’s right to decide when and how to express themselves.",
+      "Affirming support means listening to autistic people about the goals, language and supports they find useful. It does not mean pretending that disability never causes difficulty or refusing professional services. Instead, it means evaluating whether assistance gives the person greater access, independence on their own terms, safety and meaningful relationships.",
+      "In a classroom, stop treating eye contact, still hands or spontaneous speech as universal proof of attention. Try a written response, a completed task, a choice question or an accessible demonstration. In the workplace, measure agreed job performance rather than how naturally a worker manages small talk. Give the person a private route to request help.",
+      "Try a supportive script: “You don’t have to look at me. Would written directions or a demonstration help?” Follow through with the requested format. Ask the person whether the adjustment works. Never publicly praise someone for passing as nonautistic; celebrate their effort, achievement, agency or contribution.",
+      "Instructor demonstration: Imagine a teacher notices Taylor looking down while apparently listening. Instead of asking Taylor to look up, the teacher says, 'Would you like to follow the example on paper or watch me demonstrate it?' Taylor selects paper and accurately answers the practice problem. The class identifies the relevant learning evidence: understanding, not gaze. Next imagine a workplace meeting where an employee needs to rehearse answers and concentrate on suppressing movement. The employee asks to receive questions beforehand and to submit some responses in writing. The manager agrees to a trial and evaluates the employee's actual contribution to the project. In both cases, an adjustment can reduce unnecessary social pressure while retaining expectations. Learn the distinction between a useful self-chosen coping strategy and externally imposed conformity. Some people want coaching about specific social situations, such as interviewing or asking a question in a meeting. Coaching can be useful if the person chooses the goal, understands the options and can say no; it is not necessary to suppress all visible differences. Use concrete, respectful feedback: 'Your explanation correctly identified the two materials' rather than 'You looked normal today.' If someone reports that sustained social effort is exhausting, consider realistic adjustments and recovery time without claiming you know the clinical cause. For independent work, rewrite three fictional classroom rules that measure appearance into rules addressing meaningful learning or safety. Examples include replacing 'eyes on teacher' with 'use the model or written instructions and show your understanding.' A qualified mental health professional may be helpful if a person experiences persistent anxiety or exhaustion."
+    ],
+    "visual": [
+      {
+        "label": "Masking pressure",
+        "text": "Demand to appear typical → increased effort → possible exhaustion"
+      },
+      {
+        "label": "Affirming supports",
+        "text": "Choice → access → authentic participation → feedback"
+      },
+      {
+        "label": "Review well-being",
+        "text": "Ask privately whether a change reduced unnecessary social effort while preserving a valued task."
+      }
+    ],
+    "practice": {
+      "scenario": "A supervisor sees an employee looking away while taking accurate notes during a meeting.",
+      "prompt": "What should they do?",
+      "choices": [
+        "Judge understanding through the agreed work.",
+        "Assume the employee is not interested.",
+        "Demand sustained eye contact during meetings.",
+        "Move the employee away from group projects."
+      ],
+      "answer": 0,
+      "feedback": [
+        "Correct: look at actual participation.",
+        "Gaze alone does not indicate interest.",
+        "Eye contact can create unnecessary difficulty.",
+        "Exclusion is not a justified response."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What does masking sometimes involve?",
+        "choices": [
+          "Hiding traits to meet social expectations.",
+          "Receiving an autism diagnosis by quiz.",
+          "Choosing every sensory support in advance.",
+          "Developing the same skills as everyone."
+        ],
+        "answer": 0,
+        "steps": [
+          "Recognize social pressure.",
+          "Notice the effort of concealment.",
+          "Respect individual choice."
+        ],
+        "visual": "Expectation → effort → impact",
+        "tutor": "Consider the cost of fitting in.",
+        "feedback": [
+          "Correct: this can involve hiding differences.",
+          "Masking is not diagnosis.",
+          "Support selection is a separate process.",
+          "Skills vary."
+        ]
+      },
+      {
+        "prompt": "Which classroom measure avoids unnecessary conformity?",
+        "choices": [
+          "Maintaining eye contact for ten minutes.",
+          "Show the skill in an accessible format.",
+          "Sitting motionless through every explanation.",
+          "Speaking in every group discussion."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify the lesson objective.",
+          "Remove irrelevant demands.",
+          "Allow accessible demonstration."
+        ],
+        "visual": "Objective ≠ presentation style",
+        "tutor": "Ask what evidence actually demonstrates learning.",
+        "feedback": [
+          "Eye contact is not the learning target.",
+          "Correct: measure learning rather than a social style.",
+          "Movement can coexist with learning.",
+          "Speech is not the only response format."
+        ]
+      },
+      {
+        "prompt": "A person discloses that meetings are exhausting. What is a supportive response?",
+        "choices": [
+          "Praise them for hiding their discomfort.",
+          "Require a detailed public explanation.",
+          "Ask which changes could ease the demands.",
+          "Tell them to practice appearing relaxed."
+        ],
+        "answer": 2,
+        "steps": [
+          "Listen without judgment.",
+          "Identify the demand.",
+          "Collaborate on options."
+        ],
+        "visual": "Listen → adjust → check",
+        "tutor": "Focus on access, not impressions.",
+        "feedback": [
+          "Hiding distress can be costly.",
+          "Public disclosure is unnecessary.",
+          "Correct: offer practical changes privately.",
+          "Appearance does not resolve exhaustion."
+        ]
+      },
+      {
+        "prompt": "Which is an affirming support principle?",
+        "choices": [
+          "Set all goals according to staff convenience.",
+          "Eliminate every visible difference from peers.",
+          "Stop services regardless of support needs.",
+          "Improve quality of life on the person’s terms."
+        ],
+        "answer": 3,
+        "steps": [
+          "Ask what the person values.",
+          "Offer effective support.",
+          "Evaluate personal benefit."
+        ],
+        "visual": "Person-led goals → useful support",
+        "tutor": "Affirmation and practical help can coexist.",
+        "feedback": [
+          "Staff convenience is not the primary outcome.",
+          "Conformity is not an appropriate universal target.",
+          "People may benefit from chosen services.",
+          "Correct: support centers the person."
+        ]
+      },
+      {
+        "prompt": "A learner uses a harmless movement while listening. Which teacher response is best?",
+        "choices": [
+          "Allow safe movement and assess learning.",
+          "Penalize motion before scoring their work.",
+          "Ask classmates to monitor the movement.",
+          "Require a still posture as proof of focus."
+        ],
+        "answer": 0,
+        "steps": [
+          "Check whether there is actual harm.",
+          "Keep the useful regulation strategy.",
+          "Assess the learning outcome."
+        ],
+        "visual": "Safe movement + demonstrated skill",
+        "tutor": "Learning should not depend on hiding identity.",
+        "feedback": [
+          "Correct: movement and attention can coexist.",
+          "Penalty does not measure understanding.",
+          "Peer surveillance creates stigma.",
+          "Stillness is not proof of focus."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — About autism",
+        "url": "https://autisticadvocacy.org/about-asan/about-autism/"
+      },
+      {
+        "title": "NIMH — Autism spectrum disorder",
+        "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+      },
+      {
+        "title": "National Autistic Society — Autistic fatigue",
+        "url": "https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults"
+      }
+    ]
+  },
+  {
+    "id": "aut-006",
+    "title": "Overload, meltdowns and shutdowns",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Respond calmly to distress and recognize the limits of nonclinical support.",
+    "reading": [
+      "A meltdown is an intense response to overwhelming circumstances. A shutdown may involve withdrawal, reduced speech or movement, or difficulty engaging. People describe these experiences differently; neither is necessarily a deliberate attempt to obtain a reward. Distress may arise from sensory overload, unexpected changes, pain, anxiety, exhaustion or demands accumulating over time.",
+      "Observe early signals that the individual recognizes, such as asking to leave, covering ears, pacing or becoming unusually quiet. Ask about triggers once the person is comfortable. During escalating distress reduce avoidable demands, speak simply, give time and space, and support access to preferred regulation tools and communication. Do not crowd, lecture, force touch, require eye contact, or insist on explaining the distress immediately.",
+      "Protect safety respectfully without force or punishment. Move nearby hazards away if safe, lower stimulation, and offer an optional accessible exit or trusted support person. Never lock someone in a quiet room or attempt restraint as a class exercise. If there is immediate danger or a medical emergency, follow the setting’s emergency procedure and call 911 in the U.S. when emergency assistance is needed. New or repeated distress can also justify professional evaluation to identify pain, illness or other underlying needs.",
+      "After recovery, invite the person to choose a time to discuss what happened. Document only necessary contextual information with appropriate privacy: noise level, transition, communication barrier and what helped. A useful plan changes the environment before distress builds rather than punishing a person afterward.",
+      "Instructor demonstration: Create a fictional overload sequence for Chris, who begins a school day after poor sleep, attends a loud assembly, encounters a room change and finds it hard to explain discomfort. Write the demands in order. The class identifies possible earlier opportunities to offer assistance, such as sharing the schedule change, reducing noise or providing an accessible way to request a break. During escalating distress, a staff member asks a short question about whether Chris wants space, allows time and makes an optional quiet location available. They do not insist on verbal answers, gather observers or demand explanations. After Chris chooses to return, staff invite discussion once comfortable and review which barriers can be reduced next time. Learn the difference between prevention, support during distress and post-recovery reflection. Prevention means making the environment and expectations accessible before a crisis; in-the-moment support emphasizes calm, safety and reducing demands; reflection is a voluntary practical review, not a punishment meeting. Avoid a universal checklist of signs because individuals have different patterns and not every sign indicates overload. Remember new severe symptoms, injury or altered awareness can have medical causes. Follow emergency procedures, get qualified medical help for concerning new symptoms and call emergency services for immediate danger in the U.S. For independent practice, draw an early support plan for a fictional crowded museum visit, identifying a voluntary exit, preferred communication and a trusted helper. The plan must not restrict the person's ability to leave or require them to disclose personal health details to strangers. Assess whether the plan protects autonomy and promotes a safe, accessible visit."
+    ],
+    "visual": [
+      {
+        "label": "Possible escalation",
+        "text": "Demand accumulates → early distress cue → overwhelm → recovery"
+      },
+      {
+        "label": "Support during overwhelm",
+        "text": "Reduce input → give space → retain communication → safety support → time"
+      },
+      {
+        "label": "Plan for next time",
+        "text": "Once recovery is complete and the person is ready, jointly choose earlier support for the next similar event."
+      }
+    ],
+    "practice": {
+      "scenario": "A teenager becomes tearful and cannot answer questions after a loud school assembly.",
+      "prompt": "Which response is most supportive?",
+      "choices": [
+        "Ask for an immediate apology and explanation.",
+        "Offer a quiet break and simple choices.",
+        "Gather classmates to encourage verbal responses.",
+        "Block the exit until directions are followed."
+      ],
+      "answer": 1,
+      "feedback": [
+        "An apology demand adds pressure.",
+        "Correct: reduce demands and allow recovery.",
+        "An audience can amplify distress.",
+        "Blocking an exit can increase fear and is unsafe."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What does a meltdown generally describe?",
+        "choices": [
+          "A reliable diagnostic test for autism.",
+          "Distress overwhelming coping capacity.",
+          "A behavior that always has one trigger.",
+          "An automatic attempt to obtain rewards."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify overwhelm.",
+          "Avoid inferring motive.",
+          "Look at contextual demands."
+        ],
+        "visual": "Overload → distress",
+        "tutor": "Distinguish distress from a conscious choice.",
+        "feedback": [
+          "Meltdowns are not sufficient to diagnose autism.",
+          "Correct: it is associated with overwhelm.",
+          "Triggers and experiences differ.",
+          "Do not assume manipulative intent."
+        ]
+      },
+      {
+        "prompt": "Someone stops speaking during a difficult transition. What should a helper do?",
+        "choices": [
+          "Assume that silence signals agreement.",
+          "Demand an immediate complete verbal sentence.",
+          "Allow time and offer accessible communication.",
+          "Take away their preferred communication method."
+        ],
+        "answer": 2,
+        "steps": [
+          "Notice changed communication.",
+          "Reduce demands.",
+          "Offer preferred access."
+        ],
+        "visual": "Pause → option → wait",
+        "tutor": "A person may still communicate in another way.",
+        "feedback": [
+          "Silence does not prove consent.",
+          "Forced speech can worsen difficulty.",
+          "Correct: reduce pressure and support expression.",
+          "Removing communication restricts access."
+        ]
+      },
+      {
+        "prompt": "When is it best to conduct a detailed debrief?",
+        "choices": [
+          "At the peak of overwhelming distress.",
+          "In front of peers during the event.",
+          "Before offering any chance to recover.",
+          "After recovery, when they are ready."
+        ],
+        "answer": 3,
+        "steps": [
+          "Support immediate safety.",
+          "Allow recovery.",
+          "Invite voluntary review."
+        ],
+        "visual": "Safety → recovery → reflect",
+        "tutor": "Do not turn recovery into a demanding task.",
+        "feedback": [
+          "Peak distress is not ideal for discussion.",
+          "Public scrutiny may intensify distress.",
+          "Recovery comes first.",
+          "Correct: reflection requires capacity and trust."
+        ]
+      },
+      {
+        "prompt": "A student suddenly experiences severe new distress and appears ill. What is appropriate?",
+        "choices": [
+          "Seek medical support as appropriate.",
+          "Assume this is simply their autism.",
+          "Wait for their next scheduled lesson.",
+          "Treat the new symptom as misconduct."
+        ],
+        "answer": 0,
+        "steps": [
+          "Recognize a change from baseline.",
+          "Consider health and safety.",
+          "Access qualified care."
+        ],
+        "visual": "New symptom → appropriate evaluation",
+        "tutor": "Avoid attributing everything to autism.",
+        "feedback": [
+          "Correct: a medical cause must not be overlooked.",
+          "Autism does not explain all symptoms.",
+          "Delay may be unsafe.",
+          "Punishment does not identify illness."
+        ]
+      },
+      {
+        "prompt": "Which prevention plan is person-centered?",
+        "choices": [
+          "Make access to quiet space conditional on obedience.",
+          "Identify triggers and agree on an exit option.",
+          "Train peers to confront signs of distress.",
+          "Require the person to suppress every warning sign."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify the likely environment barrier.",
+          "Agree on an early option.",
+          "Check whether it works."
+        ],
+        "visual": "Trigger + cue → supportive action",
+        "tutor": "Prevention is changing conditions, not enforcing appearance.",
+        "feedback": [
+          "A break is not a behavioral prize.",
+          "Correct: anticipate barriers and support choice.",
+          "Confrontation may escalate distress.",
+          "Warning signs are useful information."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society — Meltdowns",
+        "url": "https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences"
+      },
+      {
+        "title": "National Autistic Society — Sensory differences",
+        "url": "https://www.autism.org.uk/learn/knowledge-hub/professional-practice/sensory-differences"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      },
+      {
+        "title": "NIMH — Autism spectrum disorder",
+        "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+      }
+    ]
+  },
+  {
+    "id": "aut-007",
+    "title": "Predictability, routines and transitions",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 40,
+    "objective": "Develop visual transition supports and manage unexpected changes without rigid control.",
+    "reading": [
+      "Routines can reduce the number of decisions a person must make and make the day easier to understand. An unexpected change may require additional processing, planning or emotional adjustment. For some autistic people, uncertainty is stressful; for others, a flexible schedule is preferred. Identify the person’s preference rather than assuming every autistic person wants strict sameness.",
+      "A visual schedule can use text, pictures or icons to show what happens now, next and later. It can make time, expectations and changes visible. Review the schedule together with the person and include space for breaks, alternatives and questions. Make changes explicit instead of silently moving from one activity to another. Avoid countdown noise or timing systems that cause extra distress.",
+      "When a change cannot be avoided, communicate as early as feasible: what changed, what remains the same, what options exist and which support is available. Example: “The library is closed today. We will still read together at 2. Would you like the classroom or a quiet table?” Pause for questions and check understanding in the person’s preferred format.",
+      "Work through a fictional schedule: bus, class, lunch, activity, home. If the bus is delayed, mark the delay and help identify a backup. Do not promise a precise time if it is unknown. Teach planning in low-pressure contexts and accept that an unexpected change may still be difficult even when explained clearly.",
+      "Instructor demonstration: Create a mock schedule for a library workshop. It shows welcome at 10 a.m., model-making at 10:15, break at 10:35, sharing at 10:45 and departure at 11. At 10:15, the supplies are delayed. Mark the changed step visibly; keep the break and departure if possible; offer a choice of preparing a design or waiting in the quiet area. If the delivery time is unknown, state that honestly and provide the time at which the facilitator will give a new update, not an invented guarantee. Explain why visual schedules should be usable: accessible language, readable size, clear sequence and a way to indicate completion or change if the person chooses. Some learners prefer a text checklist, others benefit from a photo or icon; combine approaches only if useful. Explicitly tell a participant what preparation is needed for a transition, such as packing materials or choosing headphones. Provide adequate processing time without automatically using a loud timer. Learn the term executive functioning, which refers broadly to skills such as planning, organizing, switching tasks and managing a sequence. Difficulties with these skills can occur in many people; one observation does not establish autism. A checklist can shift part of the planning burden into the environment. To practice, rewrite the mock schedule after a room closure and include two feasible choices, one stable event, one honest uncertain detail and an accessible way to request help. Score the plan on clarity and choice, not whether the fictional person shows no discomfort. If repeated transitions interfere with daily activities, consult the person and their support team about individualized strategies."
+    ],
+    "visual": [
+      {
+        "label": "Now / next / later",
+        "text": "Now: math | Next: break | Later: reading; mark changes visibly"
+      },
+      {
+        "label": "Change script",
+        "text": "What changed? | What stays? | What choices? | What support?"
+      },
+      {
+        "label": "Build a backup option",
+        "text": "If a planned activity is unavailable, identify an accessible alternative and a time for the next reliable update."
+      }
+    ],
+    "practice": {
+      "scenario": "A weekly class moves to another room with little notice. A learner uses a visual schedule.",
+      "prompt": "How can the instructor help?",
+      "choices": [
+        "Insist that no one be affected by changes.",
+        "Remove the schedule to prevent questions.",
+        "Show the new room and unchanged lesson plan.",
+        "Say nothing until the learner arrives there."
+      ],
+      "answer": 2,
+      "feedback": [
+        "People respond differently to uncertainty.",
+        "Removing the schedule increases uncertainty.",
+        "Correct: share concrete changes and stable details.",
+        "Late notice reduces preparation."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Why might a visual schedule be useful?",
+        "choices": [
+          "It guarantees no distress will ever occur.",
+          "It eliminates the need for communication.",
+          "It makes the sequence visible and clear.",
+          "It works identically for every individual."
+        ],
+        "answer": 2,
+        "steps": [
+          "Identify uncertainty.",
+          "Show the sequence clearly.",
+          "Allow review and questions."
+        ],
+        "visual": "Now → next → later",
+        "tutor": "Think of the schedule as information, not control.",
+        "feedback": [
+          "No support guarantees zero distress.",
+          "Schedules complement communication.",
+          "Correct: the sequence is more accessible.",
+          "Preferences and formats differ."
+        ]
+      },
+      {
+        "prompt": "Which update is most useful for an unexpected change?",
+        "choices": [
+          "Mention that the plan is different but nothing else.",
+          "Promise an exact time without reliable information.",
+          "Ask the person to accept the change silently.",
+          "Name the change, constants and choices."
+        ],
+        "answer": 3,
+        "steps": [
+          "Clarify what changed.",
+          "Identify what stays.",
+          "Offer feasible options."
+        ],
+        "visual": "Change | stable facts | choice",
+        "tutor": "A useful message answers the practical questions.",
+        "feedback": [
+          "A vague message leaves essential uncertainty.",
+          "An unreliable promise can harm trust.",
+          "Questions and emotions deserve respect.",
+          "Correct: clear, honest information supports planning."
+        ]
+      },
+      {
+        "prompt": "The schedule shows a break but a student needs one earlier. What is appropriate?",
+        "choices": [
+          "Offer a break and revise the plan.",
+          "Remove all break options for the day.",
+          "Demand the student prove their discomfort.",
+          "Refuse because the visual schedule is fixed."
+        ],
+        "answer": 0,
+        "steps": [
+          "Notice the current need.",
+          "Use flexibility.",
+          "Update the plan."
+        ],
+        "visual": "Need → adjustment → revised schedule",
+        "tutor": "Predictability and flexibility can work together.",
+        "feedback": [
+          "Correct: access plans should be flexible.",
+          "Removing access is punitive.",
+          "A reasonable request need not require proof.",
+          "Schedules support, not dictate, regulation."
+        ]
+      },
+      {
+        "prompt": "A child dislikes an audible countdown. What should staff try?",
+        "choices": [
+          "Treat distress as intentional refusal.",
+          "Ask about a preferred quiet or visual cue.",
+          "Increase the countdown volume to get attention.",
+          "Keep using it because every student prefers it."
+        ],
+        "answer": 1,
+        "steps": [
+          "Recognize the cue as a barrier.",
+          "Offer alternatives.",
+          "Check comfort."
+        ],
+        "visual": "Unhelpful cue → chosen cue",
+        "tutor": "The tool should improve access.",
+        "feedback": [
+          "Distress is not proof of motive.",
+          "Correct: match the cue to the person.",
+          "Volume may create more overload.",
+          "Preferences are not universal."
+        ]
+      },
+      {
+        "prompt": "A bus delay is uncertain. Which communication is honest?",
+        "choices": [
+          "The bus will arrive at exactly five minutes.",
+          "There is no delay, so ignore the clock.",
+          "The bus is late; here are our options now.",
+          "You should not ask about the schedule."
+        ],
+        "answer": 2,
+        "steps": [
+          "State known facts.",
+          "Avoid guesses presented as certainty.",
+          "Offer immediate next steps."
+        ],
+        "visual": "Known facts + options",
+        "tutor": "Trust is more valuable than false certainty.",
+        "feedback": [
+          "Do not promise a time that is unknown.",
+          "Denial does not make planning easier.",
+          "Correct: acknowledge uncertainty and available choices.",
+          "Questions may help manage uncertainty."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Autistic Society — Meltdowns",
+        "url": "https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — About autism",
+        "url": "https://autisticadvocacy.org/about-asan/about-autism/"
+      },
+      {
+        "title": "ASHA — Autism and autism spectrum disorder",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+      }
+    ]
+  },
+  {
+    "id": "aut-008",
+    "title": "Inclusive teaching and accessible learning",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Adapt instructional delivery without lowering meaningful expectations or forcing social performance.",
+    "reading": [
+      "Inclusive teaching separates the learning objective from the way it is presented or answered. If the objective is understanding a science process, there may be several legitimate ways to show understanding: drawing, selecting images, typing, explaining aloud or demonstrating a safe experiment. A student who uses a device can work toward the same meaningful learning goal using an accessible response method.",
+      "Make instructions clear and predictable. State the task, show a model, break steps into manageable parts, provide a written or visual reference and check understanding rather than asking only “Do you understand?” Offer independent practice, a quiet work option and feedback that describes a correct action. Avoid abstract directions like “behave properly” without context.",
+      "Group work can include defined roles, turn-taking cues and optional ways to contribute. Ask each learner whether a role is comfortable or challenging, and change it when necessary. Peers can learn about communication differences without disclosure of a particular learner’s diagnosis. Prevent teasing and bullying without framing a student as the problem.",
+      "Use a fictional fractions activity: model one example, provide visual pieces, then offer three response modes. Score the mathematical reasoning with a shared rubric. If a student misses a question, first determine whether the explanation was inaccessible or whether the concept needs reteaching. Never confuse accommodations with automatic achievement; maintain meaningful assessment.",
+      "Instructor demonstration: Suppose the class objective is identifying the parts of a plant. Begin by displaying a labeled model and demonstrating root, stem and leaf. Give written directions that list three tasks in order; offer the same directions verbally when requested; then support guided practice using picture labels and real specimens where safe. For independent assessment, allow a learner to identify parts with words, typing, pictures or pointing to a model as appropriate. The assessment rubric counts correct identification and a relevant explanation, not voice volume, gaze, reading speed or how long the person sits still. If the learner mistakes a stem for a root, show both parts again with a specific comparison, then offer independent retry. Do not give the answer in an unrelated test question; make assessment and teaching moments distinct. Learn the difference between an accommodation, which changes access to learning or assessment, and a modification, which changes what is expected to be learned; the distinction matters when working with school teams. Do not change required goals or assessments without the applicable process and qualified instruction. Group tasks should have clearly explained roles, such as researcher, illustrator, builder, checker and presenter. A student may contribute more effectively by typing the group notes than speaking to the room, provided the role is meaningful and agreed. For independent practice, redesign a fictional social studies task with one common objective and three response modes. Create a simple rubric, name how you will provide a quiet workspace and show a new explanation for an incorrect response. The instructor scores alignment, access and appropriate evidence. Ask school personnel about existing IEP or Section 504 supports where applicable."
+    ],
+    "visual": [
+      {
+        "label": "Inclusive lesson sequence",
+        "text": "Model → guided practice → accessible independent response → specific feedback"
+      },
+      {
+        "label": "Shared rubric",
+        "text": "Same concept; multiple appropriate ways to demonstrate it"
+      },
+      {
+        "label": "Transfer the skill",
+        "text": "Use a new example and an accessible response method to check whether learning extends beyond guided practice."
+      }
+    ],
+    "practice": {
+      "scenario": "A student understands fractions using diagrams but struggles to give an oral explanation.",
+      "prompt": "How can the teacher assess them?",
+      "choices": [
+        "Mark the response wrong because it is not spoken.",
+        "Replace the lesson with unrelated easier work.",
+        "Require the learner to sit out the assessment.",
+        "Accept a diagram and evaluate fraction reasoning."
+      ],
+      "answer": 3,
+      "feedback": [
+        "The oral demand can distort the math result.",
+        "Lowering expectations may limit growth.",
+        "Exclusion removes opportunity to demonstrate learning.",
+        "Correct: assess the target skill in an accessible format."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which change preserves a science assessment goal?",
+        "choices": [
+          "Score eye contact during the explanation.",
+          "Give full credit without any demonstration.",
+          "Remove the science concept from the question.",
+          "Let the learner label a process diagram."
+        ],
+        "answer": 3,
+        "steps": [
+          "Identify the target.",
+          "Choose accessible evidence.",
+          "Use the same meaningful rubric."
+        ],
+        "visual": "Same concept → alternate response",
+        "tutor": "Accommodation changes access, not necessarily the target.",
+        "feedback": [
+          "Gaze is unrelated to science knowledge.",
+          "Assessment requires evidence of learning.",
+          "The goal should remain meaningful.",
+          "Correct: a diagram can demonstrate understanding."
+        ]
+      },
+      {
+        "prompt": "What is the best first step for a complex assignment?",
+        "choices": [
+          "Show a model and clarify the sequence.",
+          "Assume the student knows each hidden step.",
+          "Give only a broad command to finish.",
+          "Add unrelated timed speech exercises."
+        ],
+        "answer": 0,
+        "steps": [
+          "State the outcome.",
+          "Show an example.",
+          "Provide visible steps."
+        ],
+        "visual": "Goal → model → steps",
+        "tutor": "Make the invisible expectations visible.",
+        "feedback": [
+          "Correct: modeling and sequence reduce ambiguity.",
+          "Hidden expectations can create barriers.",
+          "A vague command is harder to interpret.",
+          "Unrelated demands can impede access."
+        ]
+      },
+      {
+        "prompt": "A learner requests a quieter work area. What should staff consider?",
+        "choices": [
+          "Whether quieter work is an unfair extra reward.",
+          "Whether the arrangement supports the same objective.",
+          "Whether the student should stop all peer activities.",
+          "Whether the request proves lower academic ability."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify the task.",
+          "Identify the barrier.",
+          "Trial an accessible arrangement."
+        ],
+        "visual": "Noise barrier → comfortable workspace",
+        "tutor": "Access and academic ability are different dimensions.",
+        "feedback": [
+          "Accommodation is not a prize.",
+          "Correct: evaluate access to the task.",
+          "A quiet option need not mean permanent exclusion.",
+          "Sensitivity does not determine ability."
+        ]
+      },
+      {
+        "prompt": "How can a group task include an AAC user?",
+        "choices": [
+          "Limit the person to watching others work.",
+          "Remove the device during discussion.",
+          "Offer roles with accessible contributions.",
+          "Require spoken answers before participating."
+        ],
+        "answer": 2,
+        "steps": [
+          "Choose a meaningful group role.",
+          "Provide communication access.",
+          "Check participation and feedback."
+        ],
+        "visual": "Role + communication → contribution",
+        "tutor": "Think of contribution rather than speech style.",
+        "feedback": [
+          "Watching is not the only possible participation.",
+          "Removing tools creates barriers.",
+          "Correct: role and communication access enable inclusion.",
+          "Speech should not be a condition."
+        ]
+      },
+      {
+        "prompt": "What should feedback after an incorrect answer address?",
+        "choices": [
+          "Their ability to imitate classmates’ posture.",
+          "Whether their family should explain the mistake.",
+          "The learner’s diagnosis as the error cause.",
+          "The concept and next accessible step."
+        ],
+        "answer": 3,
+        "steps": [
+          "Find the specific misunderstanding.",
+          "Provide a new explanation.",
+          "Offer independent retry."
+        ],
+        "visual": "Error → specific feedback → retry",
+        "tutor": "Teach the concept rather than judging the learner.",
+        "feedback": [
+          "Posture is irrelevant to the concept.",
+          "The learner deserves direct instruction.",
+          "A diagnosis is not an explanation of each mistake.",
+          "Correct: feedback teaches the skill."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "US Department of Education — IDEA, individualized education program",
+        "url": "https://sites.ed.gov/idea/regs/b/d/300.320"
+      },
+      {
+        "title": "ASHA — Autism and autism spectrum disorder",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      }
+    ]
+  },
+  {
+    "id": "aut-009",
+    "title": "Individualized education and collaborative support plans",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Understand the purpose of individualized educational supports and practice team planning.",
+    "reading": [
+      "In the United States, eligible students under the Individuals with Disabilities Education Act (IDEA) may receive an individualized education program, or IEP. An IEP describes present performance, goals, services, accommodations and how progress is measured. Section 504 also protects qualified students from disability discrimination and may provide appropriate aids or services. Eligibility is individualized and determined through the applicable school process; a course completion cannot establish it.",
+      "A useful support plan starts with the student’s goals and observations of barriers in real contexts. Invite meaningful student input in an accessible form and include family, teachers and relevant specialists. Ask what supports already work, when the difficulty occurs and what outcome matters. Avoid goals that merely enforce eye contact, quiet hands or social imitation without a clear benefit to the student.",
+      "Compare a vague goal, “be more social,” with a participation goal, “choose a preferred way to contribute to a group science task and communicate a need for a break.” A measurable outcome might track independent use of an accessible response method, but never punish the learner for requesting needed support. Document the agreed strategy and review interval while protecting private student information.",
+      "Practice an example meeting. A student prefers written directions and flexible time between lessons. The team can consider written instructions, accessible transitions and a check-in on comfort and learning. Decisions must follow the school’s applicable procedures and qualified professional recommendations. Families can contact their school district for evaluation information rather than accepting a web course as official eligibility determination.",
+      "Instructor demonstration: Read fictional evidence from three settings. At home Sam uses a picture routine to prepare materials. At school Sam completes math accurately with written steps; during a noisy transition Sam needs additional time and a quiet location. In a community art class Sam requests materials through typing. A team proposes an access goal: Sam will have a chosen communication method throughout the school day to express requests, refusals and ideas, with adult support where needed. The school team decides appropriate measurable indicators and provides the supports, not simply tracking whether Sam achieves the outcome unsupported. Compare a goal that measures the student's learning or agency with one that measures compliance to an inaccessible routine. Include supports for staff, such as agreed instructions and training on the student's communication method. To practice, create a fictional IEP-style planning note containing one strength, one barrier, one student-stated priority, a proposed support and a way to evaluate effectiveness. Label it an educational practice note, not an official IEP or legally binding document. In the U.S. an actual IEP must follow the IDEA process and applicable school procedures; families may request information about evaluation and procedural safeguards from the school district. Section 504 protections have their own processes and disability eligibility requirements. An educator should not assume eligibility based on this lesson or promise a specific accommodation without the school team's determination. When useful, include a trusted person and communication access for student input. The instructor evaluates whether the fictional proposal addresses the educational barrier, includes student participation, protects privacy and provides a clear review step."
+    ],
+    "visual": [
+      {
+        "label": "Plan framework",
+        "text": "Present strengths and barriers → student-selected goal → supports → monitoring → revision"
+      },
+      {
+        "label": "Two distinct pathways",
+        "text": "IDEA and Section 504 have distinct eligibility and processes; ask the school team."
+      },
+      {
+        "label": "Review educational progress",
+        "text": "Bring the student’s accessible feedback and relevant learning evidence to the appropriate school team."
+      }
+    ],
+    "practice": {
+      "scenario": "At an IEP meeting, staff suggest a universal goal to maintain eye contact. The student requests written directions.",
+      "prompt": "What is a useful next proposal?",
+      "choices": [
+        "Discuss an access goal tied to learning and written directions.",
+        "Replace academic goals with appearance goals.",
+        "Require eye contact before offering written directions.",
+        "Do not invite the student to express preferences."
+      ],
+      "answer": 0,
+      "feedback": [
+        "Correct: the student’s educational access matters.",
+        "Appearance is not an educational objective.",
+        "Unnecessary eye contact creates a barrier.",
+        "Student input helps planning."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What does an IEP do?",
+        "choices": [
+          "Records individual goals, services and progress.",
+          "Automatically certifies any learner using this course.",
+          "Applies one identical schedule to all learners.",
+          "Replaces the student’s academic learning objectives."
+        ],
+        "answer": 0,
+        "steps": [
+          "Identify the eligible student’s needs.",
+          "Specify supports and goals.",
+          "Review progress."
+        ],
+        "visual": "Needs → goals → services → review",
+        "tutor": "Do not confuse a learning resource with a legal document.",
+        "feedback": [
+          "Correct: an IEP is an individualized written plan.",
+          "This course cannot establish eligibility.",
+          "Plans vary with needs.",
+          "IEPs support participation and progress."
+        ]
+      },
+      {
+        "prompt": "Who determines school eligibility for services?",
+        "choices": [
+          "Any online quiz with a matching answer.",
+          "The school evaluation and team process.",
+          "The course creator without evaluation.",
+          "A peer who observes classroom behavior."
+        ],
+        "answer": 1,
+        "steps": [
+          "Recognize the relevant school process.",
+          "Seek evaluation information.",
+          "Avoid unofficial eligibility claims."
+        ],
+        "visual": "Concern → school evaluation → determination",
+        "tutor": "Ask the responsible education team.",
+        "feedback": [
+          "Online course answers do not establish eligibility.",
+          "Correct: eligibility follows established procedures.",
+          "Creators lack authority to decide eligibility.",
+          "Peer observation alone is not sufficient."
+        ]
+      },
+      {
+        "prompt": "Which is the better participation goal?",
+        "choices": [
+          "Maintain quiet hands during every activity.",
+          "Avoid all requests for accommodations.",
+          "Contribute using an accessible format.",
+          "Appear identical to each group member."
+        ],
+        "answer": 2,
+        "steps": [
+          "Identify the educational objective.",
+          "Center accessible participation.",
+          "Measure relevant evidence."
+        ],
+        "visual": "Goal → meaningful contribution",
+        "tutor": "A goal should help the student learn.",
+        "feedback": [
+          "Harmless movement need not be suppressed.",
+          "Requesting access is a useful skill.",
+          "Correct: the goal connects to learning participation.",
+          "Appearance is not the intended outcome."
+        ]
+      },
+      {
+        "prompt": "A support plan includes a reading tool but the student says it is hard to operate. What next?",
+        "choices": [
+          "Announce the difficulty to the entire class.",
+          "Continue regardless because the tool was approved.",
+          "Remove every academic accommodation immediately.",
+          "Review the tool with the student and team."
+        ],
+        "answer": 3,
+        "steps": [
+          "Gather the student’s feedback.",
+          "Identify the operational barrier.",
+          "Adjust and review."
+        ],
+        "visual": "Feedback → team review → revision",
+        "tutor": "A plan is useful only if it works.",
+        "feedback": [
+          "Public disclosure is inappropriate.",
+          "Approval does not guarantee usability.",
+          "Unrelated accommodations need not change.",
+          "Correct: plans should be responsive to feedback."
+        ]
+      },
+      {
+        "prompt": "Which information belongs in a support record?",
+        "choices": [
+          "Relevant barrier, support and review date.",
+          "Unrelated family details shared with classmates.",
+          "Speculation about the person’s motives.",
+          "Every personal message copied without purpose."
+        ],
+        "answer": 0,
+        "steps": [
+          "Identify purpose.",
+          "Use only relevant information.",
+          "Protect access and privacy."
+        ],
+        "visual": "Need-to-know information only",
+        "tutor": "Documentation should help the learner, not profile them.",
+        "feedback": [
+          "Correct: document what is relevant to support.",
+          "Private details are unnecessary for peers.",
+          "Speculation is not useful evidence.",
+          "Excessive collection undermines privacy."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "US Department of Education — IDEA, individualized education program",
+        "url": "https://sites.ed.gov/idea/regs/b/d/300.320"
+      },
+      {
+        "title": "US Department of Education — Section 504 FAQ",
+        "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-section-504-free-appropriate-public-education-fape"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      }
+    ]
+  },
+  {
+    "id": "aut-010",
+    "title": "Family care, sibling relationships and caregiver wellness",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 40,
+    "objective": "Support family life through shared decisions, manageable routines and caregiver boundaries.",
+    "reading": [
+      "Autistic people are full members of their families, not a burden or a project. Families may have demanding responsibilities, including transportation, appointment coordination, communication support or helping with daily living. Caregivers also need rest, companionship and practical support. Seeking assistance is compatible with loving a family member.",
+      "Involve the autistic person in age-appropriate and accessible decisions about meals, activities, visitors and personal routines. For family gatherings, discuss noise and food preferences, a comfortable exit or retreat, and transportation. Offer opportunities to participate without making participation conditional on suppression of harmless traits. A sibling’s needs also matter; avoid assigning caregiving responsibilities beyond their age or capacity.",
+      "Sharing responsibilities can reduce strain. A fictional family might create a weekly planning conversation: who handles groceries, who arranges transport, who takes a rest period, and whether a trusted relative can help. The plan should protect the autistic person’s autonomy and privacy. If a family wants professional or respite support, consult qualified providers, disability organizations and local service coordinators; availability and eligibility vary.",
+      "Practice a disagreement respectfully. If a parent wants a busy outing while their adult child prefers a quieter activity, explore a compromise that preserves both people’s wishes, perhaps a shorter visit and an optional exit. Do not require personal disclosure, and respect the person’s right to decline a social event. If recurring distress or caregiver exhaustion affects safety or functioning, seek appropriate professional support.",
+      "Instructor demonstration: Build a fictional week for the Rivera family. Tuesday is a medical appointment, Thursday a sibling's sports practice, Friday a family movie night, and Saturday a grocery trip. Ask each family member in the example to choose a valued activity and identify a support they might need. An autistic young adult chooses shopping early when it is quieter, asks for a written grocery list and prefers a short movie break when overwhelmed. The caregiver chooses a protected hour to walk with a friend, while a sibling wants to attend practice and have time with peers. Plan around these needs rather than treating one person's preferences as automatically overriding the others. Arrange a trusted, agreed helper for tasks the caregiver cannot manage alone; ensure the autistic person has access to their preferred communication method and agrees to relevant arrangements. Learn the concept of respite: temporary assistance that may offer caregivers a break and support a person's own activities. Actual services and access depend on location, availability, eligibility, individual preferences and safety; check qualified local resources. If support is expensive, ask about existing community disability services rather than promising funding. A family should also seek qualified advice for new recurring distress, unmet healthcare needs or safety concerns. To practice, create a fictional family event plan that includes an access route, two participation choices, a break option and responsibilities divided reasonably. Include a contingency such as the event becoming noisier than expected. The instructor checks whether the autistic person participated in choosing supports, whether siblings have age-appropriate boundaries, and whether caregiving remains realistic. Private family health information is not requested or recorded in the exercise."
+    ],
+    "visual": [
+      {
+        "label": "Family plan",
+        "text": "Autistic person’s choices | caregiver tasks | sibling needs | rest and support"
+      },
+      {
+        "label": "Collaborative routine",
+        "text": "Ask → negotiate → agree on transport/exit → review afterward"
+      },
+      {
+        "label": "Plan for support changes",
+        "text": "Agree on backup help before an appointment or activity unexpectedly changes and preserve each person’s choices."
+      }
+    ],
+    "practice": {
+      "scenario": "A family plans a crowded reunion. An autistic cousin enjoys seeing relatives but tires quickly.",
+      "prompt": "What is a helpful plan?",
+      "choices": [
+        "Require attendance for the full event.",
+        "Offer a shorter visit and an optional exit.",
+        "Keep the cousin away without asking.",
+        "Require all socializing to happen aloud."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Mandatory attendance may create distress.",
+        "Correct: support participation on their terms.",
+        "Exclusion ignores their preference.",
+        "Speech should not control participation."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What is a useful caregiver boundary?",
+        "choices": [
+          "Expect a younger sibling to provide adult care.",
+          "Share tasks and schedule rest periods.",
+          "Avoid requesting help until a crisis occurs.",
+          "Assign all duties to one family member forever."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify demands.",
+          "Share feasible responsibilities.",
+          "Make room for rest."
+        ],
+        "visual": "Tasks + shared help + recovery",
+        "tutor": "Caring for a caregiver can support the family.",
+        "feedback": [
+          "Siblings need age-appropriate boundaries.",
+          "Correct: realistic support benefits everyone.",
+          "Early support can prevent avoidable strain.",
+          "One person can become exhausted."
+        ]
+      },
+      {
+        "prompt": "Who should have a voice in a daily family schedule?",
+        "choices": [
+          "Only professionals, even for leisure choices.",
+          "Only the oldest family member.",
+          "The person and relevant family members.",
+          "Only the person who provides transportation."
+        ],
+        "answer": 2,
+        "steps": [
+          "Invite accessible input.",
+          "Consider practical constraints.",
+          "Agree respectfully."
+        ],
+        "visual": "Shared preferences → plan",
+        "tutor": "Center the person’s voice.",
+        "feedback": [
+          "Everyday preferences belong to the person.",
+          "Age alone should not override others.",
+          "Correct: shared arrangements require accessible participation.",
+          "Transportation gives no exclusive decision right."
+        ]
+      },
+      {
+        "prompt": "A sibling wants private time with friends. What is appropriate?",
+        "choices": [
+          "Assign caregiving work during every free moment.",
+          "Explain that siblings cannot have separate interests.",
+          "Require the sibling to manage every appointment.",
+          "Protect their age-appropriate free time."
+        ],
+        "answer": 3,
+        "steps": [
+          "Recognize the sibling’s own needs.",
+          "Keep duties reasonable.",
+          "Arrange other support."
+        ],
+        "visual": "Sibling needs + family needs",
+        "tutor": "A family plan includes everyone.",
+        "feedback": [
+          "Constant duties can be inappropriate.",
+          "Separate interests are normal.",
+          "Appointment coordination is an adult responsibility unless appropriate.",
+          "Correct: siblings deserve their own lives."
+        ]
+      },
+      {
+        "prompt": "An adult declines a family gathering. What should relatives do?",
+        "choices": [
+          "Respect the decision and offer alternatives.",
+          "Insist attendance is proof of affection.",
+          "Assume the person never wants relationships.",
+          "Tell everyone private details about the decision."
+        ],
+        "answer": 0,
+        "steps": [
+          "Honor the decision.",
+          "Avoid interpreting it as rejection.",
+          "Offer optional connection."
+        ],
+        "visual": "Choice → optional alternatives",
+        "tutor": "No can coexist with affection.",
+        "feedback": [
+          "Correct: refusal does not preclude connection.",
+          "Coercion undermines autonomy.",
+          "One decision does not establish every preference.",
+          "Personal information should be protected."
+        ]
+      },
+      {
+        "prompt": "What is appropriate when caregiving strain becomes unmanageable?",
+        "choices": [
+          "Use harsher rules to reduce caregiving effort.",
+          "Seek appropriate practical support.",
+          "Treat the autistic person as the sole cause.",
+          "Hide the strain from all available helpers."
+        ],
+        "answer": 1,
+        "steps": [
+          "Recognize increasing demands.",
+          "Identify trusted resources.",
+          "Seek support before safety is compromised."
+        ],
+        "visual": "Strain → seek help → sustainable plan",
+        "tutor": "Caregiver well-being is part of a healthy support environment.",
+        "feedback": [
+          "Punishment does not resolve support gaps.",
+          "Correct: help can reduce pressure and improve safety.",
+          "Demand, resources and context matter.",
+          "Isolation may worsen strain."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Autistic Self Advocacy Network — Self-determination",
+        "url": "https://autisticadvocacy.org/self-determination/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Welcome to the autistic community",
+        "url": "https://autisticadvocacy.org/book/welcome-to-the-autistic-community/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      },
+      {
+        "title": "NIMH — Autism spectrum disorder",
+        "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+      }
+    ]
+  },
+  {
+    "id": "aut-011",
+    "title": "Adulthood, employment and independent living on your terms",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 50,
+    "objective": "Practice transition planning and collaborative workplace accommodations.",
+    "reading": [
+      "Adulthood offers many possible paths: paid work, further education, volunteering, relationships, recreation, supported or independent housing. Success does not require living alone or performing every task without help. Some autistic adults need extensive ongoing assistance; others need specific adjustments. The person’s preferred life, safety and access should guide decisions.",
+      "A transition plan can identify goals and supports for transportation, daily routines, budgeting, food preparation, communication, finding employment and navigating appointments. Use task analysis rather than assuming inability: break a chosen task into steps, identify barriers, offer a visual guide or coaching and check whether the support makes the task easier. Avoid withdrawing needed supports just to measure independence.",
+      "Work arrangements can benefit from explicit task instructions, predictable schedules, quiet environments, sensory changes, communication preferences, breaks or job coaching, depending on the person and job. The U.S. Job Accommodation Network provides individualized accommodation ideas. If an employee needs a formal accommodation, consult the employer’s process and qualified advice; eligibility and feasibility depend on the circumstances. No course can promise an outcome in a particular workplace.",
+      "Example: Alexis wants to work at a library but struggles when verbal tasks arrive rapidly. The employee and supervisor can try a written queue and agreed check-in. Measure completed meaningful tasks, quality and comfort, then refine. Keep disclosure private and limited to the necessary people; do not announce a diagnosis to coworkers. Ask the person before involving a family member.",
+      "Instructor demonstration: Create a fictional goal ladder for Jules, who wants to work in an office, ride the bus and cook dinner twice per week. Divide one goal into manageable tasks. For the bus: identify the destination and route, check the schedule, prepare payment, note the stop, plan what to do if the route changes, and ask a trusted helper when needed. Supports might include a written route card, text reminders or initial accompaniment with consent. The goal is a safe, meaningful journey; the person can continue to use supports indefinitely if they help. Now consider Jules' office role, which requires sorting records and responding to changing instructions. A supervisor provides written priorities, a consistent place to find updates and a short scheduled check-in. The worker tests whether the support improves accuracy and reduces confusion. Keep attention on essential tasks and individual needs rather than assuming that all employees need the same adjustments. Learn the term reasonable accommodation in U.S. workplace contexts as a potential change that enables qualified workers with disabilities to access employment; actual legal obligations and eligibility depend on facts and appropriate processes. The Job Accommodation Network offers examples, not a universal verdict for each workplace. If formal advice is needed, consult the relevant employer process, JAN or a qualified professional. For independent practice, choose a fictional adult goal and design a five-step task guide with a chosen support and a contingency. Add a feedback method that doesn't require speech. The instructor checks task safety, communication access, dignity, and whether the person has a genuine choice in how they pursue the goal."
+    ],
+    "visual": [
+      {
+        "label": "Transition domains",
+        "text": "Home | transportation | community | learning | work | relationships | support"
+      },
+      {
+        "label": "Work accommodation cycle",
+        "text": "Task barrier → proposed adjustment → trial → check quality, comfort and access"
+      },
+      {
+        "label": "Retain useful supports",
+        "text": "When a task becomes familiar, check what assistance the adult still chooses rather than automatically withdrawing it."
+      }
+    ],
+    "practice": {
+      "scenario": "A stockroom employee performs accurate counts but has difficulty following rapid verbal changes.",
+      "prompt": "What is a practical adjustment?",
+      "choices": [
+        "Tell the team the employee’s private diagnosis.",
+        "Remove all challenging assignments immediately.",
+        "Offer a written task queue and check-in.",
+        "Require rapid spoken recall in each meeting."
+      ],
+      "answer": 2,
+      "feedback": [
+        "Unnecessary disclosure violates privacy.",
+        "Removal may restrict opportunity without need.",
+        "Correct: provide access to instructions while retaining the task.",
+        "Unrelated recall demands may worsen the barrier."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which statement best reflects adult independence?",
+        "choices": [
+          "Independence requires living completely alone.",
+          "Support invalidates adult decision-making rights.",
+          "Adult life can include chosen support.",
+          "Adults must use identical life routines."
+        ],
+        "answer": 2,
+        "steps": [
+          "Identify the person’s chosen goal.",
+          "Recognize useful supports.",
+          "Protect agency."
+        ],
+        "visual": "Choice + support = participation",
+        "tutor": "Independence is not an all-or-nothing measure.",
+        "feedback": [
+          "Living arrangements vary.",
+          "Support does not remove autonomy.",
+          "Correct: agency is distinct from performing every task alone.",
+          "Preferences and needs differ."
+        ]
+      },
+      {
+        "prompt": "Which workplace accommodation targets a task barrier?",
+        "choices": [
+          "A penalty for requesting clarification.",
+          "A test of eye contact during training.",
+          "A public announcement of the diagnosis.",
+          "Written priorities for changing tasks."
+        ],
+        "answer": 3,
+        "steps": [
+          "Identify the job task.",
+          "Find the barrier.",
+          "Trial a matching adjustment."
+        ],
+        "visual": "Task → barrier → adjustment",
+        "tutor": "Focus on the job outcome.",
+        "feedback": [
+          "The penalty discourages useful communication.",
+          "Gaze is irrelevant to the task barrier.",
+          "Disclosure does not solve assignment access.",
+          "Correct: written instructions can improve access."
+        ]
+      },
+      {
+        "prompt": "A transit skill is difficult. What is a helpful teaching method?",
+        "choices": [
+          "Break the chosen route into usable steps.",
+          "Prevent community travel indefinitely.",
+          "Assume confusion means no ability to learn.",
+          "Require independent travel without preparation."
+        ],
+        "answer": 0,
+        "steps": [
+          "Clarify the destination.",
+          "Practice manageable route steps.",
+          "Offer support when needed."
+        ],
+        "visual": "Plan → practice → supported journey",
+        "tutor": "Teach the skill without gambling with safety.",
+        "feedback": [
+          "Correct: stepwise support promotes access.",
+          "Exclusion removes opportunity.",
+          "Difficulty does not prove inability.",
+          "An unprepared trip may be unsafe."
+        ]
+      },
+      {
+        "prompt": "What is the right approach to workplace disclosure?",
+        "choices": [
+          "Require public disclosure before any help.",
+          "Share necessary details through proper channels.",
+          "Tell all coworkers the medical history.",
+          "Invite family members without asking the worker."
+        ],
+        "answer": 1,
+        "steps": [
+          "Check what is needed.",
+          "Choose appropriate recipients.",
+          "Respect consent and confidentiality."
+        ],
+        "visual": "Need → limited disclosure → support",
+        "tutor": "Privacy and accessibility can coexist.",
+        "feedback": [
+          "Public disclosure should not be imposed.",
+          "Correct: preserve dignity and appropriate process.",
+          "Broad clinical disclosure is unnecessary.",
+          "The worker’s consent matters."
+        ]
+      },
+      {
+        "prompt": "How should an accommodation be evaluated?",
+        "choices": [
+          "Count how many autistic traits disappear.",
+          "Use only the opinions of coworkers.",
+          "Assess access, work and employee feedback.",
+          "Declare it permanent without reviewing results."
+        ],
+        "answer": 2,
+        "steps": [
+          "Use the work goal.",
+          "Collect relevant feedback.",
+          "Revise if needed."
+        ],
+        "visual": "Outcome + feedback → refine",
+        "tutor": "Review the actual performance and comfort.",
+        "feedback": [
+          "Trait suppression is not a job outcome.",
+          "The worker’s experience matters.",
+          "Correct: evaluate the matched workplace outcomes.",
+          "Adjustments may need revision."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Job Accommodation Network — Neurodiversity",
+        "url": "https://askjan.org/disabilities/Neurodiversity.cfm"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Self-determination",
+        "url": "https://autisticadvocacy.org/self-determination/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Welcome to the autistic community",
+        "url": "https://autisticadvocacy.org/book/welcome-to-the-autistic-community/"
+      }
+    ]
+  },
+  {
+    "id": "aut-012",
+    "title": "Co-occurring mental health and autistic fatigue",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Recognize concerning change, distinguish support needs from diagnosis, and identify appropriate help.",
+    "reading": [
+      "Autism itself is a developmental disability, not a synonym for mental illness. Autistic people can experience anxiety, depression, ADHD, sleep problems and other physical or mental health conditions. Some changes may be due to pain or illness rather than autism, so do not dismiss concerns with “that’s just autism.” A qualified clinician can investigate persistent changes and tailor communication or assessment where needed.",
+      "Autistic people describe fatigue or burnout as exhaustion associated with sustained demands, masking, inaccessible environments and insufficient recovery. Research is continuing, and this course does not diagnose burnout or recommend clinical treatment. Practical supports might include reducing unnecessary demands, allowing recovery time, assisting with plans and making sensory or communication accommodations. Ask what the person finds helpful rather than assuming a universal strategy.",
+      "Notice changes from the person’s own usual patterns: a sustained loss of enjoyment, difficulty carrying out formerly manageable tasks, new avoidance, sleep challenges, or a marked change in communication. These signs can have different causes. Offer a calm, private conversation, avoid forced disclosure and encourage qualified help when concerns persist. A clinician may need to know the person’s preferred communication methods and sensory needs.",
+      "If someone expresses thoughts of suicide or serious harm, take them seriously and connect them to immediate support. In the United States call or text 988, or use 988lifeline.org, for crisis guidance; call 911 for immediate danger or urgent medical emergency. Ask a trusted adult for help if you are a young learner. Do not promise secrecy when safety is at stake. The course provides education only and does not collect or score personal symptoms.",
+      "Instructor demonstration: Create a fictional weekly chart for Avery with columns for demands, access barriers, chosen supports, and observations. On Monday Avery attends two noisy events with no break; Tuesday they have written instructions and a quiet lunch; Wednesday an unfamiliar appointment; Thursday ordinary study; Friday they report needing extra recovery time. Do not convert this chart into a symptom score. Notice that patterns can help a person reflect on demands, but the chart cannot identify a medical or psychiatric condition. A change in functioning may have many causes including physical illness, medication effects, sleep challenges, sensory stress or emotional distress. Encourage professional assessment when symptoms are persistent, worsening or concerning; do not make treatment decisions based on this class. Practice a supportive opening: 'I noticed you seem more tired lately. Would you like to talk, type, or take a break? I'm here if you want help finding support.' Accept a refusal while remaining appropriately available. If a person expresses immediate safety concerns, connect them to qualified crisis help promptly rather than promising secrecy. Help them use their chosen communication method if they want assistance. For a care appointment, ask about accessibility options: quiet waiting space if available, written information, preferred communication format and a trusted supporter if desired. A qualified provider can assess the concern and discuss options; the person should be involved in decisions. The independent exercise uses a fictional stressed college learner: distinguish an observation from an assumption, identify one practical support, suggest a qualified healthcare or counseling route, and name U.S. crisis resources if the scenario includes immediate danger or emotional crisis. The instructor checks safe boundaries, non-diagnosis and respectful listening."
+    ],
+    "visual": [
+      {
+        "label": "Different questions",
+        "text": "Developmental differences ≠ mental health condition ≠ physical illness; qualified assessment can clarify."
+      },
+      {
+        "label": "Support pathway",
+        "text": "Notice change → listen → reduce barriers → seek qualified help → urgent support if danger"
+      },
+      {
+        "label": "Arrange accessible care",
+        "text": "If a concerning change persists, help the person identify a qualified provider and request their preferred appointment communication."
+      }
+    ],
+    "practice": {
+      "scenario": "A college student who once enjoyed a club now seems exhausted and withdraws for weeks.",
+      "prompt": "How should a friend respond?",
+      "choices": [
+        "Assume withdrawal is simply an autistic trait.",
+        "Force the person to attend every meeting.",
+        "Diagnose the cause from their messages.",
+        "Check in privately and encourage appropriate support."
+      ],
+      "answer": 3,
+      "feedback": [
+        "Autism does not explain every change.",
+        "Pressure may worsen exhaustion.",
+        "A friend cannot diagnose the cause.",
+        "Correct: significant change warrants supportive attention."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What is true about autism and mental health conditions?",
+        "choices": [
+          "Autistic people cannot develop anxiety disorders.",
+          "Mental health symptoms should always be ignored.",
+          "Autism automatically means someone has depression.",
+          "They differ and may require separate care."
+        ],
+        "answer": 3,
+        "steps": [
+          "Separate developmental condition from mental health.",
+          "Recognize potential co-occurrence.",
+          "Encourage qualified care."
+        ],
+        "visual": "Autism + possible other conditions",
+        "tutor": "Avoid explaining everything using one label.",
+        "feedback": [
+          "Anxiety can co-occur.",
+          "New concerns deserve consideration.",
+          "Diagnosis alone cannot establish depression.",
+          "Correct: conditions may coexist and need attention."
+        ]
+      },
+      {
+        "prompt": "What is a useful first response to escalating fatigue?",
+        "choices": [
+          "Ask about demands and offer adjustments.",
+          "Assume every exhausted person has autism.",
+          "Add additional demands to build endurance.",
+          "Require the person to hide exhaustion."
+        ],
+        "answer": 0,
+        "steps": [
+          "Notice the demands.",
+          "Ask what support helps.",
+          "Review the situation and seek care if needed."
+        ],
+        "visual": "Demand → adjustment → recovery",
+        "tutor": "Do not diagnose from fatigue alone.",
+        "feedback": [
+          "Correct: reduce barriers and listen.",
+          "Fatigue can have many causes.",
+          "Extra demands can add strain.",
+          "Concealment is not recovery."
+        ]
+      },
+      {
+        "prompt": "Which observation is especially useful when seeking care?",
+        "choices": [
+          "A single trait common across many autistic people.",
+          "Sustained changes from their usual pattern.",
+          "A peer’s opinion about acceptable behavior.",
+          "A general stereotype about autism."
+        ],
+        "answer": 1,
+        "steps": [
+          "Recall the person’s usual patterns.",
+          "Describe the new change concretely.",
+          "Communicate to qualified support."
+        ],
+        "visual": "Usual pattern → notable change",
+        "tutor": "Clinicians need specific, relevant observations.",
+        "feedback": [
+          "A trait alone may not show a new concern.",
+          "Correct: a change can inform a clinician.",
+          "Peer judgment is not clinical evidence.",
+          "Stereotypes are not assessment."
+        ]
+      },
+      {
+        "prompt": "In the U.S., someone asks for crisis counseling during emotional distress. Which is appropriate?",
+        "choices": [
+          "Wait until their next scheduled school lesson.",
+          "Ask an online course to determine their risk.",
+          "Contact 988 for crisis support and guidance.",
+          "Promise never to seek outside support."
+        ],
+        "answer": 2,
+        "steps": [
+          "Recognize the need for immediate support.",
+          "Use a crisis service.",
+          "Use emergency services for immediate danger."
+        ],
+        "visual": "Distress → 988; immediate danger → 911",
+        "tutor": "Know the appropriate support pathway, not a diagnostic score.",
+        "feedback": [
+          "Delay may be unsafe.",
+          "A class cannot assess urgent personal risk.",
+          "Correct: 988 provides crisis assistance.",
+          "Safety can require involving appropriate help."
+        ]
+      },
+      {
+        "prompt": "Which accommodation may make a health appointment more accessible?",
+        "choices": [
+          "Speak exclusively to the caregiver.",
+          "Remove communication devices during examination.",
+          "Require eye contact before asking about symptoms.",
+          "Offer written details and preferred communication."
+        ],
+        "answer": 3,
+        "steps": [
+          "Identify communication preference.",
+          "Reduce unnecessary demands.",
+          "Invite the person’s own account."
+        ],
+        "visual": "Accessible communication → informed care",
+        "tutor": "A patient’s own responses matter.",
+        "feedback": [
+          "The patient deserves direct communication.",
+          "Devices can be necessary for symptoms and consent.",
+          "Eye contact is not a prerequisite.",
+          "Correct: access supports accurate communication."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NIMH — Autism spectrum disorder",
+        "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+      },
+      {
+        "title": "CDC — About Autism Spectrum Disorder",
+        "url": "https://www.cdc.gov/autism/about/"
+      },
+      {
+        "title": "National Autistic Society — Autistic fatigue",
+        "url": "https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults"
+      },
+      {
+        "title": "National Autistic Society — Anxiety",
+        "url": "https://www.autism.org.uk/advice-and-guidance/mental-health/anxiety"
+      },
+      {
+        "title": "988 Lifeline — Support for another person",
+        "url": "https://988lifeline.org/Help%20Someone%20Else/"
+      }
+    ]
+  },
+  {
+    "id": "aut-013",
+    "title": "Safety, body autonomy, consent and boundaries",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Practice accessible consent and privacy, and identify safe routes for reporting concerns.",
+    "reading": [
+      "Autistic people have the same right to dignity, bodily autonomy and safety as anyone else. Communication differences do not reduce this right. A person may communicate consent or refusal using speech, a device, sign, gesture or another independent method. Silence, freezing or absence of protest does not automatically show agreement. A respectful helper explains what they propose, asks permission and listens to the response.",
+      "Everyday support may involve personal space, movement, grooming or healthcare. Wherever possible, offer accessible choices and describe the next step before helping. If a person needs assistance with daily activities or communication, avoid treating their body, device or belongings as available for others to control. Respect privacy and follow applicable safeguarding procedures. For children, adults must also provide age-appropriate safeguarding education and appropriate supervision.",
+      "Teaching safety through predictable examples can help someone recognize unsafe requests: unwanted touch, a stranger requesting private details, someone insisting on secrecy about harmful actions, or a person refusing to return a communication tool. Teach multiple ways to ask for help and identify trusted adults or organizations. Do not put the responsibility for preventing abuse on the person experiencing it; staff and caregivers must act on concerns appropriately.",
+      "Practice fictional boundary statements, such as “stop,” “I need another helper,” “please explain first,” or “I want to leave.” Teach that a person can change their mind. If someone is in immediate danger or needs urgent medical assistance in the U.S., call 911. If you are a young learner, tell a trusted adult promptly when you feel unsafe. This lesson does not solicit personal experiences or offer individualized legal advice.",
+      "Instructor demonstration: Role-play an ordinary library interaction using fictional character cards rather than role-playing a disability. A helper offers to move a person's chair and belongings. The person selects 'no' on their communication board. The helper says 'Okay, I won't move your things. Would you like more room or something else?' The response may be another refusal; respect it. Now introduce a change: the person asks for help reaching a book. The helper explains what they propose and asks whether the person wants the book handed over. Consent for one action does not imply consent for unrelated actions, and the person can change their mind. Learn the distinction between consent, assent and refusal in age-appropriate support contexts: legal consent requirements vary and adults have safeguarding duties, while accessible explanation and responding respectfully to a person's expressed willingness or unwillingness remain important. This course does not resolve complex legal or clinical decisions. For safety education, show fictional examples of a stranger asking for a password, a person continuing unwanted touch, someone withholding communication access, or a demand to keep harmful actions secret. The safest next action may include leaving when safe, telling a trusted person, using an accessible communication method or seeking emergency help if urgent danger exists. Never ask learners to reveal real experiences as classroom practice. Staff must follow applicable safeguarding procedures and seek qualified guidance where needed. For independent work, design a fictional boundary card with several ways to say no, ask for help and identify a trusted route for assistance. Explain how a helper should respond to each message. Assess respectful communication and safety, not compliance."
+    ],
+    "visual": [
+      {
+        "label": "Accessible consent",
+        "text": "Explain → ask → wait → respect yes/no → check again when needed"
+      },
+      {
+        "label": "Reporting route",
+        "text": "Recognize concern → communicate to trusted person → use appropriate safety resources"
+      },
+      {
+        "label": "Confirm safe boundaries",
+        "text": "Identify an accessible way to withdraw permission or request another trusted helper during ordinary assistance."
+      }
+    ],
+    "practice": {
+      "scenario": "A support worker offers to adjust a person’s clothing. The person types “stop.”",
+      "prompt": "What should the worker do?",
+      "choices": [
+        "Stop and ask about a different acceptable option.",
+        "Ask another worker to hold the person still.",
+        "Continue because the task is important.",
+        "Remove the device until the task is done."
+      ],
+      "answer": 0,
+      "feedback": [
+        "Correct: refusal communicated independently deserves respect.",
+        "Gaining compliance by force is not acceptable ordinary support.",
+        "Importance does not erase consent.",
+        "Removing a tool blocks expression."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What counts as consent?",
+        "choices": [
+          "A freely given, accessible, reversible choice.",
+          "A lack of spoken objection from the person.",
+          "A helper deciding what would be convenient.",
+          "A person remaining still during an activity."
+        ],
+        "answer": 0,
+        "steps": [
+          "Explain the action in an accessible way.",
+          "Wait for agreement.",
+          "Respect withdrawal."
+        ],
+        "visual": "Explain → choice → confirmation",
+        "tutor": "Consent is more than lack of protest.",
+        "feedback": [
+          "Correct: consent can be communicated in different ways.",
+          "No spoken objection does not prove consent.",
+          "Convenience is not agreement.",
+          "Stillness can have many meanings."
+        ]
+      },
+      {
+        "prompt": "Before touching a person’s communication device, what should a helper do?",
+        "choices": [
+          "Assume all devices are public equipment.",
+          "Ask permission and explain the assistance.",
+          "Take it to encourage spoken responses.",
+          "Select messages without the user’s direction."
+        ],
+        "answer": 1,
+        "steps": [
+          "Recognize the access tool.",
+          "Ask permission.",
+          "Protect independent communication."
+        ],
+        "visual": "Device access → consent → assistance",
+        "tutor": "Treat communication tools respectfully.",
+        "feedback": [
+          "Availability does not remove ownership.",
+          "Correct: devices are an access tool and personal property.",
+          "Taking it blocks communication.",
+          "Message authorship belongs to the communicator."
+        ]
+      },
+      {
+        "prompt": "Which response supports a young learner who reports unwanted contact?",
+        "choices": [
+          "Dismiss it because they communicate differently.",
+          "Promise to tell no trusted adult about the concern.",
+          "Listen and seek appropriate safeguarding help.",
+          "Ask the learner to solve it without an adult."
+        ],
+        "answer": 2,
+        "steps": [
+          "Listen and stay calm.",
+          "Protect immediate safety.",
+          "Follow appropriate safeguarding processes."
+        ],
+        "visual": "Concern → safety → trusted adult",
+        "tutor": "Do not ask someone to carry an unsafe situation alone.",
+        "feedback": [
+          "Communication differences do not discredit reports.",
+          "Safety may require appropriate reporting.",
+          "Correct: adults are responsible for safeguarding.",
+          "Safety is not the child’s responsibility alone."
+        ]
+      },
+      {
+        "prompt": "A person initially agrees to a social activity but changes their mind. What is appropriate?",
+        "choices": [
+          "Demand a public explanation before allowing departure.",
+          "Insist the original agreement cannot be changed.",
+          "Treat refusal as a failure of social skills.",
+          "Respect the change and discuss alternatives if wanted."
+        ],
+        "answer": 3,
+        "steps": [
+          "Recognize the changed choice.",
+          "Respect the boundary.",
+          "Offer an optional alternative."
+        ],
+        "visual": "Yes can become no",
+        "tutor": "Changing one’s mind is normal.",
+        "feedback": [
+          "Public disclosure is unnecessary.",
+          "Consent is ongoing.",
+          "Refusal is a valid decision.",
+          "Correct: agreement can be changed."
+        ]
+      },
+      {
+        "prompt": "A person is injured and in immediate danger. What should a helper prioritize?",
+        "choices": [
+          "Urgent safe assistance, including 911 if needed.",
+          "Finishing the lesson before seeking help.",
+          "Collect detailed personal history for the class.",
+          "Waiting until the person can give an oral account."
+        ],
+        "answer": 0,
+        "steps": [
+          "Recognize immediate danger.",
+          "Access emergency support.",
+          "Provide accessible communication where safe."
+        ],
+        "visual": "Urgent danger → emergency help",
+        "tutor": "Do not delay necessary care because of a communication difference.",
+        "feedback": [
+          "Correct: immediate safety and medical needs come first.",
+          "A course is not emergency care.",
+          "Collecting personal details can delay help.",
+          "Speech is not required to obtain emergency assistance."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Autistic Self Advocacy Network — Self-determination",
+        "url": "https://autisticadvocacy.org/self-determination/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      },
+      {
+        "title": "ASHA — Augmentative and Alternative Communication",
+        "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      }
+    ]
+  },
+  {
+    "id": "aut-014",
+    "title": "Self-advocacy, choice and supported decision-making",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 40,
+    "objective": "Prepare an accessible self-advocacy request and distinguish support from substitute decision-making.",
+    "reading": [
+      "Self-advocacy means communicating one’s preferences, needs and rights in a way that works for the person. It can be a spoken request, a written message, pictures, a device, or a chosen supporter assisting with the process. The autistic person does not need to perform perfect communication to deserve meaningful choices.",
+      "Supported decision-making means help with understanding options, comparing choices or expressing a decision, while keeping the person at the center. A helper can explain a timetable, illustrate choices, or assist in creating a message, but the person’s own preference should guide what is communicated. Legal arrangements and consent rules vary and require professional advice in complex cases.",
+      "For a practical self-advocacy request, describe a task, identify a barrier, state a preferred support and ask when it can be tried. Example: “I want to join the meeting. I follow better with written notes. Can you send the agenda and discussion questions beforehand?” The person may choose to disclose a disability or not, depending on the setting and formal requirements.",
+      "When a request is declined, ask for the reason and explore alternatives. A trusted advocate, school disability team, disability service, workplace accommodation process or qualified professional may be helpful depending on the situation. A good support network offers information and respects the final choice when legally and safely possible. Practice only with fictional examples in this course.",
+      "Instructor demonstration: A fictional learner, Nina, wants to complete a community computer class. She has difficulty following directions when instructions change rapidly and asks a friend to help prepare a request. First identify the goal: complete the class project. Next identify the barrier: rapid spoken-only instructions. Then compare feasible supports: a printed guide, shared written updates, a recorded demonstration where permitted, or a short check-in. Nina chooses written updates, and the friend helps type a message in her own words. They review the message before sending it; Nina can delete anything, add detail or decline to send it. The helper's task is communication access, not choosing Nina's goals. In a planning meeting, a supporter may summarize options or slow down information if requested. They should not say 'Nina wants...' without confirming that the message reflects Nina's actual preference. If legal authority or safety requirements complicate a decision, seek appropriately qualified advice and preserve the person's participation to the greatest extent possible. Learn the difference between offering support and substituting judgment: offering support expands the ways a decision can be understood or communicated, whereas substituting judgment places someone else's preference in control. Practice with a fictional request for transportation, a workplace adjustment or a family outing. Write a short request that includes a desired activity, a concrete barrier, a chosen adjustment and an opportunity to review whether it helps. The instructor checks clarity, consent and feasibility. If a request is rejected, learners should practice asking for a reason and identifying a relevant support process rather than assuming every refusal is justified or escalating with unnecessary public disclosure."
+    ],
+    "visual": [
+      {
+        "label": "Request builder",
+        "text": "Task | barrier | preferred adjustment | trial and review"
+      },
+      {
+        "label": "Supported decision loop",
+        "text": "Options → accessible explanation → person’s choice → communicate → revisit"
+      },
+      {
+        "label": "Communicate the agreed request",
+        "text": "Let the person confirm the final wording and choose whether, when and through which channel it will be shared."
+      }
+    ],
+    "practice": {
+      "scenario": "A young adult wants to attend a club, but meetings are noisy. They ask a sibling to help draft an accommodation request.",
+      "prompt": "What should the sibling do?",
+      "choices": [
+        "Choose an adjustment without consulting the adult.",
+        "Help express the adult’s own preferred adjustment.",
+        "Tell the club every medical detail.",
+        "Make the decision whether the adult may attend."
+      ],
+      "answer": 1,
+      "feedback": [
+        "A helper should not replace the person’s voice.",
+        "Correct: support communication while respecting choice.",
+        "Broad disclosure is unnecessary.",
+        "The individual’s participation decision matters."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What is a self-advocacy request?",
+        "choices": [
+          "Accepting all supports without question.",
+          "Communicating a preference, need or right.",
+          "Matching everyone else’s communication style.",
+          "Waiting for others to guess every need."
+        ],
+        "answer": 1,
+        "steps": [
+          "Identify the desired outcome.",
+          "Express the barrier.",
+          "Ask for an accessible option."
+        ],
+        "visual": "Need → explicit request",
+        "tutor": "A request can be expressed in many modes.",
+        "feedback": [
+          "People may decline or change support.",
+          "Correct: advocacy can use any accessible method.",
+          "A typical style is not required.",
+          "Guessing is not reliable communication."
+        ]
+      },
+      {
+        "prompt": "Which statement is a useful accommodation request?",
+        "choices": [
+          "The class must be cancelled for everyone.",
+          "Everyone must guess why this task is difficult.",
+          "I need written directions for changing tasks.",
+          "I need every decision made without my input."
+        ],
+        "answer": 2,
+        "steps": [
+          "State the task.",
+          "Identify the access barrier.",
+          "Offer a practical adjustment."
+        ],
+        "visual": "Task + barrier + support",
+        "tutor": "Describe what would improve participation.",
+        "feedback": [
+          "Cancellation may not address the access need.",
+          "Guessing does not clarify what helps.",
+          "Correct: it names the barrier and support.",
+          "Removing choice is not necessarily helpful."
+        ]
+      },
+      {
+        "prompt": "A person uses AAC and asks someone to help compare options. What does that show?",
+        "choices": [
+          "The helper automatically owns the final decision.",
+          "They cannot understand any possible option.",
+          "Their communication should be bypassed.",
+          "They can make choices with accessible assistance."
+        ],
+        "answer": 3,
+        "steps": [
+          "Provide information accessibly.",
+          "Ask for their choice.",
+          "Respect their communication."
+        ],
+        "visual": "Information + support → person’s decision",
+        "tutor": "Help should enable decision-making.",
+        "feedback": [
+          "A helper’s role is not automatically substitution.",
+          "AAC does not establish comprehension limits.",
+          "Bypassing the person restricts agency.",
+          "Correct: receiving support is compatible with choice."
+        ]
+      },
+      {
+        "prompt": "A request is declined. What is a constructive next step?",
+        "choices": [
+          "Ask why and discuss possible alternatives.",
+          "Stop pursuing participation in every setting.",
+          "Share private records publicly to create pressure.",
+          "Assume the person has no right to ask."
+        ],
+        "answer": 0,
+        "steps": [
+          "Clarify the reason.",
+          "Explore relevant alternatives.",
+          "Seek qualified help if needed."
+        ],
+        "visual": "Request → reason → options",
+        "tutor": "A refusal may be the beginning of problem-solving.",
+        "feedback": [
+          "Correct: look for a pathway toward access.",
+          "A single denial need not end advocacy.",
+          "Privacy should be protected.",
+          "Requesting support is legitimate."
+        ]
+      },
+      {
+        "prompt": "How should a supporter handle a draft message?",
+        "choices": [
+          "Insert unrelated opinions as the person’s words.",
+          "Check that the person agrees with the draft.",
+          "Keep the message secret from the person.",
+          "Send it without checking their preference."
+        ],
+        "answer": 1,
+        "steps": [
+          "Draft accessibly.",
+          "Confirm understanding and approval.",
+          "Communicate only the agreed message."
+        ],
+        "visual": "Draft → confirm → share",
+        "tutor": "Support the communicator, not your own agenda.",
+        "feedback": [
+          "Opinions belong to their true author.",
+          "Correct: authorship and consent matter.",
+          "A person should know what is said on their behalf.",
+          "Checking prevents misrepresentation."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Autistic Self Advocacy Network — Self-determination",
+        "url": "https://autisticadvocacy.org/self-determination/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Self-advocacy",
+        "url": "https://autisticadvocacy.org/self-advocacy/"
+      },
+      {
+        "title": "ASHA — Augmentative and Alternative Communication",
+        "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      },
+      {
+        "title": "Job Accommodation Network — Neurodiversity",
+        "url": "https://askjan.org/disabilities/Neurodiversity.cfm"
+      }
+    ]
+  },
+  {
+    "id": "aut-015",
+    "title": "Myths, stigma and finding trustworthy professional support",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Evaluate claims about autism and locate qualified, ethical support without promising diagnosis or cure.",
+    "reading": [
+      "Autism misinformation may frame differences as a moral failure, claim that all autistic people think alike, or sell a miracle cure. A reliable source distinguishes evidence from opinion and explains limitations. Autism is a developmental disability; intervention and services may address particular challenges and improve quality of life, but this educational program cannot diagnose, prescribe or guarantee outcomes.",
+      "Think critically about claims. Ask whether the source has relevant professional expertise or lived experience, provides references to evidence, describes limitations and acknowledges variation. A testimonial can be valuable as an individual experience, but it cannot establish that an intervention is effective or safe for everyone. Be especially cautious about products promising guaranteed cures, encouraging abrupt discontinuation of prescribed care or asking for unnecessary private data.",
+      "When seeking assessment or assistance, start with a qualified healthcare professional or appropriate school team. Speech-language pathologists can assess communication needs; occupational therapists may assist with participation and functional access; and qualified mental health professionals can assess concerns such as persistent anxiety. Verify credentials, ask about experience with autistic people and seek accessible communication. Professional roles and services vary by location and needs.",
+      "Ask prospective providers how goals are chosen, how they respect consent and refusal, how they measure quality of life, and whether they protect confidentiality. A provider should be willing to explain options, costs and limitations; the person should be able to communicate concerns. If care seems unsafe or coercive, seek an appropriate second opinion or relevant oversight assistance. For urgent danger seek emergency support.",
+      "Instructor demonstration: Compare three fictional sources. Source A is a commercial ad promising all autistic people will become nonautistic in thirty days after purchasing a supplement, with no reliable evidence and a request for private medical records. Source B is an autistic adult explaining how written directions helped them work more comfortably; it is a personal account, not a claim about all autistic people. Source C is a qualified professional describing an individualized communication assessment, explaining credentials, preferences, safety limitations and how results will be reviewed. Ask what each source can and cannot establish. Reject impossible guarantees and unsafe demands, value lived experience as lived experience, and seek relevant expertise for individual clinical decisions. Learn the difference between scientific evidence, professional expertise and personal testimony: each can inform understanding, but none authorizes coercion or removes the need for consent and individual assessment. A credible clinical service should explain what is being assessed, how the person can communicate, what goals are proposed, and how confidentiality will be protected. Do not start, stop or replace prescribed treatment based on this course or an advertisement. If a person is concerned about a provider's advice, ask for clarification, seek a qualified second opinion and use relevant oversight or emergency channels if there is immediate harm. For independent practice, write five questions a fictional family might ask a prospective support provider: qualifications, communication access, person-led goals, refusal and privacy, plus how benefit and potential harm are monitored. The instructor checks that the learner can identify unsupported claims and that the questions are respectful. Avoid using private health information in training or treating quiz completion as a diagnostic screening."
+    ],
+    "visual": [
+      {
+        "label": "Evidence checklist",
+        "text": "Source expertise | evidence | limitations | individual consent | privacy"
+      },
+      {
+        "label": "Support navigation",
+        "text": "Concern → qualified provider or school team → accessible evaluation → informed choices"
+      },
+      {
+        "label": "Verify before acting",
+        "text": "Compare a claim with credible evidence, explain uncertainty and discuss possible services with qualified support."
+      }
+    ],
+    "practice": {
+      "scenario": "A social media advertisement promises an expensive supplement will cure every autism trait.",
+      "prompt": "How should the learner respond?",
+      "choices": [
+        "Submit personal medical details to the advertisement.",
+        "Buy immediately because the testimonial sounds convincing.",
+        "Check authoritative evidence and consult qualified care.",
+        "Stop prescribed care without discussing it with a clinician."
+      ],
+      "answer": 2,
+      "feedback": [
+        "Unnecessary disclosure can pose privacy risks.",
+        "A testimonial cannot establish safety or effectiveness.",
+        "Correct: evaluate a claim and consult qualified sources.",
+        "Abrupt medical changes may be unsafe."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which is a warning sign in a support advertisement?",
+        "choices": [
+          "Acknowledgment of limits and individual variation.",
+          "Explanation of professional qualifications.",
+          "Claims of guaranteed cure for everyone.",
+          "Inviting questions about possible risks."
+        ],
+        "answer": 2,
+        "steps": [
+          "Identify the certainty of the claim.",
+          "Look for credible evidence.",
+          "Seek qualified advice."
+        ],
+        "visual": "Guaranteed outcome? → verify evidence",
+        "tutor": "Be cautious of sweeping promises.",
+        "feedback": [
+          "Limitations are a mark of responsible communication.",
+          "Credentials can help evaluate expertise.",
+          "Correct: guaranteed universal outcomes are misleading.",
+          "Questions support informed choices."
+        ]
+      },
+      {
+        "prompt": "A student wants support for reliable communication. Who may help evaluate AAC access?",
+        "choices": [
+          "An online commenter who recommends one brand.",
+          "A seller without individual assessment experience.",
+          "A peer who chooses the fastest device.",
+          "A qualified speech-language pathologist and team."
+        ],
+        "answer": 3,
+        "steps": [
+          "Identify communication needs.",
+          "Seek relevant qualified support.",
+          "Consider the person’s preferences."
+        ],
+        "visual": "Need → qualified evaluation → accessible support",
+        "tutor": "Match the professional role to the concern.",
+        "feedback": [
+          "Online advice does not replace assessment.",
+          "A sales role does not establish clinical expertise.",
+          "Speed alone is not effective access.",
+          "Correct: appropriate communication professionals can help."
+        ]
+      },
+      {
+        "prompt": "Which question helps evaluate a provider’s approach?",
+        "choices": [
+          "How do you respect my preferences and refusal?",
+          "Will you share all my details with my peers?",
+          "Can you avoid explaining the reasons for services?",
+          "Can you guarantee that I will appear nonautistic?"
+        ],
+        "answer": 0,
+        "steps": [
+          "Check choice and goals.",
+          "Ask how consent is handled.",
+          "Review privacy and outcomes."
+        ],
+        "visual": "Goals + consent + evidence",
+        "tutor": "A good provider welcomes questions.",
+        "feedback": [
+          "Correct: consent and person-centered goals matter.",
+          "Unnecessary disclosure threatens privacy.",
+          "Clear explanation supports informed choice.",
+          "Conformity guarantees are inappropriate."
+        ]
+      },
+      {
+        "prompt": "An adult thinks they may be autistic and wants assessment. What should they do?",
+        "choices": [
+          "Assume every online comment confirms autism.",
+          "Find a qualified autism-informed clinician.",
+          "Ask a friend to issue a definitive diagnosis.",
+          "Take a course and treat completion as diagnosis."
+        ],
+        "answer": 1,
+        "steps": [
+          "Recognize the question.",
+          "Identify professional evaluation options.",
+          "Consider access needs for the visit."
+        ],
+        "visual": "Question → accessible qualified assessment",
+        "tutor": "Education can inform, not certify diagnosis.",
+        "feedback": [
+          "Online comments are not clinical evidence.",
+          "Correct: qualified assessment can address questions.",
+          "Friends cannot establish clinical diagnosis.",
+          "Learning certification is not assessment."
+        ]
+      },
+      {
+        "prompt": "What is the best interpretation of one person’s positive testimonial?",
+        "choices": [
+          "It proves the same support is safe for all.",
+          "It removes the need to ask about consent.",
+          "One experience is not universal evidence.",
+          "It establishes diagnosis for other people."
+        ],
+        "answer": 2,
+        "steps": [
+          "Respect lived experience.",
+          "Recognize the limits of anecdotes.",
+          "Evaluate additional evidence."
+        ],
+        "visual": "Personal story + evidence review",
+        "tutor": "Value experience without treating it as universal proof.",
+        "feedback": [
+          "General safety needs stronger evidence.",
+          "Consent remains essential.",
+          "Correct: individual testimony is limited evidence.",
+          "A story does not diagnose others."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC — About Autism Spectrum Disorder",
+        "url": "https://www.cdc.gov/autism/about/"
+      },
+      {
+        "title": "NIMH — Autism spectrum disorder",
+        "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+      },
+      {
+        "title": "CDC — Treatment and intervention for autism spectrum disorder",
+        "url": "https://www.cdc.gov/autism/treatment/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — About autism",
+        "url": "https://autisticadvocacy.org/about-asan/about-autism/"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      },
+      {
+        "title": "ASHA — Augmentative and Alternative Communication",
+        "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+      }
+    ]
+  },
+  {
+    "id": "aut-016",
+    "title": "Applied capstone: inclusive community event",
+    "track": "Autism & neurodiversity",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 50,
+    "objective": "Apply person-centered communication, sensory access, collaborative planning, safety and feedback in one integrated scenario.",
+    "reading": [
+      "Imagine a community learning center is planning a Saturday workshop. Participants include autistic adolescents and adults with varied communication methods, interests, sensory preferences and support needs. Some arrive with family, others independently. The workshop goal is to build a simple model and present a result. The organizer wants meaningful access rather than a single uniform participation requirement.",
+      "Before the event, send accessible, concrete information: start time, location, expected activities, available quiet space, bathroom location, what to bring and whom to contact about access. Offer to share a sample schedule. Ask about access preferences without asking for diagnostic details. Plan flexible roles, multiple response methods, predictable transitions and a voluntary break area that participants can enter and leave.",
+      "During the event, introduce instructions using a visual model, spoken or written steps and a clear choice of participation formats. Let each person communicate preferences independently. If someone becomes distressed, reduce unnecessary stimulation and offer space and access to chosen support. If there is an urgent medical or safety concern, follow appropriate emergency procedures; do not attempt clinical treatment or restraint as a course activity.",
+      "After the event, invite voluntary anonymous feedback focused on accessibility, quality of instruction and practical improvements. Ask what worked and what should change. Evaluate the workshop against the original objective, such as whether participants could complete or explain the model using a chosen method. Protect personal information, avoid declaring success solely because attendees appeared calm, and implement a revised plan for the next event.",
+      "Instructor demonstration: Build the event plan collaboratively on a board. The objective is to assemble a simple model and explain one design decision. Create a schedule with preparation, demonstration, guided practice, a voluntary break and an independent presentation. Assign meaningful optional roles such as organizer, designer, materials checker and presenter. A participant can answer through typing, pointing to a model, speaking, or another accessible method. An anxious attendee asks to see the room before the activity, so the organizer provides a brief orientation and an accessible route to a quiet location. Midway through, a projector fails. The facilitator tells participants what changed, explains what remains, and offers printed examples as an alternative. A volunteer notices someone covering their ears; rather than surrounding them, a helper offers less stimulation and preserves the person's communication device. If a medical emergency or immediate danger occurs, follow the facility's emergency procedure; ordinary support should not use physical force or restrict access. Afterward, participants can submit optional anonymous suggestions on access, instruction and comfort. A review note should record practical improvements, such as clearer directions next time, without storing diagnosis or private family information. For independent capstone work, design a fictional sixty-minute community event. Include a common learning goal, two distinct communication options, a sensory adjustment, a transition plan, an accessible consent or refusal process, an emergency pathway and a feedback method. Use a rubric of five dimensions: objective alignment, meaningful access, choice and consent, safety, and evidence-based review. The instructor checks that every choice serves access and that no claimed clinical competency or professional qualification is implied. This is applied educational preparation and not a substitute for clinical or professional training."
+    ],
+    "visual": [
+      {
+        "label": "Before / during / after",
+        "text": "Information and choice | accessible instruction and support | anonymous feedback and improvement"
+      },
+      {
+        "label": "Capstone scorecard",
+        "text": "Meaningful participation | communication access | sensory choice | consent | review"
+      },
+      {
+        "label": "Implement event improvements",
+        "text": "Use voluntary feedback to select one specific accessibility change, assign responsibility and review it at the next event."
+      }
+    ],
+    "practice": {
+      "scenario": "The organizer receives three requests: quieter seating, use of AAC during group presentation, and an early exit option.",
+      "prompt": "Which plan best meets the workshop objective?",
+      "choices": [
+        "Replace the model task with a single spoken exam.",
+        "Require everyone to sit in the quiet area.",
+        "Exclude participants who cannot remain until the end.",
+        "Offer those options while retaining the shared model task."
+      ],
+      "answer": 3,
+      "feedback": [
+        "A single spoken format creates barriers.",
+        "One setting cannot serve every preference.",
+        "An early exit option supports participation rather than exclusion.",
+        "Correct: flexible access preserves the meaningful objective."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What information is most useful before the workshop?",
+        "choices": [
+          "A requirement that everyone presents aloud.",
+          "Only the event slogan with no practical details.",
+          "Personal diagnostic details from all participants.",
+          "Schedule, location, tasks and access options."
+        ],
+        "answer": 3,
+        "steps": [
+          "Identify common uncertainties.",
+          "Provide concrete details.",
+          "Invite individual access requests."
+        ],
+        "visual": "What | where | when | support",
+        "tutor": "Help participants plan their own experience.",
+        "feedback": [
+          "Presentation modes can be flexible.",
+          "A slogan does not explain practical requirements.",
+          "Private diagnoses are not necessary for general access planning.",
+          "Correct: concrete information supports planning."
+        ]
+      },
+      {
+        "prompt": "A participant wants to show the model by typing rather than speaking. What should staff do?",
+        "choices": [
+          "Assess the typed explanation against the goal.",
+          "Assume no participation is possible.",
+          "Require oral speech before reviewing the model.",
+          "Score them only on eye contact."
+        ],
+        "answer": 0,
+        "steps": [
+          "Identify the shared objective.",
+          "Accept accessible evidence.",
+          "Assess the actual understanding."
+        ],
+        "visual": "Model → typed explanation → feedback",
+        "tutor": "Assess the skill, not the mode.",
+        "feedback": [
+          "Correct: typed communication can show understanding.",
+          "Alternative participation is possible.",
+          "Speech is not the task objective.",
+          "Eye contact is irrelevant to the model."
+        ]
+      },
+      {
+        "prompt": "A volunteer notices a participant is overwhelmed by multiple conversations. What is appropriate?",
+        "choices": [
+          "Gather several volunteers to question them at once.",
+          "Offer less stimulation and an optional quiet area.",
+          "Require them to remain until the task ends.",
+          "Remove their communication device to reduce noise."
+        ],
+        "answer": 1,
+        "steps": [
+          "Recognize possible overload.",
+          "Offer choices and space.",
+          "Preserve communication."
+        ],
+        "visual": "Overload → space + access",
+        "tutor": "Help before expecting explanations.",
+        "feedback": [
+          "Crowding can increase distress.",
+          "Correct: reduce demands and retain access.",
+          "Forced participation undermines safety and choice.",
+          "A device is a communication tool, not an obstacle."
+        ]
+      },
+      {
+        "prompt": "Which event feedback respects privacy?",
+        "choices": [
+          "Mandatory health history attached to names.",
+          "Recording each participant’s private conversation.",
+          "Optional comments on instruction and access.",
+          "Photographing every person without permission."
+        ],
+        "answer": 2,
+        "steps": [
+          "Define the review purpose.",
+          "Collect only relevant feedback.",
+          "Respect privacy and choice."
+        ],
+        "visual": "Feedback → access improvement",
+        "tutor": "Ask what worked, not for personal histories.",
+        "feedback": [
+          "Private health records are unnecessary.",
+          "Private conversation should not be captured.",
+          "Correct: useful feedback need not collect personal health data.",
+          "Images require appropriate consent."
+        ]
+      },
+      {
+        "prompt": "What shows that the revised workshop improved?",
+        "choices": [
+          "No one uses AAC during presentations.",
+          "No participant asks for a needed break.",
+          "Everyone hides movement and appears similar.",
+          "Greater access and comfort reported by participants."
+        ],
+        "answer": 3,
+        "steps": [
+          "Use the workshop objective.",
+          "Listen to participant feedback.",
+          "Check the effect of adjustments."
+        ],
+        "visual": "Outcomes + feedback → new plan",
+        "tutor": "Successful access includes asking for support when needed.",
+        "feedback": [
+          "AAC use can indicate successful communication.",
+          "A break request can show that a person feels safe to ask.",
+          "Conformity is not proof of access.",
+          "Correct: inclusion and well-being are meaningful outcomes."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Autistic Self Advocacy Network — Ethical Standards and Guidance",
+        "url": "https://autisticadvocacy.org/wp-content/uploads/2021/12/ACWP-Ethics-of-Intervention.pdf"
+      },
+      {
+        "title": "Autistic Self Advocacy Network — Self-determination",
+        "url": "https://autisticadvocacy.org/self-determination/"
+      },
+      {
+        "title": "ASHA — Autism and autism spectrum disorder",
+        "url": "https://www.asha.org/practice-portal/clinical-topics/autism/"
+      },
+      {
+        "title": "National Autistic Society — Meltdowns",
+        "url": "https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences"
+      },
+      {
+        "title": "National Autistic Society — Sensory differences",
+        "url": "https://www.autism.org.uk/learn/knowledge-hub/professional-practice/sensory-differences"
+      }
+    ]
+  }
+]

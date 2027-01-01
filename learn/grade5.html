@@ -197,4 +197,5 @@ let open=false;function guide(){if(!open){page(tabs("guide")+`<h1>For grown-ups<
 function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith("class/"))klass(h.slice(6));else if(h.startsWith("practice/"))practice(h.slice(9));else if(h.startsWith("test/"))start(h.slice(5));else if(h==="tests")tests();else if(h==="results")results();else if(h==="guide")guide();else home();document.title=($("h1")?.textContent||"Practice")+" | McLearn Grade 5"}
 document.addEventListener("submit",async e=>{const f=e.target;if(!f.dataset||!f.dataset.mlg)return;e.preventDefault();const key=f.dataset.mlg.slice(7),d=Object.fromEntries(new FormData(f)),r=await MLGate.add({scope:"grade5",key,title:"Grade 5: "+(L[key]||TEST[key]||{t:key}).t,who:S.who,learner:S.who,by:d.by,role:d.role,why:d.why},d.pin);if(r){f.querySelector(".mlg-msg").textContent=r;f.elements.pin.value="";return}route()});
 addEventListener("hashchange",route);route();
-}</script></body></html>
+}</script><script src="access.js" defer></script>
+</body></html>

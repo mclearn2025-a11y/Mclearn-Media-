@@ -209,4 +209,5 @@ switch(b.id){case'un':strokes.pop();pad();break;case'cl':strokes=[];pad();break;
 case'cpq':navigator.clipboard?.writeText(JSON.stringify(S.mine)).then(()=>$('[role=status]').textContent='Copied. Send it to your students.',()=>{$('#qc').value=JSON.stringify(S.mine);$('[role=status]').textContent='Select the code above and copy it.'});break;
 case'ldq':try{const A=JSON.parse($('#qc').value);if(!Array.isArray(A)||!A.length||A.length>100||!A.every(q=>typeof q.q==='string'&&[q.c,q.w].every(z=>Array.isArray(z)&&z.length===3&&z.every(s=>typeof s==='string'))))throw 0;S.mine=A.map(({q,c,w})=>({q,c,w}));save();msg='Quiz loaded.';desk()}catch{$('[role=status]').textContent='That code did not work. Copy all of it and try again.'}}});
 addEventListener('hashchange',route);route();
-}</script></body></html>
+}</script><script src="../access.js" defer></script>
+</body></html>

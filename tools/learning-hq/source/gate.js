@@ -16,7 +16,10 @@ function gtBlock(i, need, pass, old, open){
 /* ---------- Lessons in full courses ---------- */
 const GT_READY = {}, gtReady = (c, i) => { const k = c.id + ':' + i; if (!c.full) return false; if (GT_READY[k] === undefined) GT_READY[k] = ltReady(c, i) && !isPrimer(c); return GT_READY[k]; };
 const gtOpen = (c, i) => MLGate.has('course', ltKey(c, i));
-const ltBlocked = (c, i) => { if (!c.full || isPrimer(c)) return -1; const o = gtOld().c[c.id] || []; return gtBlock(i, j => gtReady(c, j), j => ltPassed(c, j), j => o.includes(j), j => gtOpen(c, j)); };
+/* Lessons about getting help, crisis and overdose are never locked, whatever came before them. */
+const GT_ALWAYS = {mental_wellness:/^(When and how to ask for help|Therapy and the people|Medicines, costs|Warning signs and 988|Five steps|Your safety and wellness plan|When someone says no)/, substance_recovery:/^(Dependence, withdrawal|Alcohol$|Opioids and fentanyl|Medicines, sedatives|Overdose|What treatment is|Safe withdrawal|Medicines for recovery|Choosing a good program|After a slip|Staying safe|How both are treated|Helping someone who has both|The first conversation|Children, pregnancy)/};
+const ltAlways = (c, i) => !!(GT_ALWAYS[c.id] && c.lessons[i] && GT_ALWAYS[c.id].test(c.lessons[i].title));
+const ltBlocked = (c, i) => { if (!c.full || isPrimer(c) || ltAlways(c, i)) return -1; const o = gtOld().c[c.id] || []; return gtBlock(i, j => gtReady(c, j), j => ltPassed(c, j), j => o.includes(j), j => gtOpen(c, j)); };
 /* Marking a lesson complete by hand works only where there is no test, or after the test is passed. */
 const ltMayMark = (c, i) => !c.full || isPrimer(c) || (ltBlocked(c, i) < 0 && (!gtReady(c, i) || ltPassed(c, i) || gtOpen(c, i) || (gtOld().c[c.id] || []).includes(i)));
 function ltLockedHTML(c, i, j){

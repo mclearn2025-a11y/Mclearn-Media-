@@ -34,6 +34,8 @@ const EXTRA_DEFAULTS = {
   management:{tags:['management','leadership','business','operations','finance for managers','strategy','coaching','change management','AI']},
   citizenship:{tags:['citizenship','naturalization','green card','permanent resident','civics test','N-400','USCIS','immigration','English test','ESL','civics','U.S. history']},
   ministry:{tags:['ministry','preaching','pastor','minister','sermon','Bible study','pastoral care','chaplain','ordination','church leadership','faith']},
+  mental_wellness:{tags:['mental health','wellness','stress','burnout','anxiety','depression','coping','therapy','self-care','caregivers','suicide prevention','parents','teens']},
+  substance_recovery:{tags:['addiction','substance use','drugs','alcohol','recovery','overdose','naloxone','opioids','treatment','families','co-occurring','dual diagnosis']},
   autism:{tags:['autism','neurodiversity','special education','parents','teachers','AAC','disability rights','Mississippi','homeschool']},
   nbpts_gifted:{tags:['teaching','educator','gifted','twice-exceptional','special education'],refs:[['National Board: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['National Association for Gifted Children','https://nagc.org/'],['National Center for Research on Gifted Education','https://ncrge.uconn.edu/']]},
   nbpts_ens_portfolio:{tags:['teaching','educator','special education','gifted','portfolio'],refs:[['National Board: The four components of certification','https://www.nbpts.org/certification/components/'],['National Board: General Portfolio Instructions (PDF)','https://www.nbpts.org/wp-content/uploads/2023/01/General-Portfolio-Instructions-1.1.pdf'],['National Board: Scoring Guide (PDF)','https://www.nbpts.org/wp-content/uploads/2021/05/NBPTS_Scoring_Guide.pdf']]},
@@ -105,6 +107,8 @@ const COURSE_VERSIONS = {
   nbpts_gifted:1,
   black_history:1,
   autism:1,
+  mental_wellness:1,
+  substance_recovery:1,
   ministry:1,
   citizenship:1,
   management:1,
@@ -843,7 +847,7 @@ function renderScreen(){
   const label = (NAV.find(n => n[0] === nav) || [0, ''])[1];
   $('#crumb').textContent = title || label || 'Learning Headquarters';
   document.title = (title || label || 'Home') + ' · McLearn Media Learning Headquarters';
-  $('#who').innerHTML = `<span class="av" aria-hidden="true">${esc((S.name || 'L')[0].toUpperCase())}</span><span>${esc(S.name || 'Learner')}</span>`; $('#who').setAttribute('aria-label', (S.name || 'Learner') + ': profile and settings');
+  $('#who').innerHTML = `<span class="av" aria-hidden="true" data-l="${esc((S.name || 'L')[0].toUpperCase())}"></span><span>${esc(S.name || 'Learner')}</span>`; $('#who').setAttribute('aria-label', (S.name || 'Learner') + ': profile and settings');
   closeMenu();
   if (render.ready) { window.scrollTo(0, 0); const h1 = main.querySelector('h1'); if (h1) h1.focus({preventScroll:true}); }
   render.ready = true;

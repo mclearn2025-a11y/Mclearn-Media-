@@ -1,0 +1,18 @@
+{
+  "id": "cod_dual_diagnosis",
+  "title": "Co-Occurring Disorders: Navigating Mental Illness & Substance Use Together",
+  "division": "original",
+  "category": "Mental Health, Wellness & Neurodiversity",
+  "type": "interactive-course",
+  "level": "Beginner to intermediate",
+  "route": "wellness.html#cod_dual_diagnosis",
+  "track": "Co-occurring disorders",
+  "lessons": 5,
+  "lesson_ids": ["cod-01", "cod-02", "cod-03", "cod-04", "cod-05"],
+  "assessment": {"questions_per_lesson": 5, "minimum_general": 4, "minimum_safety": 5, "safety_lesson_ids": ["cod-03", "cod-05"], "repeatable": true, "referrals_locked": false},
+  "privacy": {"fictional_inputs_only": true, "local_progress_opt_in": true, "health_symptom_collection": false, "coping_plan_saved": false},
+  "status": "Preview",
+  "requires_sme_review": true,
+  "evidence": {"reviews": [], "source_check_date": "2026-12-31 CST / 2027-01-01 UTC", "release_authorization": "HOLD"},
+  "scope": "Educational awareness only; no diagnosis, therapy, treatment, emergency response qualification, or accreditation."
+}

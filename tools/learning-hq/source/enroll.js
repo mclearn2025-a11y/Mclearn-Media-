@@ -32,11 +32,12 @@ const EN_GOALS = [...(typeof GOALS !== 'undefined' ? GOALS : []),
   {id:'bizmoney', label:'Run the money side of a small business', courses:['small_biz_money', 'entrepreneurship', 'management'], exam:false, why:'Bookkeeping, pricing and cash flow first, then planning and growth.'},
   {id:'history', label:'Learn Black history and culture', courses:['black_history'], exam:false, why:'A full high-school-level course with primary sources, discussion and projects.'},
   {id:'autism', label:'Understand and support autistic people', courses:['autism'], exam:false, why:'An education course for families, educators and autistic learners themselves. It does not diagnose.'},
+  {id:'wellness', label:'Take care of my mental health, or help someone', courses:['mental_wellness', 'substance_recovery'], exam:false, why:'Coping skills, finding care, recovery and how to support someone. Education, not medical care.'},
   {id:'homeschool', label:'Homeschool my child', courses:['money_basics', 'black_history', 'publishing', 'autism'], exam:false, why:'Pick courses for each child, then use the Homeschool tools to plan the year, keep logs and print a report card.'},
   {id:'explore', label:'I\'m not sure yet. Help me explore', courses:[], exam:false, why:'That is a great place to start. Take one or two classes from what caught your eye; you can add more any time.'}
 ].filter((g, i, a) => a.findIndex(x => x.id === g.id) === i);
 const EN_ROLE_GOAL = {hs:'college', college:'paycollege', teacher:'teach', adult:'workready', parent:'homeschool', owner:'business'};
-const EN_GOAL_AIM = {teach:'academic', gifted:'academic', esol:'academic', sped:'academic', lead:'academic', nbpts:'academic', college:'academic', history:'academic', autism:'academic',
+const EN_GOAL_AIM = {teach:'academic', gifted:'academic', esol:'academic', sped:'academic', lead:'academic', nbpts:'academic', college:'academic', history:'academic', autism:'academic', wellness:'academic',
   business:'business', bizmoney:'business', manage:'career', workready:'career', career:'career', write:'creative', money:'money', paycollege:'money', homeschool:'academic', explore:null};
 /* Teaching styles. The AI tutor (on-device or free cloud) follows the chosen style; the offline tutor always
    answers from the course's own lessons. */

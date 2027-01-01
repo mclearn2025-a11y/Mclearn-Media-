@@ -32,7 +32,7 @@ function mnSpanish(html, full, health, later = []){
   if (health) { const f = d.querySelector('.docfoot'), h = `<section class="page"><h1>Palabras de salud: inglés y español</h1><p class="warn"><b>Antes de usar estas palabras con pacientes:</b> las que dicen «Revisar» necesitan la aprobación de un revisor bilingüe calificado en salud. Este manual no sustituye a un intérprete médico, la capacitación supervisada ni los requisitos de licencia.</p><table><thead><tr><th>English</th><th>Español</th><th>Nota</th><th>Estado</th></tr></thead><tbody>${HTES.map(x => `<tr><td lang="en">${esc(x[0])}</td><td><b>${esc(x[1])}</b></td><td class="small">${esc(x[2] || '')}</td><td class="small">${x[3] === 'R' ? '<b>Revisar</b>' : 'Uso común'}</td></tr>`).join('')}</tbody></table></section>`; if (f) f.insertAdjacentHTML('beforebegin', h); else d.body.insertAdjacentHTML('beforeend', h); }
   return '<!DOCTYPE html>' + d.documentElement.outerHTML;
 }
-async function mnEsCourse(slug){ const c = bySlug(slug); if (!c || !ES_FULL.includes(c.id)) return null; 
+async function mnEsCourse(slug){ const c = bySlug(slug); if (!c || !ES_FULL.includes(c.id)) return null;
   const g = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }), [d, o] = await Promise.all([g(`courses/${c.id}.json`), g(`courses/${c.id}.es.json`)]); const k = mergeEs(d, o); if (k.lang !== 'es') throw new Error('Spanish text does not match'); return {c, k, title:o.title || (ES_COURSES[c.id] || {}).title || c.title}; }
 const ES_FULL = ['ai', 'entrepreneurship', 'filmmaking', 'leadership', 'music', 'publishing'];
 function mnFromEs(x){ const {c, k, title} = x; let n = 0;

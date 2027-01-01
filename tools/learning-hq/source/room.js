@@ -23,7 +23,7 @@ function roomHome(){
   all.forEach(e => { const id = (e.querySelector('h2') || {}).textContent || '';
     if (e.querySelector('#aimh')) roomFold(e, tx('Pick a goal', 'Elige una meta'), tx('We match courses to it', 'Te sugerimos cursos'), 'goal');
     else if (e.querySelector('#stgo')) roomFold(e, tx('All tools', 'Todas las herramientas'), tx('Games, languages, reading, rewards', 'Juegos, idiomas, lectura, premios'), 'tools');
-    else if (e.querySelector('a[href^="#schools/"]')) roomFold(e, tx('All schools', 'Todas las escuelas'), tx('Nine schools and academies', 'Nueve escuelas y academias'), 'schools');
+    else if (e.querySelector('a[href^="#schools/"]')) roomFold(e, tx('All schools', 'Todas las escuelas'), tx('Ten schools and academies', 'Diez escuelas y academias'), 'schools');
     else if (e.classList.contains('st-place')) roomFold(e, tx('Your state', 'Tu estado'), tx('For local rules and scores', 'Para reglas y puntajes locales'), 'state');
     else if (e.querySelector('a[href^="#lesson-management"]')) roomFold(e, tx('Real-life cases', 'Casos de la vida real'), tx('Use what you learned', 'Usa lo que aprendiste'), 'cases');
     else if (e.querySelector('a[href="#foundations"],a[href="#explore"]') && !e.querySelector('a[href="#videos"]')) roomFold(e, tx('My numbers', 'Mis números'), tx('Courses, lessons and questions', 'Cursos, lecciones y preguntas'), 'numbers');

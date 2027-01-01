@@ -1,0 +1,16 @@
+# McLearn original course. Folder tag 2015 is only a build number; the course id is "substance_recovery".
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parse
+DIS = 'Educational and awareness content only. McLearn Media is not a healthcare provider, detox facility, treatment center or accredited institution. This course does not diagnose, treat or replace licensed medical, mental health or addiction care. Stopping alcohol, benzodiazepines or some other substances suddenly can be dangerous. Talk with a medical professional first. In the U.S., call 911 in an emergency. Call or text 988 in a mental health or substance use crisis. For free, private treatment referrals at any hour, call SAMHSA at 1-800-662-4357.'
+META = {
+ "id":"substance_recovery","schema":2,"title":"Substance Use, Addiction and Recovery",
+ "tagline":"Understand addiction, spot the signs, act in an overdose, find treatment and help someone you love.",
+ "description":"A complete McLearn Media course for teens and adults in seven units: understanding addiction, knowing the substances, spotting the signs and responding to an overdose, treatment that works, coping and recovery, living with a mental health condition and a substance use disorder at the same time, and helping someone get help. " + DIS,
+ "objectives":["Explain addiction as a health condition, in words that respect people","Describe the main substances, their dangers and why mixing can kill","Spot patterns at home, at school and at work, and act in an overdose","Compare levels of care, medicines, therapy and groups, and choose a safe program","Use tools for cravings, triggers and slips, and build a life in recovery","Recognize when mental illness and substance use happen together, and ask for care for both","Talk with someone, set limits, protect children and look after yourself"],
+ "refs":[["National Institute on Drug Abuse: Drugs, Brains, and Behavior: The Science of Addiction","https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-recovery"],["SAMHSA: 2025 National Survey on Drug Use and Health","https://www.samhsa.gov/data/sites/default/files/reports/rpt57150/2025-nsduh-annual-national-html/2025-nsduh-annual-national.htm"],["CDC: Naloxone fact sheet","https://www.cdc.gov/stop-overdose/media/pdfs/2024/04/Naloxone-Fact-Sheet-508.pdf"],["National Institute of Mental Health: Finding Help for Co-Occurring Substance Use and Mental Disorders","https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health"],["SAMHSA National Helpline","https://www.samhsa.gov/find-help/helplines/national-helpline"],["FindTreatment.gov","https://findtreatment.gov/"]],
+ "reviewed":"2026-12-31",
+ "reviewStatus":"Complete McLearn Media course, waiting for review by a licensed addiction professional. Main facts, phone numbers and laws were checked on December 31, 2026 against NIDA, NIAAA, NIMH, SAMHSA, CDC, FDA, DEA, ADA.gov, U.S. Department of Labor and Mississippi Department of Mental Health pages. It has not been clinically reviewed yet.",
+ "legalNotice":{"date":"December 31, 2026","text":DIS,"lessons":[l["title"] for u in parse.course() for l in u["lessons"]]},
+ "finalTest":{"count":40,"note":"A 40-question mixed review of the whole course. Aim for 80 percent. It checks what you learned. It says nothing about your own health."},
+}

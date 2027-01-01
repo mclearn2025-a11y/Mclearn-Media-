@@ -1466,7 +1466,7 @@ body.calm .dt-pick{transition:none}@media(max-width:560px){.dt-streak{text-align
 .fam{margin:18px 0 6px;display:flex;flex-direction:column;gap:10px}
 .fam-face{--s:44px;width:var(--s);height:var(--s);flex:none;border-radius:50%;display:grid;place-items:center;font:800 calc(var(--s) * .36) var(--serif);color:#fff;background:linear-gradient(145deg,hsl(var(--h) 60% 46%),hsl(var(--h) 70% 22%));box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -6px rgba(0,0,0,.7);border:2px solid rgba(255,230,168,.55)}
 .fam-call{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:18px;background:linear-gradient(90deg,rgba(230,184,74,.18),rgba(230,184,74,.04));border:1px solid rgba(230,184,74,.45)}
-.fam-call>div{flex:1;min-width:190px;display:flex;flex-direction:column;gap:2px}.fam-call .label{color:var(--gold2)}.fam-call b{font:700 16px var(--serif);color:#fff3e0}.fam-call small{font-size:11px;color:#dfa6af}.fam-call.done{opacity:.85}
+.fam-call>div{flex:1;min-width:min(190px,100%);display:flex;flex-direction:column;gap:2px}.fam-call .label{color:var(--gold2)}.fam-call b{font:700 16px var(--serif);color:#fff3e0}.fam-call small{font-size:11px;color:#dfa6af}.fam-call.done{opacity:.85}
 .fam-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:10px}
 .fam-c{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;padding:12px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
 .fam-t{flex:1;min-width:150px;display:flex;flex-direction:column;gap:2px;font-size:12px;color:#f3d9dd}.fam-t>b{font:700 15px var(--serif);color:#fff3e0}.fam-t small{font-size:10px;color:#dfa6af}.fam-rec b{color:var(--gold1)}.fam-t em{font-size:12px;color:var(--gold1);margin-top:2px}
@@ -15187,5 +15187,6 @@ go(/^mcl-/.test(h) ? 'chess' : views.includes(qGame) ? qGame : LS.get('view', 'l
   tick(); setInterval(tick, 1000);
 })();
 </script>
+<script src="/learn/access.js" defer></script>
 </body>
 </html>

@@ -38,8 +38,9 @@ const RELATED = {
   jobsite_safety:['carpentry', 'electrician', 'plumbing', 'hvac'],
   carpentry:['jobsite_safety', 'electrician', 'small_biz_money'],
   thinking:['workkeys', 'prompting', 'leadership'],
+  mental_wellness:['substance_recovery', 'autism', 'thinking'], substance_recovery:['mental_wellness', 'community_health', 'autism'],
   prompting:['ai', 'publishing', 'entrepreneurship'], ai:['prompting', 'tech_plus', 'leadership'],
-  black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], citizenship:['black_history', 'civil_service', 'financial_literacy'], ministry:['black_history', 'leadership', 'autism'], cna:['medterm', 'workkeys', 'autism'], medterm:['cna', 'autism', 'workkeys'], civil_service:['workkeys', 'cna', 'electrician']
+  black_history:['publishing', 'autism'], autism:['praxis5355', 'mental_wellness'], citizenship:['black_history', 'civil_service', 'financial_literacy'], ministry:['black_history', 'leadership', 'autism'], cna:['medterm', 'workkeys', 'autism'], medterm:['cna', 'autism', 'workkeys'], civil_service:['workkeys', 'cna', 'electrician']
 };
 /* School of Education, grouped in the order teachers usually take the tests. */
 const EDU_GROUPS = [
@@ -91,6 +92,8 @@ const FORWHO = {
   cna:['Preparation for the state nurse aide (CNA) knowledge exam, plus what the skills test asks for. Your approved training program gives the hands-on practice.', 'People in or finishing a state-approved nurse aide training program, and anyone exploring a first job in healthcare.', 'Future nurse aides (CNAs)', true],
   citizenship:['Becoming a U.S. citizen and getting a green card: naturalization eligibility, Form N-400, honest legal help, green card paths, civics (2008 and 2025 tests), the English test, the interview and the oath.', 'Permanent residents preparing to naturalize, people working toward a green card, and families helping them. Education only, not legal advice; only USCIS decides cases.', 'Future citizens and green card applicants', true],
   ministry:['Calling and ordination paths, Bible study and interpretation, preaching, pastoral care, worship, church leadership, ethics and safeguarding, respectful across Christian traditions.', 'People sensing a call to ministry, licensed and lay ministers, deacons and chaplains in training. Ordination comes from your church, not this course.', 'Future and new ministers', true],
+  mental_wellness:['Understanding mental health, coping, finding care, supporting others and crisis help (education, not therapy).', 'Teens, adults, families, teachers and anyone who leads people.', 'Teens and adults', false],
+  substance_recovery:['Addiction, overdose response, treatment, recovery and helping someone (education, not medical care).', 'People who use, people in recovery, families, teachers and coworkers.', 'Teens and adults', false],
   autism:['Understanding autism and supporting autistic people (education, not diagnosis).', 'Families, teachers, caregivers and autistic learners.', 'Families, teachers and caregivers', false],
   financial_literacy:['Building, managing and protecting your money.', 'Anyone who wants a complete money foundation, from teens to adults.', 'Anyone building money skills', false],
   money_basics:['Budgeting and saving.', 'Anyone starting to manage their own money.', 'Anyone starting a budget', false],

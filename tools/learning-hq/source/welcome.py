@@ -58,6 +58,7 @@ ICONS = {
     'original': '<path d="M12 3l2.6 5.6L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.4-.7z"/>',
     'book': '<path d="M4 5c3-1.5 6-1.5 8 .5 2-2 5-2 8-.5v14c-3-1.5-6-1.5-8 .5-2-2-5-2-8-.5z"/><path d="M12 5.5v14"/>',
     'trades': '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/>',
+    'wellness': '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     'health': '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M12 9v5M9.5 11.5h5"/>',
     'family': '<circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c.5-4 3-6 5.5-6s5 2 5.5 6M13.5 20c.4-3 1.8-4.6 3.5-4.6s3.1 1.6 3.5 4.6"/>',
     'music': '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
@@ -76,7 +77,7 @@ ICONS = {
     'arrow': '<path d="M5 12h14M13 6l6 6-6 6"/>',
 }
 TINT = {'education': ('#a4471f', '#f6e4d8'), 'prep': ('#3d5f8a', '#e1e8f1'), 'business': ('#1f6a6a', '#dcefed'),
-        'arts': ('#8a3e66', '#f3e1ea'), 'humanities': ('#3f6b4f', '#e5eee6'), 'family': ('#8a6110', '#f6ead2'), 'trades': ('#6a5a1f', '#f1ecd6'), 'health': ('#9b2f45', '#f6e3e7')}
+        'arts': ('#8a3e66', '#f3e1ea'), 'humanities': ('#3f6b4f', '#e5eee6'), 'family': ('#8a6110', '#f6ead2'), 'trades': ('#6a5a1f', '#f1ecd6'), 'health': ('#9b2f45', '#f6e3e7'), 'wellness': ('#2b6b74', '#e0eff0')}
 
 
 ICONS['tools'] = '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'
@@ -353,7 +354,7 @@ def build(out_path):
 
     def pick_tile(s):
         c, t = TINT.get(s['id'], ('#8a3a1a', '#f6e3d6'))
-        short_names = {'education': 'Teacher exams', 'prep': 'ACT, SAT and careers', 'business': 'Business and money', 'arts': 'Film, music and writing', 'humanities': 'History and life', 'family': 'Family and homeschool', 'trades': 'Skilled trades', 'health': 'Healthcare and nursing'}
+        short_names = {'wellness': 'Mental health and recovery', 'education': 'Teacher exams', 'prep': 'ACT, SAT and careers', 'business': 'Business and money', 'arts': 'Film, music and writing', 'humanities': 'History and life', 'family': 'Family and homeschool', 'trades': 'Skilled trades', 'health': 'Healthcare and nursing'}
         return (f'<a class="pk" style="--c:{c}" href="./#schools/{s["id"]}"><span class="ic">{ico(s["icon"], 26)}</span>'
                 f'<b>{e(short_names.get(s["id"], s["name"]))}</b><small>{len(s["courses"])} course{"s" if len(s["courses"]) != 1 else ""}</small></a>') if s['id'] != 'family' else (
                 f'<a class="pk" style="--c:{c}" href="./#schools/{s["id"]}"><span class="ic">{ico(s["icon"], 26)}</span><b>{e(short_names["family"])}</b><small>Homeschool tools</small></a>')
@@ -442,7 +443,7 @@ def build(out_path):
 </div></section>
 
 <section class="s" id="schools" aria-labelledby="sh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Nine schools and academies, one campus</p><h2 id="sh">Whatever you are working toward, there is a school for it.</h2></div>
+  <div class="head"><div><p class="eyebrow">Ten schools and academies, one campus</p><h2 id="sh">Whatever you are working toward, there is a school for it.</h2></div>
   <p>McLearn is organized like a campus. Pick the school that fits your goal, and every course, tool and practice test you need is already inside.</p></div>
   <div class="schools">{''.join(school_card(s) for s in schools)}</div>
 </div></section>
@@ -499,6 +500,7 @@ def build(out_path):
 </div></footer>
 <script type="application/json" id="samples">{json.dumps(samples, ensure_ascii=False).replace('</', '<\\/')}</script>
 <script>{JS}</script>
+<script src="access.js" defer></script>
 </body>
 </html>
 """

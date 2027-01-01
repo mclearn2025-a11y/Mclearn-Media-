@@ -1,0 +1,16 @@
+.wc-help{border:3px solid #9b2f45;border-radius:14px;padding:12px 16px;margin:14px 0;font-size:1.02rem;line-height:1.9}.wc-help a{font-weight:700;text-decoration:underline;padding:4px 2px}
+.wc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}.wc-grid button.tile{text-align:left;cursor:pointer;font:inherit;color:inherit}
+.wc-form{display:grid;gap:14px}.wc-form label,.wc-two label{display:block;font-weight:700;margin-bottom:6px}.wc-form textarea{width:100%;box-sizing:border-box}
+.wc-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:10px 0}.wc-pace{font-size:1.8rem;font-weight:700;text-align:center;padding:26px 10px;border:3px solid currentColor;border-radius:18px}
+.wc-five li{margin:8px 0;font-size:1.1rem}.wc-card{font-size:1.35rem;font-weight:700;padding:20px;border:2px solid currentColor;border-radius:16px}
+.wc-chat p{padding:12px 16px;border-radius:14px;max-width:60ch;margin:8px 0}.wc-chat .them{border:2px solid currentColor;font-weight:600}.wc-chat .me{border-left:6px solid #2b6b74;margin-left:auto}.wc-chat .fb{font-size:.96rem;font-style:italic;padding-top:0}
+.wc-says{display:grid;gap:10px;margin:12px 0}.wc-says .btn{white-space:normal;text-align:left;justify-content:flex-start}.wc-keep{margin:10px 0}
+@media print{.wc-form textarea{border:1px solid #000;min-height:60px}}
+.av[data-l]::before,.kbd[data-l]::before{content:attr(data-l)}
+/* Room for the accessibility button, and a layout that still fits when the text is made much larger (access.js adds .mla-lg at 150% and up). */
+.side{padding-bottom:84px}
+@media(max-width:900px){body #mla-open{bottom:calc(94px + env(safe-area-inset-bottom))}body #mla-open b{display:none}}
+html.mla-lg .top{position:static;flex-wrap:wrap;height:auto}html.mla-lg .top .tools,html.mla-lg .top .tools:has(#themeBtn){flex:1 1 100%;flex-wrap:wrap;min-width:0;max-width:100%}html.mla-lg .top .searchbtn{position:static;max-width:100%}
+html.mla-lg .tabs{zoom:.62}html.mla-lg .schoollink{display:block;padding-right:12px}html.mla-lg main{min-width:0;overflow-wrap:anywhere}html.mla-lg .schoollink,html.mla-lg .btn{white-space:normal;flex-wrap:wrap;max-width:100%;width:auto}html.mla-lg .schoollink *{min-width:0}html.mla-lg main :is(b,span){overflow-wrap:anywhere}html.mla-lg main h1{font-size:clamp(1.5rem,6vw,2.2rem)}
+html.mla-lg .st-course{min-width:0;width:auto;flex-wrap:wrap}html.mla-lg main :is(div,ul,section):has(> .st-course){grid-template-columns:minmax(0,1fr)}html.mla-lg .chead{grid-template-columns:minmax(0,1fr);flex-wrap:wrap}html.mla-lg .chead>*{min-width:0;max-width:100%}
+html.mla-lg .ch-head{flex-direction:column;align-items:stretch}html.mla-lg .ch-ht{width:100%;flex:none}

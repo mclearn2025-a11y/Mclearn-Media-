@@ -39,6 +39,10 @@ if subprocess.run([sys.executable, os.path.join(SRC, '..', 'academy', 'grade5.py
 for f, args in (('grade5_bank.py', ['--check']), ('grade5_bank_check.py', []), ('grade5_page.py', ['--check'])):
     if subprocess.run([sys.executable, os.path.join(SRC, '..', 'academy', f), *args], capture_output=True).returncode: errors.append(f'Grade 5 practice and tests: {f} failed')
 if subprocess.run([sys.executable, os.path.join(SRC, '..', 'academy', 'build.py'), '--check'], capture_output=True).returncode: errors.append('learn/academy.html does not match tools/learning-hq/academy: run build.py there')
+# Applied wellness academy must rebuild exactly from source-backed class data.
+wellness = os.path.join(SRC, '..', 'wellness', 'build_academy.py')
+if subprocess.run([sys.executable, '-I', wellness, '--output', os.path.join(LEARN, 'wellness.html'), '--check'], capture_output=True).returncode:
+    errors.append('learn/wellness.html does not match wellness source data, or a curriculum check failed')
 # Pages built by their own scripts must match their sources too.
 for rel in ('electives/build.py', 'academy/build.py', 'academy/grade5_page.py', 'source/k12lessons.py'):
     r = subprocess.run([sys.executable, '-I', os.path.join(LEARN, '..', 'tools', 'learning-hq', rel), '--check'], capture_output=True, text=True)

@@ -2,7 +2,7 @@
 School names and course lists come from campus.js, so a new course that the script does not explain stops the build."""
 import os, json, re
 import tour_script
-SHORT = {'intro': 'Start', 'education': 'Education', 'prep': 'College and Career', 'trades': 'Skilled Trades', 'business': 'Business and Money', 'arts': 'Creative Arts', 'humanities': 'Humanities and Life', 'health': 'Healthcare', 'technology': 'Technology', 'family': 'Family and Homeschool', 'finish': 'Finish'}
+SHORT = {'intro': 'Start', 'education': 'Education', 'prep': 'College and Career', 'trades': 'Skilled Trades', 'business': 'Business and Money', 'arts': 'Creative Arts', 'humanities': 'Humanities and Life', 'health': 'Healthcare', 'wellness': 'Wellness', 'technology': 'Technology', 'family': 'Family and Homeschool', 'finish': 'Finish'}
 def build(outdir, learn, courses, schools, defaults):
     """courses: {id: {title, slug, description, division}}; schools: [{id, name, ids}]"""
     here = os.path.dirname(os.path.abspath(__file__)); stops, words = tour_script.read(); voice = json.load(open(os.path.join(here, 'tour-voice.json')))
@@ -35,9 +35,9 @@ def build(outdir, learn, courses, schools, defaults):
     page(here, outdir, 'trades-tour.html', L, {i: C[i] for i in got}, art + '\n' + open(os.path.join(here, 'trades-art.js'), encoding='utf-8').read(), CFG_TRADES)
     return len(out), len(C)
 TRADE = {'loop-start': 'Start', 'jobsite_safety': 'Safety', 'carpentry': 'Carpentry', 'electrician': 'Electrical', 'plumbing': 'Plumbing', 'hvac': 'Heating and Air', 'automotive': 'Automotive', 'welding': 'Welding', 'industrial': 'Industrial', 'utility': 'Water and Utilities', 'loop-finish': 'Finish'}
-CFG_ALL = {'page': 'tour.html', 'name': 'McLearn campus tour', 'open': 'Ride through all nine schools', 'cards': 'All nine schools', 'unit': 'school', 'back': ['./#schools', 'All schools'],
-  'led': {'intro': 'ALL ABOARD', 'education': 'EDUCATION', 'prep': 'COLLEGE + CAREER', 'trades': 'SKILLED TRADES', 'business': 'BUSINESS', 'arts': 'CREATIVE ARTS', 'humanities': 'HUMANITIES', 'health': 'HEALTHCARE', 'technology': 'TECHNOLOGY', 'family': 'HOMESCHOOL', 'finish': 'PICK A CLASS'},
-  'hook': {'education': 'Get ready for Praxis, Foundations of Reading and National Board.', 'prep': 'Practice for the ACT, digital SAT, WorkKeys and government job tests.', 'trades': 'Learn the safety, ideas and code behind electrical, plumbing, HVAC, carpentry and more.', 'business': 'Start a business, lead people and take charge of your money.', 'arts': 'Make a film, a song or a book you can finish and share.', 'humanities': 'Study Black history, autism, ministry, citizenship and clear thinking.', 'health': 'Learn medical terms, prepare for the CNA exam and explore 30 health careers.', 'technology': 'Start with computer basics, then try AI, networks, data and web pages.', 'family': 'A real School Day for every grade, K to 12, plus Study Hall and homeschool records.'}}
+CFG_ALL = {'page': 'tour.html', 'name': 'McLearn campus tour', 'open': 'Ride through all ten schools', 'cards': 'All ten schools', 'unit': 'school', 'back': ['./#schools', 'All schools'],
+  'led': {'intro': 'ALL ABOARD', 'education': 'EDUCATION', 'prep': 'COLLEGE + CAREER', 'trades': 'SKILLED TRADES', 'business': 'BUSINESS', 'arts': 'CREATIVE ARTS', 'humanities': 'HUMANITIES', 'health': 'HEALTHCARE', 'wellness': 'WELLNESS', 'technology': 'TECHNOLOGY', 'family': 'HOMESCHOOL', 'finish': 'PICK A CLASS'},
+  'hook': {'education': 'Get ready for Praxis, Foundations of Reading and National Board.', 'prep': 'Practice for the ACT, digital SAT, WorkKeys and government job tests.', 'trades': 'Learn the safety, ideas and code behind electrical, plumbing, HVAC, carpentry and more.', 'business': 'Start a business, lead people and take charge of your money.', 'arts': 'Make a film, a song or a book you can finish and share.', 'humanities': 'Study Black history, autism, ministry, citizenship and clear thinking.', 'health': 'Learn medical terms, prepare for the CNA exam and explore 30 health careers.', 'wellness': 'Learn to cope, get help and help someone: mental health, recovery and autism.', 'technology': 'Start with computer basics, then try AI, networks, data and web pages.', 'family': 'A real School Day for every grade, K to 12, plus Study Hall and homeschool records.'}}
 CFG_TRADES = {'page': 'trades-tour.html', 'name': 'Skilled trades loop', 'open': 'Ride the nine skilled trades', 'cards': 'All nine trades', 'unit': 'course', 'back': ['./#schools/trades', 'Trades school'],
   'led': {'loop-start': 'HARD HATS ON', 'jobsite_safety': 'JOBSITE SAFETY', 'carpentry': 'CARPENTRY', 'electrician': 'ELECTRICIAN', 'plumbing': 'PLUMBING', 'hvac': 'HEATING + AIR', 'automotive': 'AUTOMOTIVE', 'welding': 'WELDING', 'industrial': 'INDUSTRIAL', 'utility': 'WATER + UTILITY', 'loop-finish': 'PICK A TRADE'}, 'hook': {}}
 def page(here, outdir, name, out, C, art, cfg):
@@ -45,6 +45,6 @@ def page(here, outdir, name, out, C, art, cfg):
     data = 'const T = ' + json.dumps({'cfg': cfg, 'stops': out, 'c': C}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';'
     for k in ('name', 'open', 'cards'): h = h.replace(f'@@{k.upper()}@@', cfg[k])
     cur = lambda n: ' aria-current="page"' if cfg['page'] == n else ''
-    h = h.replace('@@BACK@@', f'<a href="{cfg["back"][0]}">{cfg["back"][1]}</a>').replace('@@SWITCH@@', f'<a href="tour.html"{cur("tour.html")}>All nine schools</a><a href="trades-tour.html"{cur("trades-tour.html")}>Nine skilled trades</a>')
+    h = h.replace('@@BACK@@', f'<a href="{cfg["back"][0]}">{cfg["back"][1]}</a>').replace('@@SWITCH@@', f'<a href="tour.html"{cur("tour.html")}>All ten schools</a><a href="trades-tour.html"{cur("trades-tour.html")}>Nine skilled trades</a>')
     h = h.replace('@@MIN@@', str(mins)).replace('/*DATA*/', data).replace('/*ART*/', art)
     open(os.path.join(outdir, name), 'w', encoding='utf-8').write(h)

@@ -158,5 +158,6 @@ addEventListener('hashchange', () => { const i = T.stops.findIndex(s => s.id ===
 const first = Math.max(0, T.stops.findIndex(s => s.id === location.hash.slice(1))); go(first, false, true); load(first); if (first) $('#openp').textContent = 'Start at ' + T.stops[first].title + ', then keep riding.'; paint(); requestAnimationFrame(tick);
 }
 </script>
+<script src="access.js" defer></script>
 </body>
 </html>

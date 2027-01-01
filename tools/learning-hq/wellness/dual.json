@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "cod-01",
+    "title": "Understanding Dual Diagnosis (Why They Overlap)",
+    "track": "Co-occurring disorders",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Explain co-occurring disorders, overlapping symptoms and complex relationships without assuming a single cause or assigning diagnoses.",
+    "reading": [
+      "Co-occurring disorders, sometimes called dual diagnosis, describes a person experiencing both a substance use disorder and another mental health disorder. A substance use disorder involves a clinically significant pattern affecting health or everyday responsibilities; it is not established by one instance of use, another person's disapproval, or an educational quiz. A mental health disorder can affect thoughts, emotions, behavior or daily functioning in many ways. Someone may have more than two conditions at the same time, and co-occurrence does not determine their character, competence or goals. General learners and helpers can understand these terms and locate appropriate care, but diagnosis belongs to qualified healthcare professionals. This academy assesses educational knowledge. No course exercise requests a health disclosure or calculates a personal symptom score.",
+      "There is no single universal causal sequence. NIMH describes several ways the conditions may overlap: shared genetic and environmental influences such as adversity can contribute to vulnerability; someone may use substances in response to distress; and substance use may contribute to changes affecting mental health. Timing differs from person to person. Sometimes a mental health condition precedes substance use; sometimes the substance-related difficulty appears first; sometimes both develop in a context of shared stressors. Experiencing one condition increases risk for some people but does not make the other inevitable. Neither a relative nor a teacher should try to determine a person's original cause with certainty from a single story. Think of three possible pathways interacting with strengths, supports, environmental demands and health circumstances rather than an automatic cycle.",
+      "The effects can also overlap. For example, someone may experience disturbed sleep, trouble concentrating, changes in energy or social withdrawal in connection with mental health difficulties, patterns of substance use, a medication effect, stress or another medical concern. Withdrawal, intoxication and independent mental health symptoms can sometimes resemble one another; a qualified provider considers the timing, circumstances and wider health information. A person may report short-term relief after using a substance, but later symptoms or substance-related risks can worsen for some people; this is not inevitable for everyone. Relief is not evidence of safe or effective treatment. Do not advise someone to stop suddenly or adjust a medication as a response to classroom learning: some forms of withdrawal, notably alcohol withdrawal, may become life-threatening and require medical assessment. Concerns about potential withdrawal warrant prompt qualified medical guidance; immediate physical danger or emergency in the United States calls for 911.",
+      "Worked case: Devon tells a trusted friend that after losing their job they began having racing thoughts and feeling overwhelmed and began using alcohol more frequently. They also say that over time their sleep became disrupted and they miss appointments. The friend cannot infer whether racing thoughts or distress preceded a diagnosable disorder, whether alcohol contributed to sleeping difficulties, whether another health factor is involved or whether both mental and substance-related disorders are present. A useful response is to acknowledge what Devon reports, ask whether help locating qualified services is welcome, and encourage evaluation by a provider experienced in both areas. The friend can offer concrete assistance such as transportation without requiring disclosure to the rest of the community. If a clinician identifies both conditions, care choices should account for how each may affect the person's well-being and recovery.",
+      "Transfer the principle to two fictional service settings. In a classroom, a learner requesting a quieter location does not need to be classified by health status; accessible assistance can be offered on its own merits. In a workplace, a supervisor observing missed responsibilities may discuss support privately and use established processes without assigning an illness. These examples show that practical access and qualified assessment can proceed together. A person's priorities may include employment, connection, safer routines, relationships or health goals, and a recovery-oriented conversation honors their priorities. NIMH and SAMHSA identify co-occurring concerns as treatable and support individualized evaluation of both areas. This does not mean one treatment plan suits everyone, or that recovery can be guaranteed within a specified time. The key educational skill is distinguishing a possible overlap from a demonstrated diagnosis and choosing a practical, compassionate next action."
+    ],
+    "visual": [
+      {
+        "label": "Co-occurrence",
+        "text": "Mental health and substance use disorders may exist together."
+      },
+      {
+        "label": "Possible pathways",
+        "text": "Shared vulnerabilities, distress-related use, and effects of use on mental health."
+      },
+      {
+        "label": "Clinical distinction",
+        "text": "Similar symptoms can have different causes; qualified assessment considers both."
+      }
+    ],
+    "practice": {
+      "prompt": "Which response is best?",
+      "choices": [
+        "Listen and offer help finding care for both concerns.",
+        "Wait until Devon establishes a diagnosis independently.",
+        "Tell Devon to discontinue alcohol immediately alone.",
+        "Decide job loss is the only medical cause."
+      ],
+      "answer": 0,
+      "feedback": [
+        "This treats both concerns seriously without diagnosing or assuming a causal sequence.",
+        "A person does not need a self-diagnosis to access professional support.",
+        "Withdrawal can be dangerous; a provider should assess safe options.",
+        "Job loss could contribute to stress, but more information and assessment are needed."
+      ],
+      "scenario": "Devon says that after losing a job, they began drinking more often in hopes of quieting racing thoughts. Devon has disrupted sleep and wants help finding guidance."
+    },
+    "questions": [
+      {
+        "prompt": "What does co-occurring disorders mean here?",
+        "choices": [
+          "A substance use disorder plus another mental disorder.",
+          "Any work-related stress with a sleep problem.",
+          "Two episodes of the same mental disorder during a lifetime.",
+          "Any use of alcohol alongside temporary sadness."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This is the coexistence described by the official health sources.",
+          "These observations do not establish either clinical disorder.",
+          "The term here specifically refers to mental and substance disorders together.",
+          "Use and sadness do not establish the two diagnosed conditions."
+        ],
+        "steps": [
+          "Distinguish the clinical conditions from single experiences of distress or use.",
+          "This is the coexistence described by the official health sources.",
+          "One or both conditions need qualified evaluation before diagnosis."
+        ],
+        "visual": "Mental disorder + substance use disorder.",
+        "tutor": "Focus on the key distinction: Distinguish the clinical conditions from single experiences of distress or use."
+      },
+      {
+        "prompt": "How can substance use and mental health distress influence one another?",
+        "choices": [
+          "Only genetics matters in both conditions.",
+          "Shared risks and two-way influences may matter.",
+          "The conditions cannot influence one another.",
+          "One disorder always causes the other disorder."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Environmental and social factors also can matter.",
+          "Research identifies several possible pathways without establishing one cause for everyone.",
+          "They can interact through several possible pathways.",
+          "There is no universal causal sequence."
+        ],
+        "steps": [
+          "Their interaction is complex and differs across individuals.",
+          "Research identifies several possible pathways without establishing one cause for everyone.",
+          "Shared risks and influences in both directions are possible, not inevitable."
+        ],
+        "visual": "Shared factors; distress → use; use → mental health.",
+        "tutor": "Focus on the key distinction: Their interaction is complex and differs across individuals."
+      },
+      {
+        "prompt": "What can disrupted sleep establish about a person’s diagnosis?",
+        "choices": [
+          "It confirms a specific mental health disorder.",
+          "It rules out any clinically significant condition.",
+          "It is a concern with several possible causes.",
+          "It always proves a substance use disorder."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Several mental and physical factors can affect sleep.",
+          "A symptom does not establish the absence of illness.",
+          "Sleep disruption alone cannot distinguish medical, behavioral or psychiatric explanations.",
+          "Sleep is not a sufficient diagnostic basis."
+        ],
+        "steps": [
+          "A symptom can be shared by multiple different causes.",
+          "Sleep disruption alone cannot distinguish medical, behavioral or psychiatric explanations.",
+          "Qualified professionals consider context and timeline."
+        ],
+        "visual": "One observation → multiple possible explanations.",
+        "tutor": "Focus on the key distinction: A symptom can be shared by multiple different causes."
+      },
+      {
+        "prompt": "Why is reported short-term relief not proof of safe treatment?",
+        "choices": [
+          "A course score confirms the person's health risks.",
+          "Feeling motivated rules out all longer-term harms.",
+          "Someone else's relief proves the long-term option is safe.",
+          "Temporary relief can mask later health risks."
+        ],
+        "answer": 3,
+        "feedback": [
+          "A knowledge score cannot identify an individual's health risks.",
+          "Motivation and subjective feelings do not determine medical safety.",
+          "One person's experience does not establish a safe approach for another.",
+          "Perceived short-term relief does not establish long-term safety or effectiveness; qualified evaluation can consider both concerns and risks."
+        ],
+        "steps": [
+          "Distinguish immediate subjective relief from longer-term health and functioning.",
+          "Perceived short-term relief does not establish long-term safety or effectiveness; qualified evaluation can consider both concerns and risks.",
+          "Discuss both health and substance-related concerns with a qualified provider; withdrawal and prescription changes need individual guidance."
+        ],
+        "visual": "Short-term relief → possible later risk; qualified assessment addresses both.",
+        "tutor": "Think about the difference between temporary relief and evidence of safe treatment."
+      },
+      {
+        "prompt": "Which support action is appropriate in an ordinary classroom?",
+        "choices": [
+          "Provide written instructions and private support.",
+          "Select and manage medical treatment for the learner.",
+          "Assign a disorder based on missed assignments.",
+          "Require a public account of substance use."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The educator can improve access without determining the learner’s diagnosis.",
+          "Treatment decisions exceed a general educator's role.",
+          "Academic attendance cannot establish a diagnosis.",
+          "Disclosure is unnecessary to provide ordinary accessibility."
+        ],
+        "steps": [
+          "Offer reasonable access without requiring a health label.",
+          "The educator can improve access without determining the learner’s diagnosis.",
+          "Clinical concerns can be referred separately through appropriate routes."
+        ],
+        "visual": "Access support ≠ diagnosis.",
+        "tutor": "Focus on the key distinction: Offer reasonable access without requiring a health label."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NIMH: Finding Help for Co-Occurring Substance Use and Mental Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health"
+      },
+      {
+        "title": "SAMHSA: Managing Life with Co-Occurring Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/mental-health/serious-mental-illness/co-occurring-disorders"
+      },
+      {
+        "title": "SAMHSA: Co-Occurring Disorders and Other Health Conditions (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/substance-use/treatment/co-occurring-disorders"
+      },
+      {
+        "title": "NIH MedlinePlus: Alcohol withdrawal (source reviewed 2027-01-01)",
+        "url": "https://medlineplus.gov/ency/article/000764.htm"
+      },
+      {
+        "title": "SAMHSA: Crisis Help and Emergency Guidance (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      }
+    ]
+  },
+  {
+    "id": "cod-02",
+    "title": "How to Spot Co-Occurring Patterns",
+    "track": "Co-occurring disorders",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Describe concrete observations and time relationships, distinguish recognition from assessment, and respond to emergency signs without delay.",
+    "reading": [
+      "Recognizing possible co-occurring concerns is not the same as screening for or diagnosing illness. A general learner or trusted helper can notice changes in daily life, listen to a person's concerns and encourage access to qualified care. A clinician may conduct a comprehensive assessment that addresses mental health, substance use, medical history, current medications, functioning, social circumstances and safety. The clinician may use appropriately validated screening and assessment methods; this educational course intentionally does not include symptom checklists, scoring thresholds, individual interpretations or diagnostic labels. Do not use attendance, behavior, mood, appearance, disability or culture alone to classify someone. A person can experience major distress even when their outward performance appears unchanged, and an observable change in functioning may have nonclinical explanations.",
+      "Recognize patterns by separating what happened from what it might mean. An observable statement might be, “On several mornings this month, the employee has missed a regular team meeting.” An interpretation could be, “The employee is using alcohol to cope with depression.” The first is a concrete workplace event; the second is an unverified conclusion about health and motivation. If the individual independently reports feeling distress and using substances in ways that cause problems, the helper can acknowledge both concerns without deciding which diagnosis exists. Ask a private, open question such as, “Would you like support finding someone qualified to discuss both concerns?” Do not ask coworkers to investigate the person, secretly collect medical details, demand proof of care or treat a voluntary disclosure as authorization to share that information publicly.",
+      "Timing matters because different circumstances may affect similar experiences. A person might report anxiety that began before substance use, symptoms arising after a change in use, or changing sleep and energy during multiple life events. The timeline may help a qualified provider evaluate possible independent mental disorders, effects related to a substance, withdrawal, other health contributors or combinations. Clinicians may revisit assessment over time and revise the care plan when more information becomes available. Do not tell someone they must first reach a certain period without substance use before seeking mental health care. Acute or ongoing concerns deserve appropriate support. Honest disclosure to a qualified clinician about relevant use and prescribed medication, where appropriate, can help the clinician review safety including possible interactions.",
+      "Distinguish nonurgent recurring concerns from immediate danger. A fictional learner who reports ongoing worry and increased substance use while remaining physically stable can be encouraged to arrange a qualified visit soon. Someone who is hard to wake, not breathing normally, experiencing a seizure or otherwise medically unstable needs emergency assistance rather than an ordinary appointment. In the United States, call 911 and follow emergency dispatcher guidance for immediate danger or a medical emergency. If a suspected opioid overdose occurs, naloxone when available can reverse opioid overdose; follow the product instructions or dispatcher guidance and obtain emergency help even if the person becomes responsive. For a behavioral health, suicide-related or substance use crisis without immediate physical danger, 988 provides trained crisis support. If you suspect an immediate danger or medical emergency, do not wait to determine a diagnosis.",
+      "Worked example: Sam, a student with part-time work, voluntarily says they have missed shifts, felt worried for weeks, and now feel they need “something stronger” to sleep. The educator cannot infer which substance Sam is referring to or whether it is a prescribed medication. The educator can respond, “Thank you for letting me know. Would you like help finding a qualified provider or school support?” The educator can discuss written course instructions or an established support process without asking the student to report substance use history to the class. If the student is a minor, follow applicable school safeguarding and privacy procedures, and involve appropriate adults or services as required. Transfer the skill to a community setting: identify the observable pattern, distinguish it from assumptions, ask what support is welcome, and select routine or urgent resources according to the actual situation. A course score is never evidence of personal safety. This decision-making sequence is designed to promote early recognition and access, not to establish a clinical diagnosis."
+    ],
+    "visual": [
+      {
+        "label": "Observe",
+        "text": "Concrete change, own-baseline and voluntary report."
+      },
+      {
+        "label": "Do not infer",
+        "text": "The cause could be mental health, substance-related, medical or contextual."
+      },
+      {
+        "label": "Respond",
+        "text": "Qualified care; 988 behavioral crisis; 911 for immediate danger."
+      }
+    ],
+    "practice": {
+      "prompt": "What should the educator do?",
+      "choices": [
+        "Refuse support until the student stops using alcohol.",
+        "Discuss support and qualified care for both concerns.",
+        "Determine which illness started the problem.",
+        "Tell classmates to observe the student's behavior."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Care access should not be conditioned on an unqualified cessation requirement.",
+        "Sam can access educational help and healthcare for overlapping concerns without assuming which substance is involved or publicly labeling Sam.",
+        "Timing and cause require qualified assessment.",
+        "Peer surveillance unnecessarily exposes privacy and does not diagnose illness."
+      ],
+      "scenario": "Sam, a student working part-time, reports missed shifts and says they feel they need something stronger to sleep. Sam asks privately where to get qualified help. The substance and cause are not established."
+    },
+    "questions": [
+      {
+        "prompt": "Which note is an observation rather than a clinical inference?",
+        "choices": [
+          "The learner is hiding a substance disorder.",
+          "A learner missed three classes this month.",
+          "The learner does not value education.",
+          "The learner's worry proves alcohol dependence."
+        ],
+        "answer": 1,
+        "feedback": [
+          "This is an assumed diagnosis and intention.",
+          "This describes attendance without inferring illness or motive.",
+          "This is an unsupported judgment about character.",
+          "Worry alone does not establish dependence."
+        ],
+        "steps": [
+          "Describe a concrete event that can be verified.",
+          "This describes attendance without inferring illness or motive.",
+          "Leave health explanations to a qualified provider."
+        ],
+        "visual": "Observable fact ≠ inferred motive.",
+        "tutor": "Focus on the key distinction: Describe a concrete event that can be verified."
+      },
+      {
+        "prompt": "Why can a symptom timeline be helpful?",
+        "choices": [
+          "It gives an educator authority to diagnose.",
+          "It makes medical assessment unnecessary for complex symptoms.",
+          "It helps a clinician distinguish possible contributing circumstances.",
+          "It establishes one inevitable causal direction."
+        ],
+        "answer": 2,
+        "feedback": [
+          "A timeline does not confer clinical competence.",
+          "Other contributing factors can still require assessment.",
+          "Timing can inform evaluation without proving the cause by itself.",
+          "Different pathways may overlap in different people."
+        ],
+        "steps": [
+          "Similar symptoms may arise in different circumstances.",
+          "Timing can inform evaluation without proving the cause by itself.",
+          "Clinicians consider the sequence alongside wider health information."
+        ],
+        "visual": "Timeline + context + professional assessment.",
+        "tutor": "Focus on the key distinction: Similar symptoms may arise in different circumstances."
+      },
+      {
+        "prompt": "Which step fits an educator noticing recurring concerns?",
+        "choices": [
+          "Tell the learner to solve every concern alone.",
+          "Share suspected diagnosis with classmates.",
+          "Administer a diagnostic test and choose treatment.",
+          "Discuss changes privately and offer referral help."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Reasonable educational and referral support can reduce barriers.",
+          "Unnecessary disclosure can worsen stigma and undermine trust.",
+          "Clinical decisions and assessment are outside this role.",
+          "The educator can support access without acting as a clinician."
+        ],
+        "steps": [
+          "Stay within the education role and protect the learner's privacy.",
+          "The educator can support access without acting as a clinician.",
+          "Encourage qualified evaluation and offer reasonable academic help."
+        ],
+        "visual": "Observation → private support → appropriate care.",
+        "tutor": "Focus on the key distinction: Stay within the education role and protect the learner's privacy."
+      },
+      {
+        "prompt": "A person is unresponsive and breathing abnormally. What response fits in the U.S.?",
+        "choices": [
+          "Call 911 and follow emergency dispatcher instructions.",
+          "Use a classroom activity to assess their risk.",
+          "Schedule a routine care visit next month.",
+          "Wait to see if normal breathing resumes independently."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Emergency assistance is needed immediately, with naloxone for suspected opioid overdose if available.",
+          "Educational scoring cannot assess an emergency.",
+          "Routine scheduling is not sufficient for acute medical danger.",
+          "Waiting may delay life-saving assistance."
+        ],
+        "steps": [
+          "This is an immediate medical emergency.",
+          "Emergency assistance is needed immediately, with naloxone for suspected opioid overdose if available.",
+          "Do not delay emergency assistance to determine which substance or illness is involved."
+        ],
+        "visual": "Abnormal breathing or unresponsiveness → 911.",
+        "tutor": "Focus on the key distinction: This is an immediate medical emergency."
+      },
+      {
+        "prompt": "Which resource fits urgent behavioral crisis without immediate medical danger?",
+        "choices": [
+          "Ask classmates to jointly assess the person's diagnosis.",
+          "Call or text 988 for trained crisis support.",
+          "Wait for final course test results.",
+          "Seek general appointment information next week."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A group cannot diagnose or provide crisis intervention.",
+          "988 is designed for mental health, suicide and substance use crisis support.",
+          "Education completion does not determine crisis need.",
+          "Urgent concerns warrant timely trained assistance."
+        ],
+        "steps": [
+          "Distinguish crisis support from routine referral and physical emergency response.",
+          "988 is designed for mental health, suicide and substance use crisis support.",
+          "In the United States 988 offers trained crisis assistance."
+        ],
+        "visual": "Behavioral health crisis → 988.",
+        "tutor": "Focus on the key distinction: Distinguish crisis support from routine referral and physical emergency response."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NIMH: Finding Help for Co-Occurring Substance Use and Mental Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health"
+      },
+      {
+        "title": "SAMHSA: Co-Occurring Disorders and Other Health Conditions (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/substance-use/treatment/co-occurring-disorders"
+      },
+      {
+        "title": "SAMHSA TIP 42: Substance Use Disorder Treatment for People With Co-Occurring Disorders (2020) (source reviewed 2027-01-01)",
+        "url": "https://library.samhsa.gov/sites/default/files/SAMHSA_Digital_Download/PEP20-02-01-004.pdf"
+      },
+      {
+        "title": "SAMHSA: Crisis Help and Emergency Guidance (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "SAMHSA: 988 Frequently Asked Questions (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/mental-health/988/faqs"
+      },
+      {
+        "title": "CDC: Preventing Opioid Overdose and Emergency Response (source reviewed 2027-01-01)",
+        "url": "https://www.cdc.gov/overdose-prevention/prevention/index.html"
+      },
+      {
+        "title": "CDC: Five things to know about naloxone (source reviewed 2027-01-01)",
+        "url": "https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html"
+      }
+    ]
+  },
+  {
+    "id": "cod-03",
+    "title": "How Integrated Treatment Works",
+    "track": "Co-occurring disorders",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Describe coordinated, individualized treatment models, the roles of qualified professionals, and safe choices for finding and engaging in care.",
+    "reading": [
+      "Integrated treatment describes coordinated attention to both mental health and substance use needs. Some programs provide both services in one setting; others coordinate across qualified providers so they can support compatible goals. A person's needs, preferences, risks, medical conditions, access to services, responsibilities and recovery priorities influence what arrangement is appropriate. SAMHSA describes integrated, comprehensive and person-centered care as a best-practice approach. Its professional guidance also recognizes that research results vary and some individuals may benefit from a different coordinated arrangement. The point is to reduce fragmented care and overlooked needs, not insist every person needs an identical clinic, provider or treatment. A general learner may compare options and ask useful questions, but cannot select clinical treatment for another person.",
+      "A qualified care team may include a primary care provider, appropriately licensed mental health or substance use specialists, prescribers, support professionals and peer recovery workers according to local rules and individual services. Clinical assessment establishes the relevant concerns, including any urgent medical needs, and may be adjusted over time. A person can ask who coordinates the overall plan, how the providers communicate with permission, how mental health and substance use concerns will both be addressed, what costs or accessibility barriers exist and whom to contact if concerns worsen between appointments. Clinical decisions and necessary information sharing should follow appropriate consent, professional and legal requirements. Peer support can complement clinical care with lived-experience connection and practical encouragement; it does not automatically authorize diagnosis, prescribing or replacing the clinician.",
+      "Treatment options can include evidence-supported behavioral therapies, medications and case management. NIMH identifies cognitive behavioral therapy (CBT), contingency management and motivational interviewing (MI) among approaches that may help people with co-occurring disorders. CBT can help examine relationships between thoughts, feelings and behavior and practice alternative responses with a qualified therapist. MI is a collaborative counseling approach that explores the person's reasons and readiness for change, rather than imposing goals. Contingency management involves structured reinforcement of agreed treatment goals under an appropriate program. These methods are examples, not personal recommendations or a one-size-fits-all menu. Prescribers may use medications for certain mental health conditions and substance use disorders, including FDA-approved medications for opioid use disorder. The specific benefits, risks, interactions and choices require individualized clinical assessment. Never use another person's treatment, alter a prescription or attempt to manage withdrawal on the basis of this course.",
+      "Medical stabilization and withdrawal management are distinct from long-term recovery. A clinician may recommend medically supervised withdrawal care when indicated; abruptly stopping alcohol or benzodiazepines in some situations can cause dangerous withdrawal. A person concerned about withdrawal should obtain prompt healthcare guidance rather than attempt a home schedule based on a lesson. If severe confusion, seizures or another immediate medical emergency occurs, call 911 in the United States. Treatment settings can range from outpatient appointments, more intensive outpatient or partial hospital programs, and residential services to inpatient hospital care. Appropriate placement depends on clinical needs and circumstances, not a ranking where a larger facility is automatically more effective. Costs, accessibility, transportation and continuity matter.",
+      "Worked case: Maya has a therapist for persistent anxiety, a qualified substance use provider and a prescriber. She wants support coordinating appointments while retaining control over her healthcare decisions. A suitable educational plan is to help her ask how her providers can communicate securely with her permission, which professional handles medication questions, and whether a peer support group fits her preferences. If clinic hours conflict with work, she can ask about alternatives and transportation before assuming she cannot participate. Her providers can review medication and substance-related concerns together while Maya identifies her priorities. A helper might offer a ride if asked; that helper should not decide medication changes or disclose her history. Transfer the lesson: compare two fictional programs, one of which treats one concern but refuses coordination and one of which can explain a responsible pathway for addressing both. Ask how each program evaluates needs, offers accessible services and coordinates follow-up. A quality referral may include different providers rather than one location, so evaluate the actual communication and individual fit. Consent-based coordination, qualified clinical oversight, and person-directed recovery goals are the guiding principles. No program can promise an identical result for every person or authorize a course graduate to provide treatment."
+    ],
+    "visual": [
+      {
+        "label": "Care plan",
+        "text": "Person-directed goals, qualified assessment and shared decision making."
+      },
+      {
+        "label": "Coordination",
+        "text": "Mental health, substance use and medical providers communicate appropriately."
+      },
+      {
+        "label": "Treatment options",
+        "text": "Evidence-supported therapy, medication and levels of care chosen by clinicians."
+      }
+    ],
+    "practice": {
+      "prompt": "Which question best supports Maya's coordinated care?",
+      "choices": [
+        "Can my peer group decide my medications?",
+        "Should I discontinue treatment before my providers speak?",
+        "How do providers coordinate care with permission?",
+        "Which one provider can eliminate all risk?"
+      ],
+      "answer": 2,
+      "feedback": [
+        "Peer support does not confer prescribing authority.",
+        "Medication or other treatment changes require qualified guidance.",
+        "This directly addresses coordination and preserves Maya's involvement in decisions.",
+        "No provider can guarantee that every risk disappears."
+      ],
+      "scenario": "Maya sees a therapist, a substance use provider and a prescriber. She wants them to coordinate care and is interested in peer recovery support."
+    },
+    "questions": [
+      {
+        "prompt": "What is the central aim of integrated treatment?",
+        "choices": [
+          "Use the same intervention for everyone.",
+          "Remove the person's involvement in all decisions.",
+          "Coordinate care for both types of concerns.",
+          "Address only the first diagnosis made."
+        ],
+        "answer": 2,
+        "feedback": [
+          "People have different circumstances and treatment needs.",
+          "Person-directed care includes meaningful participation.",
+          "Integrated care considers the person's mental and substance-related needs together.",
+          "This may leave important needs unaddressed."
+        ],
+        "steps": [
+          "Look for mental and substance-related needs to be addressed coherently.",
+          "Integrated care considers the person's mental and substance-related needs together.",
+          "One location is not the only possible arrangement."
+        ],
+        "visual": "Both needs → coordinated individualized care.",
+        "tutor": "Focus on the key distinction: Look for mental and substance-related needs to be addressed coherently."
+      },
+      {
+        "prompt": "Which approach is identified by NIMH as relevant for co-occurring conditions?",
+        "choices": [
+          "An inspirational slogan repeated daily as standalone therapy.",
+          "Medication chosen through a discussion forum.",
+          "Coercive confrontation by a family member.",
+          "Cognitive behavioral therapy or motivational interviewing."
+        ],
+        "answer": 3,
+        "feedback": [
+          "A slogan is not equivalent to a therapeutic approach.",
+          "Prescribing requires individual clinical assessment.",
+          "This is not an evidence-supported clinician-guided treatment plan.",
+          "NIMH identifies both among possible behavioral therapies for co-occurring conditions."
+        ],
+        "steps": [
+          "Distinguish named clinician-guided options from informal promises.",
+          "NIMH identifies both among possible behavioral therapies for co-occurring conditions.",
+          "CBT, motivational interviewing and contingency management may be appropriate for some patients."
+        ],
+        "visual": "Evidence-supported therapies → qualified provider.",
+        "tutor": "Focus on the key distinction: Distinguish named clinician-guided options from informal promises."
+      },
+      {
+        "prompt": "How does an appropriately qualified prescriber support treatment?",
+        "choices": [
+          "Review individual medication benefits and risks.",
+          "Select medication through class votes.",
+          "Promise that one medication resolves both diagnoses.",
+          "Recommend sharing prescriptions among friends."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Individual clinical assessment supports appropriate medication decisions.",
+          "A group opinion cannot assess individual medication risks.",
+          "Effects and treatment needs vary across individuals.",
+          "Using another person's prescription can be unsafe."
+        ],
+        "steps": [
+          "Medication review is a clinical decision, not a helper's role.",
+          "Individual clinical assessment supports appropriate medication decisions.",
+          "The clinician considers the person's circumstances and possible health risks."
+        ],
+        "visual": "Medication concern → individual clinical review.",
+        "tutor": "Focus on the key distinction: Medication review is a clinical decision, not a helper's role."
+      },
+      {
+        "prompt": "What is medically supervised withdrawal management?",
+        "choices": [
+          "Proof a person must attend inpatient care.",
+          "Medical care for withdrawal when clinically indicated.",
+          "A home schedule generated by a course.",
+          "A complete substitute for every aspect of ongoing recovery support."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Clinical needs determine the appropriate level of care.",
+          "Providers determine the appropriate setting and treatment according to withdrawal risk.",
+          "A general course cannot assess individual withdrawal risks.",
+          "Withdrawal management alone does not address every recovery need."
+        ],
+        "steps": [
+          "Separate immediate clinical stabilization from ongoing recovery support.",
+          "Providers determine the appropriate setting and treatment according to withdrawal risk.",
+          "Some withdrawal requires medical assessment because risks can be serious."
+        ],
+        "visual": "Withdrawal concern → medical assessment and indicated care.",
+        "tutor": "Focus on the key distinction: Separate immediate clinical stabilization from ongoing recovery support."
+      },
+      {
+        "prompt": "Which question helps compare care programs?",
+        "choices": [
+          "Can you promise permanent success for everyone?",
+          "Can I skip all qualified clinical assessment?",
+          "How do you coordinate care for both concerns?",
+          "Will you share my information publicly?"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Such promises cannot be guaranteed.",
+          "Assessment may be critical to appropriate individualized care.",
+          "This identifies whether and how concerns are addressed together.",
+          "Information sharing should follow appropriate consent and privacy rules."
+        ],
+        "steps": [
+          "Look for qualified assessment, collaboration and accessibility.",
+          "This identifies whether and how concerns are addressed together.",
+          "Ask how each program addresses both concerns and follows up."
+        ],
+        "visual": "Needs + coordination + access.",
+        "tutor": "Focus on the key distinction: Look for qualified assessment, collaboration and accessibility."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NIMH: Finding Help for Co-Occurring Substance Use and Mental Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health"
+      },
+      {
+        "title": "SAMHSA: Managing Life with Co-Occurring Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/mental-health/serious-mental-illness/co-occurring-disorders"
+      },
+      {
+        "title": "SAMHSA TIP 42: Substance Use Disorder Treatment for People With Co-Occurring Disorders (2020) (source reviewed 2027-01-01)",
+        "url": "https://library.samhsa.gov/sites/default/files/SAMHSA_Digital_Download/PEP20-02-01-004.pdf"
+      },
+      {
+        "title": "NIMH: Psychotherapies (source reviewed 2027-01-01)",
+        "url": "https://www.nimh.nih.gov/health/topics/psychotherapies"
+      },
+      {
+        "title": "SAMHSA: Types of Treatment (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/learn-about-treatment/types-of-treatment"
+      },
+      {
+        "title": "SAMHSA: Finding Quality Treatment (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/learn-about-treatment/finding-quality-treatment"
+      },
+      {
+        "title": "FDA: Medications for Opioid Use Disorder (source reviewed 2027-01-01)",
+        "url": "https://www.fda.gov/drugs/food-and-drug-administration-overdose-prevention-framework/medications-opioid-use-disorder"
+      },
+      {
+        "title": "NIH MedlinePlus: Alcohol withdrawal (source reviewed 2027-01-01)",
+        "url": "https://medlineplus.gov/ency/article/000764.htm"
+      },
+      {
+        "title": "FDA: Benzodiazepine boxed warning and safe use (source reviewed 2027-01-01)",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+      }
+    ]
+  },
+  {
+    "id": "cod-04",
+    "title": "Daily Coping & Relapse Prevention for Both",
+    "track": "Co-occurring disorders",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Apply a fictional recovery-oriented support plan using optional low-risk coping tools, recognize their limits and choose timely care when concerns recur.",
+    "reading": [
+      "Daily coping can support a person's recovery and well-being alongside qualified treatment. In co-occurring disorders, a stressful experience may interact with difficult emotions, substance-related urges, changes in sleep or other concerns. Triggers can be internal states, social situations, practical barriers, environmental cues or particular demands; experiences vary. A trigger is not proof that someone will return to use, and a return to use does not make the person a failure. The term relapse may refer to the return of clinical symptoms, return to substance use or both depending on the individual context. This class teaches fictional coping decisions, not a personal relapse prediction or medical plan. No private journals, symptom ratings, substance-use logs or urge scores are collected.",
+      "A healthy support plan can include feasible routines, regular rest, meals, activity as accessible, meaningful relationships and a route to qualified help. One common peer-recovery mnemonic is HALT: hungry, angry, lonely, tired. It can make it easier to pause and notice everyday unmet needs. A fictional person who has skipped meals, feels irritated and has had little rest may consider a meal, a pause or contact with a trusted support if those are feasible and suitable. HALT is an optional reminder, not a validated diagnostic screen, comprehensive risk assessment or independently proven treatment for co-occurring disorders. People may have relevant triggers outside those four categories, including physical symptoms, medication effects, discrimination, grief or financial stress. Do not assume HALT explains every recurrence of distress or urge.",
+      "Grounding is another optional technique for directing attention to the present moment. For example, a fictional learner can choose to notice a neutral nearby sound or the contact of their feet with the floor, or simply look around a comfortable place. It is reasonable to stop or choose a different calming activity if grounding feels uncomfortable or worsens distress. It is not intended to force someone to describe trauma, relive an experience or carry out clinical exposure work. A grounding or relaxation activity cannot treat an overdose, determine whether someone has withdrawal, eliminate substance-related risk or replace a clinician-guided treatment plan. If severe physical symptoms or immediate danger are present, seek emergency assistance rather than trying coping exercises first.",
+      "A return-to-use or symptom recurrence plan discussed with qualified providers might identify personally relevant triggers, available supports, how to contact the care team, and emergency pathways. If the person describes worsening symptoms or a return to substance use, encourage timely professional guidance rather than blame, secrecy or independently changing medication. Opioid overdose risk can rise after an interruption in use if tolerance has changed; immediate suspected overdose requires emergency response, including 911 in the United States and naloxone if available for suspected opioid overdose, using product or dispatcher guidance. Some forms of withdrawal, including alcohol or benzodiazepine withdrawal, can be dangerous; a healthcare provider should evaluate medically appropriate next steps. Neither a recurrence nor a safety concern should be addressed solely with a self-help lesson.",
+      "Worked scenario: Elena completes a tense work shift, missed an ordinary meal, feels exhausted and wants support rather than turning to an old coping pattern. A possible fictional sequence is to pause in a safe place, recognize hunger and fatigue if that is her own experience, choose a feasible ordinary restorative action and contact a trusted recovery support or qualified provider if urges or symptoms are concerning. She might also review realistic workplace demands and ask about scheduling or transportation barriers. Her preferred option could differ from someone else's. This is not a rule for preventing all return to use. The relevant lesson is making a considered choice while preserving access to existing clinical care. Transfer to a community learner who describes overlapping stressors: relationship conflict, a noisy environment and limited access to appointments. An optional coping exercise may help settle immediate distress, but changing the environment, arranging accessible care or connecting to social support can address concrete barriers. Ask whether the chosen action fits the concern, respects personal preference, stays within helper qualifications and clearly states urgent escalation. Recovery-oriented planning supports meaningful goals over time and allows adaptation; it does not require someone to eliminate all difficult feelings or manage every situation without assistance. A general education activity cannot certify health status, recovery progress or personal safety."
+    ],
+    "visual": [
+      {
+        "label": "Pause",
+        "text": "Optional HALT reminder recognizes possible everyday needs."
+      },
+      {
+        "label": "Choose",
+        "text": "Grounding, ordinary restorative action, trusted connection or practical change."
+      },
+      {
+        "label": "Escalate",
+        "text": "Contact qualified care for recurrence; emergencies require emergency services."
+      }
+    ],
+    "practice": {
+      "prompt": "What is the most appropriate educational coping choice?",
+      "choices": [
+        "Change medication independently after an overwhelming shift.",
+        "Assume hunger explains every symptom and choose no other help.",
+        "Treat HALT as a clinical relapse score.",
+        "Pause, address ordinary needs and contact support."
+      ],
+      "answer": 3,
+      "feedback": [
+        "Medication decisions require qualified clinical guidance.",
+        "More than one circumstance may contribute to distress or urges.",
+        "The mnemonic is not a validated risk assessment or treatment.",
+        "This uses a flexible coping approach without promising that urges will disappear."
+      ],
+      "scenario": "Elena has had a tense shift, missed an ordinary meal, feels tired and wants to respond to a familiar urge using a different form of support."
+    },
+    "questions": [
+      {
+        "prompt": "What is the role of the HALT reminder?",
+        "choices": [
+          "A replacement for professional treatment planning.",
+          "A formal test for diagnosing co-occurring mental and substance disorders.",
+          "A guaranteed method for preventing every recurrence.",
+          "A reminder to consider everyday unmet needs and supports."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Clinical care and individualized planning may still be needed.",
+          "It is not a diagnostic or clinical assessment tool.",
+          "No simple reminder guarantees prevention.",
+          "HALT can support reflection; it does not diagnose or predict outcomes."
+        ],
+        "steps": [
+          "Identify its scope as an optional peer-recovery mnemonic.",
+          "HALT can support reflection; it does not diagnose or predict outcomes.",
+          "Possible hunger, anger, loneliness or fatigue can prompt a support choice."
+        ],
+        "visual": "Hunger • anger • loneliness • tiredness.",
+        "tutor": "Focus on the key distinction: Identify its scope as an optional peer-recovery mnemonic."
+      },
+      {
+        "prompt": "Which statement describes grounding appropriately?",
+        "choices": [
+          "Notice present surroundings if that feels comfortable.",
+          "Force a detailed description of traumatic events.",
+          "Use its effect to diagnose a person’s condition.",
+          "Use it to replace emergency medical assistance."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Grounding can be optional, flexible and supportive without a promised clinical effect.",
+          "Grounding is not forced trauma recall.",
+          "The response does not establish a diagnosis.",
+          "Emergencies require trained assistance instead."
+        ],
+        "steps": [
+          "Grounding is a voluntary present-focused activity, not medical treatment.",
+          "Grounding can be optional, flexible and supportive without a promised clinical effect.",
+          "A person may adapt or stop if the activity is uncomfortable."
+        ],
+        "visual": "Present moment → choice → adapt.",
+        "tutor": "Focus on the key distinction: Grounding is a voluntary present-focused activity, not medical treatment."
+      },
+      {
+        "prompt": "Someone returns to use while experiencing worsening distress. What response fits?",
+        "choices": [
+          "Declare that all previous recovery progress is lost.",
+          "Encourage timely contact with their qualified care team.",
+          "Keep the situation secret regardless of danger.",
+          "Tell them to alter their medication without guidance."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Recovery can involve setbacks without erasing the person's progress.",
+          "The person's team can assess health risks and appropriate next steps.",
+          "Safety concerns may require professional or emergency help.",
+          "Medication choices require individual clinical assessment."
+        ],
+        "steps": [
+          "Take recurrence seriously without shame or clinical assumptions.",
+          "The person's team can assess health risks and appropriate next steps.",
+          "Encourage timely qualified support rather than changing treatment independently."
+        ],
+        "visual": "Recurrence → compassion → reconnect to care.",
+        "tutor": "Focus on the key distinction: Take recurrence seriously without shame or clinical assumptions."
+      },
+      {
+        "prompt": "Which plan addresses overlapping environmental triggers and needs?",
+        "choices": [
+          "Dismiss real barriers as negative thinking.",
+          "Use a checklist to guarantee no distress will return.",
+          "Address practical barriers, routines and care access.",
+          "Prescribe one identical routine to all learners."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Environmental conditions may need practical adjustments.",
+          "A checklist cannot predict or eliminate future distress.",
+          "Practical supports and clinical care can complement optional coping skills.",
+          "Every person has different needs and access constraints."
+        ],
+        "steps": [
+          "Recognize practical barriers and emotional responses together.",
+          "Practical supports and clinical care can complement optional coping skills.",
+          "A calming activity is only one possible option among supports."
+        ],
+        "visual": "Environment + daily needs + access.",
+        "tutor": "Focus on the key distinction: Recognize practical barriers and emotional responses together."
+      },
+      {
+        "prompt": "What should happen if someone has a suspected immediate medical emergency?",
+        "choices": [
+          "Wait until the person's next regular treatment visit.",
+          "Try grounding before determining whether to call for help.",
+          "Ask them to finish a quiz first.",
+          "Call 911 and follow emergency dispatcher guidance."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Routine follow-up cannot manage immediate danger.",
+          "Grounding is not a medical emergency intervention.",
+          "Course performance does not determine emergency need.",
+          "Do not delay emergency response for a coping activity or education score."
+        ],
+        "steps": [
+          "Safety takes priority over ordinary coping exercises.",
+          "Do not delay emergency response for a coping activity or education score.",
+          "In the United States call 911 and follow emergency guidance."
+        ],
+        "visual": "Acute danger → emergency assistance.",
+        "tutor": "Focus on the key distinction: Safety takes priority over ordinary coping exercises."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAMHSA: How to Cope with Mental Health, Drug, and Alcohol Issues (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/how-to-cope"
+      },
+      {
+        "title": "NIMH: Caring for Your Mental Health (source reviewed 2027-01-01)",
+        "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health"
+      },
+      {
+        "title": "SAMHSA: Matrix Intensive Outpatient Client’s Handbook, pp. 43–44 (HALT as peer-recovery concept) (source reviewed 2027-01-01)",
+        "url": "https://library.samhsa.gov/sites/default/files/sma15-4154.pdf#page=43"
+      },
+      {
+        "title": "VA National Center for PTSD: Grounding in the present (source reviewed 2027-01-01)",
+        "url": "https://www.ptsd.va.gov/apps/ptsdcoachonline/tools/be-in-the-moment/pages/page-1.html"
+      },
+      {
+        "title": "NIMH: Finding Help for Co-Occurring Substance Use and Mental Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health"
+      },
+      {
+        "title": "SAMHSA TIP 42: Substance Use Disorder Treatment for People With Co-Occurring Disorders (2020) (source reviewed 2027-01-01)",
+        "url": "https://library.samhsa.gov/sites/default/files/SAMHSA_Digital_Download/PEP20-02-01-004.pdf"
+      },
+      {
+        "title": "NIH MedlinePlus: Alcohol withdrawal (source reviewed 2027-01-01)",
+        "url": "https://medlineplus.gov/ency/article/000764.htm"
+      },
+      {
+        "title": "FDA: Benzodiazepine boxed warning and safe use (source reviewed 2027-01-01)",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+      },
+      {
+        "title": "CDC: Preventing Opioid Overdose and Emergency Response (source reviewed 2027-01-01)",
+        "url": "https://www.cdc.gov/overdose-prevention/prevention/index.html"
+      },
+      {
+        "title": "SAMHSA: Crisis Help and Emergency Guidance (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "CDC: Five things to know about naloxone (source reviewed 2027-01-01)",
+        "url": "https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html"
+      },
+      {
+        "title": "SAMHSA Overdose Prevention and Response Toolkit, p. 7 (source reviewed 2027-01-01)",
+        "url": "https://www.cdc.gov/overdose-prevention/media/pdfs/2024/04/SAMHSA-overdose-prevention-response-toolkit.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "id": "cod-05",
+    "title": "Supporting a Loved One & Getting Real Help",
+    "track": "Co-occurring disorders",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 45,
+    "objective": "Practice empathic, permission-based support, realistic boundaries and navigation of U.S. care, crisis and emergency resources.",
+    "reading": [
+      "A loved one can be supportive without becoming a clinician or assuming responsibility for another person's entire recovery. A helpful conversation begins with privacy, empathy and a genuine offer of assistance. Describe concrete observations or respond to what a person voluntarily shares rather than assigning a diagnosis, interpreting motives or conducting an interrogation. Ask whether the person wants to talk and listen without dismissing difficult feelings. An open question can invite their perspective; a person may prefer written communication, quiet company or a later conversation. Use respectful language such as a person with a substance use disorder rather than defining the person's identity by a label. Support autonomy while acknowledging that some circumstances require urgent safety action.",
+      "When someone experiences both mental health and substance use concerns, it is useful to ask whether they would like support locating a qualified service that addresses each area. A primary care provider or qualified mental health or substance use professional may be able to assess needs and arrange referral. Encourage accurate discussion with clinicians about relevant symptoms, current substance use, medications and other health circumstances; do not require them to reveal health information to you. If they want practical assistance, a loved one can help ask about appointment costs, coverage, opening hours, transportation, preferred format, disability access or how providers coordinate care. Only share private information with permission or as appropriate under applicable safety or legal requirements.",
+      "Realistic boundaries help maintain relationships. A sibling may offer transportation to an appointment or a check-in during agreed hours while maintaining work, rest and other responsibilities. They can decline a request to engage in unsafe actions, provide treatment or conceal an immediate danger. Explain the limits respectfully rather than threatening abandonment or forcing disclosure. Other trusted supports, peer resources and qualified care can help build a wider network so that one person does not carry every responsibility. Family support may complement treatment, but it does not authorize untrained diagnosis, therapy or prescribing. Caregivers deserve support and rest in their own right and can access information without giving the course sensitive details.",
+      "In the United States, SAMHSA's National Helpline at 1-800-662-HELP (4357) is a free, confidential, 24-hour information and referral service in English and Spanish; TTY 1-800-487-4889. FindTreatment.gov helps locate mental health and substance use services. These are resources for finding appropriate support, not substitutes for emergency care. Program qualifications, insurance or cost, availability and services vary, so confirm practical details with providers. A mental health, suicide-related or substance use crisis without immediate physical danger can be directed to 988 by call, text or chat at 988lifeline.org. If you suspect immediate physical danger, a medical emergency, a possible overdose, an actual attempt or serious injury, call 911 and follow dispatcher guidance. Do not wait until the person passes a quiz, admits to a particular diagnosis or consents to an unnecessary conversation about private details. Follow applicable safeguarding procedures when assisting a child or vulnerable person.",
+      "Worked case: Marcus tells his sister that he has started drinking more often in hopes of quieting panic-like feelings. Rather than arguing about whether he has a disorder, she says, “That sounds difficult. Would you like help finding someone who can discuss both concerns?” Marcus says transportation is a barrier. His sister could offer a ride at a time she can reasonably manage, help check accessible providers and ask whether he would like a later check-in. She should not advise abrupt changes in alcohol or medication use; a qualified provider can discuss possible withdrawal and interactions. If Marcus later has alarming physical symptoms such as abnormal breathing, severe confusion or a seizure, she should obtain emergency assistance rather than treat the symptoms as panic or attempt a calming exercise. Transfer the lesson to a family or workplace context: examine whether the selected response is compassionate, honest, consent-aware, practical and appropriately urgent. The person can decide which ordinary support is welcome while the helper honors safety responsibilities. Qualified services and recovery paths differ, and help-seeking can require several attempts to locate a suitable provider. An encouraging response recognizes that a person is deserving of support without promising every service will work immediately. The course measures knowledge of these support decisions, not clinical readiness, emergency responder certification or a loved one's recovery outcome."
+    ],
+    "visual": [
+      {
+        "label": "Listen",
+        "text": "Ask, listen, acknowledge distress without assigning a label."
+      },
+      {
+        "label": "Boundaries",
+        "text": "Offer practical support with permission; maintain a sustainable helper role."
+      },
+      {
+        "label": "Real help",
+        "text": "SAMHSA referral, 988 crisis and 911 emergency are distinct resources."
+      }
+    ],
+    "practice": {
+      "prompt": "What is the compassionate first response?",
+      "choices": [
+        "That sounds difficult. Would help finding care be welcome?",
+        "Tell everyone about his health concerns tonight.",
+        "I'll choose your treatment based on the results of this class.",
+        "You should solve both concerns alone first."
+      ],
+      "answer": 0,
+      "feedback": [
+        "This acknowledges distress, respects consent and encourages appropriate professional evaluation.",
+        "Unnecessary disclosure can violate privacy and discourage help-seeking.",
+        "Educational knowledge does not confer clinical authority.",
+        "Practical and professional support can be helpful without prior self-diagnosis."
+      ],
+      "scenario": "Marcus tells his sister that drinking has become a way to try to quiet panic-like feelings. He wants help but does not know which service to contact."
+    },
+    "questions": [
+      {
+        "prompt": "Which response begins a supportive conversation?",
+        "choices": [
+          "Ask about their experience and listen respectfully.",
+          "Accuse them of choosing to have a disorder.",
+          "Tell them how every decision must be made.",
+          "Demand a public account before offering assistance."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A compassionate invitation allows the person to explain concerns in their own way.",
+          "That stigmatizes a health concern and may discourage disclosure.",
+          "This overrides autonomy and the qualified clinical role.",
+          "Public disclosure is unnecessary for an ordinary support offer."
+        ],
+        "steps": [
+          "Listen to what the person says rather than assigning motives.",
+          "A compassionate invitation allows the person to explain concerns in their own way.",
+          "Express concern and ask whether practical or qualified help is wanted."
+        ],
+        "visual": "Observation → open question → meaningful choice.",
+        "tutor": "Focus on the key distinction: Listen to what the person says rather than assigning motives."
+      },
+      {
+        "prompt": "Which practical offer appropriately supports access?",
+        "choices": [
+          "Promise to be available every minute indefinitely.",
+          "Help find accessible appointments if they ask.",
+          "Demand the person’s medical records.",
+          "Choose a friend's treatment from online comments."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A realistic helper role includes boundaries and other support resources.",
+          "This respects choice and can reduce a concrete access barrier.",
+          "Private health information is not generally needed for logistical support.",
+          "Treatment requires qualified assessment and individual decisions."
+        ],
+        "steps": [
+          "Offer a manageable action with permission.",
+          "This respects choice and can reduce a concrete access barrier.",
+          "Help identify barriers without assuming control of clinical care."
+        ],
+        "visual": "Offer → permission → practical action.",
+        "tutor": "Focus on the key distinction: Offer a manageable action with permission."
+      },
+      {
+        "prompt": "Which statement distinguishes the U.S. referral and crisis services?",
+        "choices": [
+          "The National Helpline replaces 911 in emergencies.",
+          "No resource is accessible before a formal diagnosis.",
+          "The Helpline offers referrals; 988 crisis support.",
+          "988 offers only routine future appointments."
+        ],
+        "answer": 2,
+        "feedback": [
+          "An information and referral service is not emergency medical intervention.",
+          "People can reach resources without first establishing diagnosis.",
+          "Their roles are distinct, with emergency services available when necessary.",
+          "988 is a trained behavioral health crisis resource."
+        ],
+        "steps": [
+          "The National Helpline provides information and treatment referral; 988 provides trained crisis assistance.",
+          "Their roles are distinct, with emergency services available when necessary.",
+          "911 is appropriate for immediate physical danger or medical emergency."
+        ],
+        "visual": "Referral: 1-800-662-HELP; crisis: 988; emergency: 911.",
+        "tutor": "Focus on the key distinction: The National Helpline provides information and treatment referral; 988 provides trained crisis assistance."
+      },
+      {
+        "prompt": "Which helper boundary is reasonable?",
+        "choices": [
+          "Accept responsibility for deciding every clinical action.",
+          "Promise secrecy despite danger.",
+          "Ignore all requests for support to avoid personal involvement.",
+          "Offer specific assistance with honest availability."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Treatment choices require qualified clinical guidance.",
+          "Safety concerns may require prompt trained assistance.",
+          "Boundaries can coexist with compassionate practical support.",
+          "Sustainable support respects both people and can involve a broader network."
+        ],
+        "steps": [
+          "Support does not require taking sole responsibility for every need.",
+          "Sustainable support respects both people and can involve a broader network.",
+          "State realistic availability, roles and safety limitations."
+        ],
+        "visual": "Care + honest limits + wider support.",
+        "tutor": "Focus on the key distinction: Support does not require taking sole responsibility for every need."
+      },
+      {
+        "prompt": "A loved one is difficult to wake and breathing abnormally. What is the appropriate U.S. response?",
+        "choices": [
+          "Call 911 promptly and follow dispatcher guidance.",
+          "Assume panic and try grounding.",
+          "Wait quietly to see if the condition improves.",
+          "Contact a routine referral line tomorrow."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This is a medical emergency and requires immediate assistance.",
+          "Alarming physical symptoms cannot safely be dismissed as panic.",
+          "Waiting can delay life-saving medical care.",
+          "Routine referral does not replace emergency response."
+        ],
+        "steps": [
+          "Recognize possible emergency without waiting for a confirmed cause.",
+          "This is a medical emergency and requires immediate assistance.",
+          "Call 911 and if opioid overdose is suspected use naloxone if available with appropriate instructions."
+        ],
+        "visual": "Abnormal breathing/unresponsiveness → 911.",
+        "tutor": "Focus on the key distinction: Recognize possible emergency without waiting for a confirmed cause."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NIMH: Finding Help for Co-Occurring Substance Use and Mental Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.nimh.nih.gov/health/topics/substance-use-and-mental-health"
+      },
+      {
+        "title": "SAMHSA: Managing Life with Co-Occurring Disorders (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/mental-health/serious-mental-illness/co-occurring-disorders"
+      },
+      {
+        "title": "SAMHSA: Helping Someone (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/helping-someone"
+      },
+      {
+        "title": "SAMHSA: How to Talk to Someone About Help (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/helping-someone/how-to-talk-to-someone-about-help"
+      },
+      {
+        "title": "SAMHSA: How to Ask for Help (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/how-to-cope/how-to-ask-for-help"
+      },
+      {
+        "title": "SAMHSA: How to Set Up an Appointment (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/health-care-or-support/how-to-set-up-an-appointment"
+      },
+      {
+        "title": "SAMHSA: National Helpline and Treatment Referral (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-help/helplines/national-helpline"
+      },
+      {
+        "title": "SAMHSA: FindTreatment.gov (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/resource/dbhis/findtreatmentgov-english"
+      },
+      {
+        "title": "SAMHSA: Crisis Help and Emergency Guidance (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "SAMHSA: 988 Frequently Asked Questions (source reviewed 2027-01-01)",
+        "url": "https://www.samhsa.gov/mental-health/988/faqs"
+      },
+      {
+        "title": "CDC: Preventing Opioid Overdose and Emergency Response (source reviewed 2027-01-01)",
+        "url": "https://www.cdc.gov/overdose-prevention/prevention/index.html"
+      },
+      {
+        "title": "NIH MedlinePlus: Alcohol withdrawal (source reviewed 2027-01-01)",
+        "url": "https://medlineplus.gov/ency/article/000764.htm"
+      }
+    ]
+  }
+]

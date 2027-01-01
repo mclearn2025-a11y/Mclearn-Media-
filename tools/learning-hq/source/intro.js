@@ -324,6 +324,22 @@ Here is how it helps. Every practice question is sorted into the eight categorie
 How to use it: study alongside your state-approved training program. Read a lesson, try the quick check, then practice by category, and take the timed practice exam near the end.
 McLearn can't certify you. You need a state-approved training program with supervised hands-on practice, and you must pass your state's knowledge exam and skills test to be listed on the nurse aide registry. This course is education, not medical advice, and finishing it is a McLearn learning record, not a license. Let's begin.`},
 
+  mental_wellness:{en:`Welcome to Mental Health and Wellness, a McLearn Media original.
+This course talks about mental health the way a good friend would: plainly, kindly and with facts. There are eight units and 32 lessons. You will learn what mental health is, what wears a mind out, what common conditions look like, skills for hard days, how to find care, how to support someone you love, mental health at home and at work, and what to do in a crisis.
+You never have to share anything private. What you write in the Wellness Center stays on your own device.
+Please know what this is not. It is education. It is not therapy, a diagnosis or a crisis service. If you are in crisis in the United States, call or text 988 now. If a life is in danger, call 911. The lessons about getting help and crisis are always open, so you can go to them first.
+Take it slowly. One lesson a day is plenty. Let's get started.`,
+    es:`Bienvenido a Salud mental y bienestar, un curso original de McLearn Media.
+Ocho unidades y 32 lecciones explican qué es la salud mental, qué agota la mente, cómo afrontar días difíciles, cómo encontrar atención y cómo apoyar a alguien. Las lecciones están en inglés.
+Es educación. No es terapia, diagnóstico ni un servicio de crisis. Si estás en crisis en Estados Unidos, llama al 988 y oprime 2, o envía AYUDA al 988. Si hay peligro de vida, llama al 911.`},
+  substance_recovery:{en:`Welcome to Substance Use, Addiction and Recovery, a McLearn Media original.
+This course is for anyone who uses, anyone who used to, and anyone who loves someone who does. There are seven units and 35 lessons. You will learn what addiction is, what the main drugs do, how to spot the signs, what to do in an overdose, how treatment works, how to cope, how to live with a mental health condition and a substance problem at the same time, and how to help someone get help.
+There are no scare stories here, and there is no shame.
+This is education, not medical care. One safety rule before we begin. If a person drinks heavily every day, or takes calming pills every day, they should not stop all at once without a doctor. It can be deadly.
+For free, private help finding treatment in the United States, call 1-800-662-4357, day or night. In a crisis, call or text 988. In an emergency, call 911. The overdose lesson is always open. Let's begin.`,
+    es:`Bienvenido a Uso de sustancias, adicción y recuperación, un curso original de McLearn Media.
+Siete unidades y 35 lecciones explican la adicción, las señales, qué hacer en una sobredosis, el tratamiento, cómo afrontar y cómo ayudar. Las lecciones están en inglés.
+Es educación, no atención médica. Quien bebe mucho a diario o toma calmantes a diario no debe dejarlos de golpe sin un médico. Para encontrar tratamiento gratis y en privado, llama al 1-800-662-4357. En una crisis, llama al 988. En una emergencia, llama al 911.`},
   autism:{en:`Welcome to Understanding and Living with Autism, a McLearn Media original.
 This course is for parents and families, teachers and caregivers, autistic teens and adults, and anyone who wants to understand autism accurately and support autistic people well.
 Six units cover what autism is and how it is diagnosed, its history and the myths that still spread, sensory needs, meltdowns and health, girls, women and masking, communication and AAC, friendship and bullying, supports and treatments, school rights under IDEA and Section 504, and adult life: work, benefits, independent living and family support.

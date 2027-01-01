@@ -1,6 +1,6 @@
 const fs=require("node:fs"),assert=require("node:assert/strict"),vm=require("node:vm"),path=require("node:path");
 const text=fs.readFileSync(path.resolve(__dirname,"../../../learn/ged-prep.html"),"utf8");
-const script=text.match(/<script>([\s\S]+)<\/script>/)[1];
+const script=text.match(/<script>([\s\S]+?)<\/script>/)[1];
 new Function(script);
 const data=vm.runInNewContext(script.split('const KEY=')[0]+';JSON.stringify(subjects)');
 const subjects=JSON.parse(data);

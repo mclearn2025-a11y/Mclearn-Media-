@@ -88,6 +88,7 @@ V.home = () => {
     ${isNew && !S.aim ? `<section class="st-sec" aria-labelledby="aimh"><h2 id="aimh" class="st-h">${esc(tx('Or pick a goal', 'O elige una meta'))}</h2>
       <div class="st-grid st-aims">${AIMS.map(([k, t]) => `<button class="st-tile aim" data-act="aim" data-k="${k}"><span class="st-ico" aria-hidden="true">${ico(ST_AIM_ICON[k] || 'target')}</span><b>${esc(t)}</b></button>`).join('')}</div></section>` : ''}
     <section class="st-sec" aria-labelledby="stgo"><h2 id="stgo" class="st-h">${esc(tx('Where to?', '¿A dónde?'))}</h2><nav class="st-grid" aria-labelledby="stgo">${stGo(!r).map(t => stTile(t)).join('')}</nav></section>
+    ${wellnessLink()}
     ${started.length ? `<section class="st-sec" aria-labelledby="stmine"><div class="st-hrow"><h2 id="stmine" class="st-h">${esc(tx('My courses', 'Mis cursos'))}</h2><a class="link small" href="#learning">${esc(tx('See all', 'Ver todos'))}</a></div>
       <div class="st-mine">${started.slice(0, 4).map(c => { const n = nextLesson(c); return `<a class="st-course" href="#course-${c.slug}">${typeof ring === 'function' ? ring(cpct(c), tx(`${cpct(c)}% complete`, `${cpct(c)}% completado`)) : ''}<span><b>${esc(c.title)}</b><small>${n === null ? esc(tx('Lessons done · practice', 'Lecciones listas · practica')) : esc(tx(`Next: lesson ${n + 1} of ${nLessons(c)}`, `Sigue: lección ${n + 1} de ${nLessons(c)}`))}</small></span>${ico('next')}</a>`; }).join('')}</div></section>` : ''}
     ${place && typeof placeForm === 'function' ? `<section class="placecard st-place noprint" aria-label="${esc(tx('Your state', 'Tu estado'))}"><span class="st-ico" aria-hidden="true">${ico('pin')}</span><div><b>${esc(tx('Your state', 'Tu estado'))}</b><small>${esc(tx('For local rules, scores and aid', 'Para reglas, puntajes y ayuda locales'))}</small></div>${placeForm('pcsel', tx('Save', 'Guardar'), ` <button type="button" class="btn quiet" data-act="placeLater">${esc(tx('Not now', 'Ahora no'))}</button>`)}</section>` : ''}
@@ -241,6 +242,8 @@ function chBuild(){
   top.filter(x => !x.matches('.chead, .wf-series')).forEach(x => main.appendChild(x));
   head.remove();
   main.appendChild(wrap);
+  /* Help lines and the preview note of the wellness courses stay in plain sight, above every course area. */
+  [main, ...Object.values(panes)].flatMap(d => [...d.querySelectorAll('.wc-help, .wc-prev')]).filter((x, i, all) => all.indexOf(x) === i).forEach(x => wrap.querySelector('.ch-head').after(x));
   keys.forEach(k => { const t = areas.find(a => a[0] === k), d = panes[k];
     if (k !== 'home') d.insertAdjacentHTML('afterbegin', `<h2 class="sr ch-ph" tabindex="-1">${esc(t ? t[2] : '')}</h2>`);
     if (k === 'exam' && !d.querySelector('section, .band')) d.insertAdjacentHTML('beforeend', `<p class="muted">${esc(tx('No test for this course yet.', 'Aún no hay examen.'))}</p>`);

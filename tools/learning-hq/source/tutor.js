@@ -213,7 +213,7 @@ async function explainMistake(c, qi, picked, box){
   box.innerHTML = '<p class="muted small">The tutor is looking at your answer…</p>';
   const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCDE'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;
   let html, used = 'offline';
-  const L = aiLiveStart({}, () => box.querySelector('.tutorlive'), 'tutorStopBox'); box.innerHTML = '<div class="tutorlive" aria-busy="true"></div>'; box._live = L; L.onText(''); 
+  const L = aiLiveStart({}, () => box.querySelector('.tutorlive'), 'tutorStopBox'); box.innerHTML = '<div class="tutorlive" aria-busy="true"></div>'; box._live = L; L.onText('');
   try {
     const lo = {onText:L.onText, signal:L.ctl.signal};
     if (eng === 'device') { html = mdToHtml(await askDevice('COURSE PASSAGES:\n' + ctxText(R), ask, lo)); used = 'device'; }

@@ -1,0 +1,9 @@
+SYLLABUS = {'capstone': 'My Wellness Toolkit: a one-page wellness plan, a list of three early warning signs with one action for each, a help card with real local numbers, one rewritten stigma phrase, and a practice script for asking someone if they are safe. Keep the private parts private. You can turn in a made-up example.',
+ 'assessment': [['Lesson tests', '40%', 'Pass the test at the end of each lesson with 80 percent or more. Try as often as you like.'], ['Applied tasks', '20%', 'Do the task at the end of each lesson. You never have to share private answers.'], ['Final practice test', '20%', 'A 40-question mixed review. The course standard is 80% or higher.'], ['Capstone toolkit', '20%', 'Scored with the rubric below. Use a made-up person if you prefer.']],
+ 'levels': ['4 Exemplary', '3 Proficient', '2 Developing', '1 Beginning'],
+ 'rubric': [['Wellness plan', ['Small, dated habits for body, mind, people, purpose and limits', 'Covers four of the five', 'Covers two or three', 'Goals with no steps']],
+            ['Early warning signs', ['Three exact signs, each with an action and a person', 'Three signs with actions', 'Signs without actions', 'Too vague to use']],
+            ['Help card', ['Crisis line, a clinic, a person and a low-cost choice, all checked', 'Three checked numbers', 'Only national numbers', 'No numbers']],
+            ['Words', ['Respectful, accurate and natural', 'Respectful, with one small slip', 'Some stigma remains', 'Uses labels']],
+            ['Asking about safety', ['Asks directly, listens, and names the next two steps', 'Asks directly and names one step', 'Hints at it', 'Avoids the question']]],
+ 'note': 'This is a McLearn learning record. It is not a health record, a screening, a license or academic credit. Nothing you write about yourself is graded.'}

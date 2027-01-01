@@ -53,6 +53,7 @@ function rvPlay(u){
   au.onerror=fail;au.src=VREC.url;au.preservesPitch=true;au.defaultPlaybackRate=au.playbackRate=u._rv;au.muted=false;au.volume=1;
   try{const pr=au.play();if(pr&&pr.catch)pr.catch(fail);}catch(_){fail();}
   if(old)setTimeout(()=>URL.revokeObjectURL(old),500);
+  if(window.MLAccess)MLAccess.caption(u.text);
   return true;
 }
 function rvStop(){const u=VREC.u;VREC.gen++;VREC.loadGen++;VREC.u=null;if(VREC.au){VREC.au.onended=null;VREC.au.onerror=null;VREC.au.pause();}if(u&&u.onerror)u.onerror({error:'canceled'});}

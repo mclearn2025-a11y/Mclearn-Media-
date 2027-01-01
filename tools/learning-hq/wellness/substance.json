@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "substance-foundations",
+    "title": "Substance use, addiction and health",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Distinguish use, misuse, physical dependence and substance use disorder; reject stigma while recognizing the need for qualified care.",
+    "reading": [
+      "Substance use is a broad phrase: a person may consume alcohol or another psychoactive substance, or take a prescribed medicine as directed. Use alone does not establish a disorder. Misuse means using a substance in a harmful way or outside a prescribed or intended purpose, such as taking someone else's prescription. A substance use disorder (SUD) is a treatable health condition in which a pattern of substance use causes meaningful difficulty in life, health or responsibilities. Addiction is often used for severe, compulsive use despite harm. A qualified health professional evaluates the pattern, context and other possible causes; the terms do not form a do-it-yourself diagnostic checklist.",
+      "Consider four distinct concepts. Intoxication describes temporary effects of a substance. Tolerance means a person's response changes with repeated exposure. Physical dependence means the body has adapted and stopping or reducing exposure can produce withdrawal. Dependence can arise during appropriate medical treatment, without the person's behavior meeting criteria for a substance use disorder. These concepts overlap, but they are not interchangeable. A person who has a health concern deserves care whether or not an SUD is diagnosed. Never encourage someone to change, discontinue or increase a prescribed medicine without a qualified clinician's advice.",
+      "Why does addiction become difficult to manage? Repeated exposure to some substances can affect systems involved in reward, learning, motivation, stress and self-control. Triggers, including a stressful event or environmental reminder, may come to be associated with urges to use. But biology is not fate. Each person's experience is shaped by multiple interacting influences: health, development, access to care, social environment and prior experiences. A person is not defined entirely by their brain or a diagnosis. People can learn new coping skills, receive treatment, build supportive relationships and recover. Shame, punishment and statements like 'just stop' often overlook those real barriers.",
+      "Here is a way to practice the difference between a fact and a label. Imagine Jordan regularly misses Monday work and reports trouble concentrating. An observation is what was actually seen or heard: 'Jordan missed the last two meetings.' An interpretation is a possible explanation: 'Jordan might be struggling.' Calling Jordan an addict without assessment is an unsupported conclusion. The same behavior could reflect sleep problems, grief, transportation, illness or disability. An appropriate action is a respectful check-in and a referral when concerns persist or affect functioning. Use people-first language, such as 'person with a substance use disorder,' rather than a negative label.",
+      "Think through a fictional case: Kim reports taking a prescription correctly but feeling unwell when a refill is delayed. The correct lesson takeaway is not a diagnosis of addiction. It is that Kim should promptly contact the prescriber about what happened and ask about safe next steps. A second character, Lee, repeatedly misses agreed responsibilities and describes ongoing substance-related problems. Lee also deserves an assessment, not blame. The observations and the professional response differ, but both people deserve dignity. For an immediate medical emergency call 911 in the United States; for an emotional or substance-related crisis without immediate physical danger, 988 connects people to trained crisis counselors. Do not wait for a class score to ask for help."
+    ],
+    "visual": [
+      {
+        "label": "Use",
+        "text": "Taking or consuming a substance; not a diagnosis."
+      },
+      {
+        "label": "Effects and patterns",
+        "text": "Notice actual effects, possible harms and functioning without assigning a label."
+      },
+      {
+        "label": "Dependence ≠ disorder",
+        "text": "Withdrawal can occur during prescribed treatment."
+      },
+      {
+        "label": "Qualified assessment",
+        "text": "A clinician considers the full pattern and supports recovery."
+      }
+    ],
+    "practice": {
+      "scenario": "Jordan misses two meetings and reports being tired. A coworker assumes drug addiction.",
+      "prompt": "What is the most appropriate next action?",
+      "choices": [
+        "Privately check in about the observed changes.",
+        "Announce the suspected diagnosis at the meeting.",
+        "Ask another employee to investigate privately.",
+        "Require Jordan to promise never to miss work."
+      ],
+      "answer": 0,
+      "feedback": [
+        "Right. Describe what happened and offer support without guessing why.",
+        "This exposes private information and treats an assumption as fact.",
+        "Surveillance is not a health assessment.",
+        "A promise does not address possible health or practical barriers."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which statement accurately distinguishes physical dependence from addiction?",
+        "choices": [
+          "Only nonprescribed drugs cause physical dependence.",
+          "Physical dependence can exist without an addiction.",
+          "Any withdrawal symptom automatically establishes addiction.",
+          "Addiction and tolerance describe the same single effect."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Prescribed medicines can still cause adaptation or withdrawal.",
+          "Correct. Physiologic adaptation and impaired functioning are different concepts.",
+          "Withdrawal alone is not sufficient to diagnose an SUD.",
+          "Tolerance is one possible effect, not the entire disorder."
+        ],
+        "steps": [
+          "Identify what the body adapts to.",
+          "Consider behavior and harm over time.",
+          "Leave the diagnosis to a qualified clinician."
+        ],
+        "visual": "Two circles: body adaptation and harmful behavior overlap, but neither completely contains the other.",
+        "tutor": "A person may need help with withdrawal even without an addiction diagnosis."
+      },
+      {
+        "prompt": "What is an observation rather than an interpretation?",
+        "choices": [
+          "Morgan missed two scheduled visits.",
+          "Morgan is probably becoming addicted.",
+          "Morgan is ignoring people.",
+          "Morgan is not trying hard enough."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. This is a concrete event.",
+          "This guesses the underlying cause.",
+          "Intent has not been established.",
+          "This judges motivation without evidence."
+        ],
+        "steps": [
+          "Find the event you could verify.",
+          "Separate possible explanations from evidence.",
+          "Use the fact when offering help."
+        ],
+        "visual": "Calendar marks two missed visits; a question mark represents causes.",
+        "tutor": "A check-in begins with something seen or heard, not a label."
+      },
+      {
+        "prompt": "Why may stopping substance misuse be difficult?",
+        "choices": [
+          "Medication always prevents difficult patterns.",
+          "Only a single personality trait explains persistent use.",
+          "Reward, learning and stress can shape behavior.",
+          "A lack of moral character explains the condition."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Treatment varies and does not guarantee outcomes.",
+          "There is no single deterministic personality cause.",
+          "Correct. Multiple biological and social processes contribute.",
+          "Stigma replaces a health explanation with blame."
+        ],
+        "steps": [
+          "Recall reward and learning processes.",
+          "Consider social and health contexts.",
+          "Recognize recovery remains possible."
+        ],
+        "visual": "Brain and environment arrows point to behavior; treatment and support point to change.",
+        "tutor": "Complex causes do not remove dignity or erase hope."
+      },
+      {
+        "prompt": "What is the best way to discuss a person receiving treatment?",
+        "choices": [
+          "Person with a substance use disorder.",
+          "A lifelong failure who needs correction.",
+          "A case number rather than a person.",
+          "A dangerous person by default."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. The phrase respects the person and condition.",
+          "That is stigmatizing and unsupported.",
+          "This overlooks the individual and their experience.",
+          "A diagnosis does not establish dangerousness."
+        ],
+        "steps": [
+          "Distinguish the person from a health concern.",
+          "Avoid assumptions about character.",
+          "Use neutral, respectful words."
+        ],
+        "visual": "Person first; health condition second; support next.",
+        "tutor": "Words can make asking for care easier or harder."
+      },
+      {
+        "prompt": "A person feels unwell when a regular prescription refill is delayed. What is the safest educational guidance?",
+        "choices": [
+          "Change the schedule using an online quiz.",
+          "Promptly contact the prescriber for guidance.",
+          "Borrow the same medicine from a friend.",
+          "Stop all prescriptions until symptoms resolve."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A quiz cannot determine a safe medication schedule.",
+          "Correct. Professional assessment is needed for safe management.",
+          "Medication sharing is unsafe.",
+          "Abrupt discontinuation may be harmful."
+        ],
+        "steps": [
+          "Identify a possible medication-related issue.",
+          "Avoid self-directed changes.",
+          "Contact qualified care; 911 for emergencies."
+        ],
+        "visual": "Prescription issue → prescriber → safe plan.",
+        "tutor": "Knowing when to refer matters more than guessing the cause."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAMHSA — What is substance use disorder?",
+        "url": "https://www.samhsa.gov/substance-use/what-is-sud"
+      },
+      {
+        "title": "FDA — Boxed warning on benzodiazepines",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+      },
+      {
+        "title": "SAMHSA — Co-occurring disorders",
+        "url": "https://www.samhsa.gov/substance-use/treatment/co-occurring-disorders"
+      },
+      {
+        "title": "SAMHSA — Helping someone with mental health, drugs or alcohol",
+        "url": "https://www.samhsa.gov/find-support/helping-someone"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      }
+    ]
+  },
+  {
+    "id": "substance-recognition",
+    "title": "Recognizing patterns and responding early",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Observe meaningful changes, distinguish concerns from evidence, and choose routine care, crisis support or emergency response.",
+    "reading": [
+      "Recognizing a concern does not mean proving a person uses drugs. A pattern of changes may justify a conversation or professional follow-up, especially when it affects health, safety, school, work or relationships. Examples include a repeated inability to meet responsibilities, recurrent substance-related conflict, a person directly describing difficulty controlling use, or continuing a behavior despite a known negative consequence. A single incident, appearance, disability-related behavior or rumor does not establish causation. An observer can notice and support; only a qualified clinician can diagnose. The objective is earlier help, not catching someone or creating a profile.",
+      "Use the Observe–Clarify–Offer framework. Observe: What actually changed compared with the person's usual functioning? Clarify: Privately ask about what is happening, and listen without assuming the answer. Offer: Give a specific and realistic next step, such as helping the person find a clinician or arranging a ride if they consent. Avoid forced disclosure, tracking or recording personal details in a learning app. It is appropriate to set behavior-based workplace and family safety boundaries, such as not operating equipment if impaired, irrespective of the cause. An educator follows school safeguarding and health protocols rather than treating a suspicion as a diagnosis.",
+      "Suppose a fictional student, Avery, arrives late, appears exhausted and is less involved in class for two weeks. Those observations might have many explanations, including caregiving duties or illness. A supportive staff member might say privately that Avery seems tired and was missed in class, then ask what kind of support would help. If Avery reports a substance concern, the adult can arrange a school counselor or health referral within role and policy. If Avery declines, leave the door open unless a safety or safeguarding obligation applies. Never promise absolute confidentiality when immediate safety or applicable protections require help.",
+      "Distinguish concern levels. A non-emergency pattern affecting daily life calls for a timely healthcare appointment or trusted adult support. A person experiencing significant emotional distress or a substance-related crisis may contact 988 in the United States. A medical emergency, such as being unresponsive, having severely abnormal breathing, a seizure, or a life-threatening injury, requires 911 immediately. Do not wait to identify a particular substance, administer a quiz, or obtain permission from a supervisor before seeking emergency help. Call emergency services rather than trying to manage poisoning yourself. Follow dispatcher guidance. A learner's skill is identifying the right level of response, not examining the person for hidden signs or conducting a medical assessment.",
+      "Compare two fictional cases. Avery can talk and describe school difficulties, so a private check-in and referral make sense. Cameron is unresponsive and breathing abnormally after an unknown event, so the immediate priority is emergency assistance, not investigating the cause. In both situations respect and clear communication matter; only the urgency changes. Use the same structure for other possible conditions, including mental health and disabilities. If you are a minor who is worried about yourself or another person, reach a trusted adult or qualified professional. You do not need to solve the problem yourself. If the first adult cannot help, seek another trusted adult or a crisis service."
+    ],
+    "visual": [
+      {
+        "label": "Observed changes",
+        "text": "Specific behavior, not a label or stereotype."
+      },
+      {
+        "label": "Check immediate safety",
+        "text": "Emergency signs change the response."
+      },
+      {
+        "label": "Ask with care",
+        "text": "Use a private, open-ended check-in."
+      },
+      {
+        "label": "Connect",
+        "text": "Health professional, trusted adult or emergency services."
+      }
+    ],
+    "practice": {
+      "scenario": "A teacher observes a quieter student with repeated absences but has no reliable explanation.",
+      "prompt": "Which response best protects the student?",
+      "choices": [
+        "Discuss suspected substance use openly with classmates.",
+        "Offer a private check-in and follow school support procedures.",
+        "Use a classroom questionnaire to confirm a disorder.",
+        "Tell the student that attendance alone proves misuse."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Private concerns should not be publicly labeled.",
+        "Yes. Support can begin without deciding the cause.",
+        "An educational questionnaire cannot diagnose.",
+        "Attendance changes have many possible causes."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which detail most directly supports a non-diagnostic concern?",
+        "choices": [
+          "A coworker repeats a rumor about someone.",
+          "A person changes clothing style over the summer.",
+          "A person has a different way of communicating.",
+          "Repeated substance-related missed commitments."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Rumors are not reliable evidence.",
+          "Clothing is not evidence of a disorder.",
+          "Communication differences are not evidence of misuse.",
+          "Correct. Reported functional impact is relevant."
+        ],
+        "steps": [
+          "Identify a repeated pattern.",
+          "Identify the effect on functioning.",
+          "Offer assessment without diagnosing."
+        ],
+        "visual": "Repeated report + practical impact → supportive referral.",
+        "tutor": "Focus on functioning rather than appearances."
+      },
+      {
+        "prompt": "An adult is unresponsive and breathing abnormally. What takes priority?",
+        "choices": [
+          "Ask witnesses to identify the substance first.",
+          "Call 911 and follow the dispatcher’s instructions.",
+          "Schedule a routine treatment appointment for later.",
+          "Wait until someone who knows the adult arrives."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Investigation must not delay emergency care.",
+          "Correct. This may be a life-threatening emergency.",
+          "The condition requires immediate emergency assessment.",
+          "Delaying emergency help can be dangerous."
+        ],
+        "steps": [
+          "Notice severe medical signs.",
+          "Escalate immediately regardless of cause.",
+          "Follow professional emergency guidance."
+        ],
+        "visual": "Unresponsive + abnormal breathing → emergency response.",
+        "tutor": "You do not need to know which substance, if any, is involved."
+      },
+      {
+        "prompt": "A friend wants help during emotional distress and has no immediate physical danger. Which U.S. service can offer crisis counseling?",
+        "choices": [
+          "Contact the National Helpline for routine treatment referrals.",
+          "Call or text the 988 Suicide & Crisis Lifeline.",
+          "Contact Poison Control for an exposure assessment.",
+          "Call 911 for a physical medical emergency."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Referral information can assist with ongoing care; crisis counseling is available through 988.",
+          "Correct. 988 provides crisis support for behavioral health concerns.",
+          "Poison Control assists with potential poison exposure; none is described.",
+          "911 serves immediate danger and medical emergencies, which are not described in the scenario."
+        ],
+        "steps": [
+          "Notice distress.",
+          "Distinguish crisis support from physical emergency.",
+          "Connect to 988; call 911 if emergency danger develops."
+        ],
+        "visual": "Distress → 988; immediate medical danger → 911.",
+        "tutor": "No lesson completion is required to access help."
+      },
+      {
+        "prompt": "What makes a check-in respectful?",
+        "choices": [
+          "Promise complete secrecy regardless of safety.",
+          "Make the person explain themselves to everyone.",
+          "Name observations and invite their response.",
+          "Assign a diagnosis before speaking."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Safety obligations can require escalation.",
+          "Public pressure undermines privacy.",
+          "Correct. This invites a response without blame.",
+          "That closes off other explanations."
+        ],
+        "steps": [
+          "Use concrete language.",
+          "Give space to answer.",
+          "Offer support and respect safety boundaries."
+        ],
+        "visual": "Observation → invitation → listening.",
+        "tutor": "Ask, do not announce."
+      },
+      {
+        "prompt": "Why should observed changes never be used alone to diagnose addiction?",
+        "choices": [
+          "Any repeated absence has a single known cause.",
+          "Different health and life events can look alike.",
+          "Only visible conditions need assessment.",
+          "A confident observer is automatically a clinician."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Absences can reflect many circumstances.",
+          "Correct. Assessment requires more context.",
+          "Many health concerns are not visible.",
+          "Confidence does not confer qualifications."
+        ],
+        "steps": [
+          "Identify alternative explanations.",
+          "Recognize limits of your role.",
+          "Use observations to connect to help."
+        ],
+        "visual": "One observed sign branches into multiple possible explanations.",
+        "tutor": "Uncertainty is a reason to ask carefully, not to do nothing."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAMHSA — Helping someone with mental health, drugs or alcohol",
+        "url": "https://www.samhsa.gov/find-support/helping-someone"
+      },
+      {
+        "title": "SAMHSA — How to talk to someone about help",
+        "url": "https://www.samhsa.gov/find-support/helping-someone/how-to-talk-to-someone-about-help"
+      },
+      {
+        "title": "SAMHSA — Co-occurring disorders",
+        "url": "https://www.samhsa.gov/substance-use/treatment/co-occurring-disorders"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "CDC — Preventing high-risk drug use among youth",
+        "url": "https://www.cdc.gov/youth-behavior/risk-behaviors/youth-high-risk-drug-use.html"
+      }
+    ]
+  },
+  {
+    "id": "substance-prevention",
+    "title": "Prevention, protective factors and youth support",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Design practical prevention choices, safe school environments and pathways to trusted adults without stereotyping students.",
+    "reading": [
+      "Prevention means reducing the chance of substance-related harms before they happen. It is not simply frightening people with isolated consequences. A protective factor is a condition or relationship that can reduce risk, while a risk factor is an influence associated with a greater chance of harm. Neither determines an individual's future. A family history of substance use, stress or difficult social circumstances does not mean a person will develop a disorder. Supportive family relationships, caring school adults, accurate information, opportunities for belonging and access to mental health services can make protective environments stronger. A youth who lacks one of these deserves additional support, not blame.",
+      "A workable prevention program builds concrete skills. Young people can practice saying no, leaving an unsafe setting, arranging a safe ride, asking an adult for help, and making decisions without being pressured to share personal experiences. In a fictional role-play, a friend pressures Tia to take an unidentified pill. A practical response is to decline, move to a safer setting and contact a trusted adult. Taking unknown medication or someone else's medicine can be harmful. A person is not required to debate their preferences, justify a disability or risk conflict to make a safe choice. If safety becomes urgent, call 911 in the United States.",
+      "School connectedness involves students feeling cared for and included by adults and peers. Staff can foster it by welcoming students, intervening in bullying, supporting students with disabilities, maintaining clear behavior-based expectations and offering routes to a school nurse or counselor. Prevention messages should not isolate learners based on family background, disability, culture or assumed economic status. Programs should be accessible: provide written and spoken explanations, non-speaking response options, predictable activities and flexible participation. A student can practice refusal or help-seeking with a communication device, picture, text or gesture as well as speech.",
+      "Families can build a climate where children ask questions without fearing humiliation. Adults can explain what medicine safety means, keep medicines securely stored, avoid sharing prescriptions and follow official disposal guidance. A caregiver can use clear expectations and age-appropriate conversation rather than dramatic accusations. The aim is to support healthy decisions while maintaining appropriate adult safety responsibilities. If a child discloses a substance concern, listen, maintain immediate safety, contact a pediatrician or other qualified professional and follow applicable school or safeguarding procedures. A child should never be expected to manage an adult's substance use, supply medical treatment or investigate a dangerous situation.",
+      "Apply prevention at the community level. Imagine a neighborhood center wants to reduce youth harms. A thoughtful program combines activities that welcome students, accessible fictional skill practice, trusted adult contact points, clear emergency procedures and connections to professional services. Evaluate whether students can identify whom to contact and rehearse safety decisions; do not collect sensitive disclosures to measure a class outcome. A school with appropriate health staff can use its established processes for individual support. An educational course can build general knowledge without acting as a screening or disciplinary system. The central principle is simple: a healthy environment expands safe choices rather than demanding perfection from the person."
+    ],
+    "visual": [
+      {
+        "label": "Risk factor",
+        "text": "Associated with harm but not a prediction."
+      },
+      {
+        "label": "Protective factor",
+        "text": "Supportive relationships, inclusion and access to care."
+      },
+      {
+        "label": "Practice",
+        "text": "Decline, leave safely, contact trusted support."
+      },
+      {
+        "label": "Environment",
+        "text": "Build skills and belonging, not shame."
+      }
+    ],
+    "practice": {
+      "scenario": "A youth club plans a prevention event for mixed-age learners including autistic students.",
+      "prompt": "Which design is most useful?",
+      "choices": [
+        "Separate students based on suspected family risk.",
+        "Ask every participant to reveal family substance history.",
+        "Practice accessible fictional refusal and help-seeking scenarios with trusted adults.",
+        "Show frightening material without resources or discussion."
+      ],
+      "answer": 2,
+      "feedback": [
+        "This stigmatizes and assumes individual outcomes.",
+        "Forced private disclosure is inappropriate.",
+        "Yes. Skills and school/community connections are protective.",
+        "Fear alone does not teach choices or access to help."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which is a protective factor described by CDC youth prevention guidance?",
+        "choices": [
+          "Requiring private disclosures during class.",
+          "Publicly ranking students by perceived risk.",
+          "Connection to caring school adults and peers.",
+          "Providing rules without any help-seeking route."
+        ],
+        "answer": 2,
+        "feedback": [
+          "This is unsafe and unnecessary for education.",
+          "This can stigmatize rather than build belonging.",
+          "Correct. School connectedness can protect youth.",
+          "Rules alone do not connect students to support."
+        ],
+        "steps": [
+          "Identify a supportive environment.",
+          "Distinguish belonging from judgment.",
+          "Choose a practical protective factor."
+        ],
+        "visual": "School → caring relationships → easier access to help.",
+        "tutor": "Connection can reduce harm without labeling anyone."
+      },
+      {
+        "prompt": "A teen is pressured to take an unknown pill. Which practiced response is safest?",
+        "choices": [
+          "Keep the pill to test it by using it later.",
+          "Take it to avoid upsetting the group.",
+          "Decline, leave safely, seek adult help.",
+          "Argue until everyone agrees with the refusal."
+        ],
+        "answer": 2,
+        "feedback": [
+          "That creates unnecessary risk.",
+          "Social pressure does not make unknown medication safe.",
+          "Correct. The response avoids unknown medication and seeks support.",
+          "A teen can prioritize leaving and obtaining help."
+        ],
+        "steps": [
+          "Recognize an unknown substance.",
+          "Choose a safe exit without needing to debate.",
+          "Connect with a trusted adult."
+        ],
+        "visual": "Pressure → refusal → safe exit → support.",
+        "tutor": "A short refusal is sufficient; safety comes first."
+      },
+      {
+        "prompt": "Which statement about risk factors is accurate?",
+        "choices": [
+          "Risk factors do not determine individual outcomes.",
+          "One family circumstance proves future addiction.",
+          "Every protective factor eliminates all possible harm.",
+          "Youth with risk factors should be excluded from activities."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Association is not certainty.",
+          "Family context cannot predict an individual diagnosis.",
+          "Protective factors reduce risk, not guarantee outcomes.",
+          "Inclusion and support are protective."
+        ],
+        "steps": [
+          "Distinguish association from prediction.",
+          "Recognize that risk and protection interact.",
+          "Offer support without stereotypes."
+        ],
+        "visual": "Risk and protection are many pathways, not a single unavoidable outcome.",
+        "tutor": "A person with a risk factor is not a prediction."
+      },
+      {
+        "prompt": "Which prevention activity protects learner privacy?",
+        "choices": [
+          "Require a diagnosis before accessing class materials.",
+          "Collect family medication histories.",
+          "Display students’ responses about personal drug use.",
+          "Practice safe decisions in fictional situations."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Education and support should be available without diagnosis.",
+          "This requests sensitive personal information.",
+          "Publishing disclosures violates privacy.",
+          "Correct. Learning does not require disclosures."
+        ],
+        "steps": [
+          "Select a skill objective.",
+          "Use a fictional case to practice.",
+          "Avoid unnecessary data collection."
+        ],
+        "visual": "Fictional case → decision → feedback; no private record.",
+        "tutor": "The class tests knowledge, not the learner’s history."
+      },
+      {
+        "prompt": "A child reports being worried about an adult’s substance use. What is an age-appropriate response?",
+        "choices": [
+          "Take responsibility for the adult’s treatment plan.",
+          "Seek trusted adult or emergency support as appropriate.",
+          "Inspect the adult’s possessions for evidence.",
+          "Promise not to tell anyone regardless of danger."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A child cannot safely manage another person’s treatment.",
+          "Correct. Children should have adult support.",
+          "This could be unsafe and is not the child’s role.",
+          "Safety concerns require appropriate adult involvement."
+        ],
+        "steps": [
+          "Recognize the child’s limited role.",
+          "Identify a safe trusted adult or professional.",
+          "Escalate immediate danger to 911."
+        ],
+        "visual": "Child concern → safe adult → professional support.",
+        "tutor": "The child deserves care and is not responsible for changing the adult."
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC — Preventing high-risk drug use among youth",
+        "url": "https://www.cdc.gov/youth-behavior/risk-behaviors/youth-high-risk-drug-use.html"
+      },
+      {
+        "title": "CDC — Substance use among youth",
+        "url": "https://www.cdc.gov/youth-behavior/risk-behaviors/substance-use-among-youth.html"
+      },
+      {
+        "title": "SAMHSA — Helping someone with mental health, drugs or alcohol",
+        "url": "https://www.samhsa.gov/find-support/helping-someone"
+      },
+      {
+        "title": "CDC — Opioid risks and how to reduce them",
+        "url": "https://www.cdc.gov/overdose-prevention/manage-treat-pain/reduce-risks.html"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      }
+    ]
+  },
+  {
+    "id": "substance-alcohol",
+    "title": "Alcohol use and health: recognizing concerns",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Explain alcohol-related harms, recognize concerning patterns and explain why medically supervised assessment matters for withdrawal.",
+    "reading": [
+      "Alcohol affects the brain and body, including attention, coordination, judgment and reaction time. These effects make driving or operating equipment while impaired dangerous. Alcohol can interact with medications and other substances, worsening impairment or increasing the risk of serious medical effects. The safest choice for a young person is to avoid alcohol; no learner should use a lesson as an invitation to experiment. For adults, health considerations vary, and a medical professional can clarify risks for an individual, including interactions with prescribed medicines. An education class cannot make an individualized recommendation about drinking.",
+      "Alcohol use disorder (AUD) describes a pattern of alcohol use associated with meaningful impairment or distress. Someone who reports losing control over drinking, recurrent conflicts related to alcohol or difficulty meeting everyday responsibilities may benefit from professional assessment. These are concerns, not a diagnosis. Possible explanations must be evaluated in context, including physical and mental health, life events and medication use. It is not helpful to assume that employment status, appearance or financial circumstances tell you whether a person has AUD. Professionals use established assessment methods; friends, employers and teachers can offer respectful support and appropriate safety responses.",
+      "Withdrawal is a major safety lesson. If someone drinks heavily over a prolonged period, their body may have adapted to alcohol. Abruptly stopping can cause a potentially serious, sometimes life-threatening withdrawal process. People should not be instructed to stop or taper on their own, borrow medication or use a home detox schedule. Instead, encourage a qualified clinician to assess withdrawal risk and determine a safe plan. Severe medical symptoms, including seizures, severe confusion or inability to awaken, require emergency help in the United States through 911. A professional can determine whether a person needs outpatient care, medically managed withdrawal or more intensive treatment.",
+      "AUD is treatable. Evidence-based care can include licensed behavioral therapy, medications specifically approved by the FDA for AUD, and peer mutual-support programs as part of a wider recovery plan. A clinician determines suitable options, considering medical history, safety and personal goals. Behavioral treatment can teach stress coping, awareness of triggers, and new daily routines. Mutual support can help reduce isolation and provide encouragement but does not replace medical evaluation of withdrawal risk. For example, a peer might help a person locate a local meeting or explain how a group operates; neither action determines what medical treatment a person needs. A person who needs a different treatment approach is not failing; treatment can be adapted with a qualified team.",
+      "Try a fictional scenario. Robin notices that their neighbor, Chris, has described repeated problems related to drinking and wants to stop suddenly without care. A helpful response is to acknowledge Chris's goal, explain that prolonged heavy drinking can make sudden withdrawal medically dangerous, and offer to help contact a clinician or the SAMHSA referral service, 1-800-662-HELP (4357). If Chris is willing, help arrange a ride or identify a clinic. If Chris is in an immediate medical emergency, call 911. Do not use this classroom scenario as a personalized drinking assessment. The skill is recognizing the need for qualified help and choosing a response that balances respect, early support and safety."
+    ],
+    "visual": [
+      {
+        "label": "Effects",
+        "text": "Alcohol can affect reaction time, coordination and judgment."
+      },
+      {
+        "label": "Pattern",
+        "text": "Repeated impairment deserves assessment, not a label."
+      },
+      {
+        "label": "Withdrawal",
+        "text": "Abrupt discontinuation after prolonged heavy drinking may be dangerous."
+      },
+      {
+        "label": "Care",
+        "text": "Clinical assessment, evidence-based treatment, recovery support."
+      }
+    ],
+    "practice": {
+      "scenario": "Chris reports heavy drinking over a prolonged period and plans to stop suddenly at home.",
+      "prompt": "Which response is safest?",
+      "choices": [
+        "Delay professional guidance until after withdrawal begins.",
+        "Design a home withdrawal schedule and supervise it.",
+        "Recommend a friend’s sedating medication for symptoms.",
+        "Support the goal and help arrange prompt medical advice."
+      ],
+      "answer": 3,
+      "feedback": [
+        "Early clinical guidance can protect against serious risk.",
+        "A friend is not qualified to manage withdrawal.",
+        "Borrowing or combining medicines can be dangerous.",
+        "Correct. Withdrawal may be medically dangerous and needs individualized assessment."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Why can sudden alcohol cessation after prolonged heavy use require medical evaluation?",
+        "choices": [
+          "Stopping reveals all co-occurring conditions.",
+          "Withdrawal can be serious; assessment may be needed.",
+          "All people experience identical withdrawal symptoms.",
+          "A sleep routine determines whether withdrawal is safe."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A clinician must evaluate each concern; stopping is not a diagnostic test.",
+          "Correct. Some withdrawal reactions are potentially life-threatening.",
+          "Withdrawal needs and severity vary.",
+          "Sleep alone cannot establish medical safety."
+        ],
+        "steps": [
+          "Recognize prolonged body adaptation.",
+          "Distinguish withdrawal from ordinary discomfort.",
+          "Refer to qualified care before changes."
+        ],
+        "visual": "Prolonged heavy use → possible dependence → clinician-directed plan.",
+        "tutor": "Do not invent a detox schedule for someone."
+      },
+      {
+        "prompt": "Which is an evidence-based approach a person can discuss with a clinician?",
+        "choices": [
+          "Peer meetings used as a replacement for urgent medical care.",
+          "An unverified supplement advertised as a permanent cure.",
+          "Behavioral care and FDA-approved AUD medications.",
+          "A standard plan for all patients."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Peer support is useful but cannot cover emergencies.",
+          "A marketing promise is not clinical evidence.",
+          "Correct. These are recognized treatment options.",
+          "Treatment needs individual assessment."
+        ],
+        "steps": [
+          "Identify treatments supported by evidence.",
+          "Recognize that suitability varies.",
+          "Consult qualified care for selection."
+        ],
+        "visual": "Clinical evaluation branches to therapy, medication and support.",
+        "tutor": "Evidence-based does not mean one-size-fits-all."
+      },
+      {
+        "prompt": "A coworker reports recurrent drinking-related conflicts. What is appropriate?",
+        "choices": [
+          "Announce an AUD diagnosis in front of the team.",
+          "Offer a private check-in and professional referral.",
+          "Request a complete treatment history.",
+          "Assume employment means the coworker cannot need help."
+        ],
+        "answer": 1,
+        "feedback": [
+          "An employer cannot diagnose from limited observations.",
+          "Correct. A reported pattern can justify supportive assessment.",
+          "Privacy and role boundaries matter.",
+          "Functioning in one area does not rule out harm."
+        ],
+        "steps": [
+          "Use the person’s report.",
+          "Avoid diagnosis or forced disclosure.",
+          "Encourage professional support."
+        ],
+        "visual": "Reported difficulty → private conversation → referral.",
+        "tutor": "A safe response does not require knowing the diagnosis."
+      },
+      {
+        "prompt": "What should someone do if a person has a seizure during a possible alcohol-related emergency?",
+        "choices": [
+          "Wait for the person to confirm whether alcohol was involved.",
+          "Call 911 promptly and follow emergency dispatcher guidance.",
+          "Ask a peer for medication advice.",
+          "Try a nonmedical home withdrawal management plan."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Do not delay emergency care to establish a cause.",
+          "Correct. A seizure can indicate a medical emergency.",
+          "Peers are not emergency clinicians.",
+          "This could delay lifesaving care."
+        ],
+        "steps": [
+          "Recognize severe signs.",
+          "Call emergency services.",
+          "Follow dispatcher instructions."
+        ],
+        "visual": "Seizure → 911, not a routine referral.",
+        "tutor": "The emergency sign matters regardless of the substance."
+      },
+      {
+        "prompt": "What is the role of mutual support in AUD recovery?",
+        "choices": [
+          "It builds social support alongside professional care.",
+          "It determines the safe schedule for stopping alcohol.",
+          "It guarantees recovery without setbacks.",
+          "It replaces every medicine and therapy for everyone."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Peer support can help connection and coping.",
+          "Withdrawal planning requires a healthcare professional.",
+          "No program can guarantee a specific outcome.",
+          "Care is individualized; peer support is one option."
+        ],
+        "steps": [
+          "Identify social support benefits.",
+          "Distinguish peers from clinicians.",
+          "Integrate care according to needs."
+        ],
+        "visual": "Professional care + community support → recovery resources.",
+        "tutor": "Support groups and treatment can work together."
+      }
+    ],
+    "sources": [
+      {
+        "title": "NIAAA — Understanding alcohol use disorder",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-alcohol-use-disorder"
+      },
+      {
+        "title": "NIAAA — Treatment for alcohol problems",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help"
+      },
+      {
+        "title": "NIAAA — Should you cut down or quit?",
+        "url": "https://rethinkingdrinking.niaaa.nih.gov/thinking-about-change/cut-down-or-quit"
+      },
+      {
+        "title": "SAMHSA — Treatment options for substance use disorder",
+        "url": "https://www.samhsa.gov/substance-use/treatment/options"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "SAMHSA — National Helpline",
+        "url": "https://www.samhsa.gov/find-help/helplines/national-helpline"
+      }
+    ]
+  },
+  {
+    "id": "substance-opioids",
+    "title": "Opioid risks, prescribed care and treatment",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Describe opioid effects, higher-risk circumstances, and recognized medication treatment options without giving dosing advice.",
+    "reading": [
+      "Opioids are a class of substances that can reduce pain and cause changes in alertness and breathing. Some are prescribed for legitimate medical reasons; others are obtained outside medical care and use carries serious risks. Taking an opioid for a medical condition under a prescriber's guidance does not automatically indicate opioid use disorder. Patients should tell healthcare professionals about their other medicines and any concerns, use medication only as prescribed, and never share their medication with someone else. Secure storage and official disposal practices also protect young children, visitors and family members from accidental exposure.",
+      "Opioid overdose may occur when breathing slows or stops. Risk can increase when opioids are combined with other substances that depress the central nervous system, such as alcohol or some sedatives. Unregulated drug supplies may contain fentanyl without the person's knowledge, including pills that look like prescription medicines. Appearance is not a reliable way to identify safety or contents. A class cannot evaluate a person's risk, authenticate pills or provide guidance for using illicit substances. Do not take medication obtained from someone else. A pharmacist or healthcare professional can help with legitimate medicine questions.",
+      "Opioid use disorder (OUD) is a treatable health condition. Evidence-based medications for OUD include buprenorphine, methadone and naltrexone. These are examples of recognized treatments, not recommendations for an individual. Different medicines have different mechanisms, clinical requirements and possible side effects. A qualified prescriber or treatment program chooses an appropriate treatment plan and monitors the person. Medication treatment can support survival and recovery, and counseling and other supports may be offered alongside it. It is inaccurate to characterize professionally provided medication as simply replacing one addiction with another. People may choose to discuss other recovery goals with the clinician, including rebuilding routines, improving sleep or maintaining supportive relationships; the medicine is one potential component of coordinated care.",
+      "If someone has stopped or substantially reduced opioid use, their body may no longer be as tolerant as before. A return to use can increase overdose risk. This is one reason continuity of care, support and overdose prevention education remain important during and after treatment. Naloxone is a medication that can reverse opioid overdose temporarily. Access to it and education about emergency response can save lives. If an overdose is suspected, use available naloxone according to its package or emergency guidance and call 911 immediately; follow dispatcher instructions and stay nearby if safe. Naloxone does not replace emergency medical care.",
+      "Imagine Sam has started medication for OUD and wants to keep treatment private. A friend hears a rumor that taking prescribed medication means Sam is not recovering. The friend can reject that stigma, respect Sam's privacy and support professional care. A different fictional person, Ellis, finds an unidentified pill that resembles a medication. Ellis should avoid taking it and, if concerned about exposure, seek adult or professional guidance; in a medical emergency call 911. These examples reinforce two distinct skills: respect legitimate evidence-based treatment and recognize uncertainty around unknown substances. For help finding care in the United States, SAMHSA's National Helpline, 1-800-662-HELP (4357), or FindTreatment.gov can connect people to resources."
+    ],
+    "visual": [
+      {
+        "label": "Medication safety",
+        "text": "Use prescribed medicines as directed; ask a clinician."
+      },
+      {
+        "label": "Overdose risk",
+        "text": "Breathing can be affected; mixing increases risk."
+      },
+      {
+        "label": "MOUD",
+        "text": "FDA-approved options are clinician-directed."
+      },
+      {
+        "label": "Long-term care",
+        "text": "Continuity, recovery support and emergency preparedness."
+      }
+    ],
+    "practice": {
+      "scenario": "Sam receives prescribed medication for OUD. A colleague says taking treatment medication means Sam has failed recovery.",
+      "prompt": "Which response is appropriate?",
+      "choices": [
+        "Explain that clinician-directed medications are evidence-based OUD care.",
+        "Ask Sam to prove recovery by discontinuing treatment.",
+        "Publish Sam’s medication details to counter the rumor.",
+        "Tell Sam to replace the prescription with an unverified remedy."
+      ],
+      "answer": 0,
+      "feedback": [
+        "Correct. Medication can support recovery and reduce harm.",
+        "Stopping treatment should be discussed with a clinician.",
+        "Sam’s privacy must be respected.",
+        "Unverified advice cannot replace treatment."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Why is an unknown pill unsafe even if it resembles a familiar prescription?",
+        "choices": [
+          "Every unknown pill contains the same predictable substance.",
+          "All medication with a familiar shape is equally safe.",
+          "Packaging alone makes any borrowed medicine appropriate.",
+          "Its contents and strength cannot be verified by appearance."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Unregulated contents can vary.",
+          "Appearance cannot establish contents or medical suitability.",
+          "Medication should be prescribed by a qualified professional.",
+          "Correct. Counterfeit pills may contain unexpected substances."
+        ],
+        "steps": [
+          "Distinguish appearance from verified contents.",
+          "Recognize unknown exposure risk.",
+          "Decline the pill and seek qualified guidance."
+        ],
+        "visual": "Pill appearance ≠ verified medication.",
+        "tutor": "A resemblance is not a safety guarantee."
+      },
+      {
+        "prompt": "Which treatment is documented for opioid use disorder?",
+        "choices": [
+          "Using unprescribed sedatives to avoid all discomfort.",
+          "Clinician-directed medication, such as buprenorphine.",
+          "An online taper schedule used by every person.",
+          "Peer support as the only acceptable option for anyone."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Taking unprescribed substances can increase harm.",
+          "Correct. It is an FDA-approved MOUD option.",
+          "Medication plans require individualized care.",
+          "Care can incorporate medication and other services."
+        ],
+        "steps": [
+          "Recall recognized MOUD examples.",
+          "Identify qualified prescriber involvement.",
+          "Avoid self-directed substitutions."
+        ],
+        "visual": "Clinical assessment → approved medication → follow-up.",
+        "tutor": "Medication examples are not selection or dosing instructions."
+      },
+      {
+        "prompt": "Which combination can heighten the risk of an opioid overdose?",
+        "choices": [
+          "Discussing medication interactions with a pharmacist.",
+          "Attending a professionally supervised counseling appointment.",
+          "Secure medicine storage at home.",
+          "Opioids combined with alcohol or other sedating substances."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Professional review helps identify and reduce risk.",
+          "Counseling attendance is not a pharmacological combination.",
+          "Secure storage is a protective practice.",
+          "Correct. Combined effects can impair breathing."
+        ],
+        "steps": [
+          "Identify substances that can slow breathing.",
+          "Recognize combined effects.",
+          "Seek qualified advice and avoid unprescribed combinations."
+        ],
+        "visual": "Two depressant effects converge on breathing risk.",
+        "tutor": "Substance interactions can be unpredictable."
+      },
+      {
+        "prompt": "How can a friend support someone receiving MOUD?",
+        "choices": [
+          "Monitor and publish the person’s medication details.",
+          "Discourage their continued medication use.",
+          "Offer a personal prescription as a replacement supply.",
+          "Respect privacy and support ongoing treatment."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Unauthorized disclosure violates privacy.",
+          "This stigmatizes safe evidence-based treatment.",
+          "Sharing prescription medicine is unsafe.",
+          "Correct. Supporting treatment and choice avoids stigma."
+        ],
+        "steps": [
+          "Recognize treatment as legitimate.",
+          "Respect the person’s private information.",
+          "Help with care access if invited."
+        ],
+        "visual": "Respect → choice → continuing support.",
+        "tutor": "Treatment is not a moral test."
+      },
+      {
+        "prompt": "Why is a return to opioid use after reduced exposure concerning?",
+        "choices": [
+          "Risk can be known precisely from the previous history.",
+          "Abstinence permanently removes overdose risk.",
+          "Reduced tolerance can increase overdose risk after a break.",
+          "Prior recovery means professional follow-up is unnecessary."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Individual risk cannot be safely determined by this lesson.",
+          "Overdose risk can remain and may increase.",
+          "Correct. The body may no longer respond the same way.",
+          "Ongoing support can reduce harm."
+        ],
+        "steps": [
+          "Recall changes in tolerance.",
+          "Recognize that risk can change.",
+          "Encourage continuing care and emergency awareness."
+        ],
+        "visual": "Reduced exposure → changed tolerance → higher possible risk.",
+        "tutor": "A person in recovery still deserves protection and support."
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC — Opioid risks and how to reduce them",
+        "url": "https://www.cdc.gov/overdose-prevention/manage-treat-pain/reduce-risks.html"
+      },
+      {
+        "title": "CDC — Preventing opioid overdose",
+        "url": "https://www.cdc.gov/overdose-prevention/prevention/"
+      },
+      {
+        "title": "CDC — Five things to know about naloxone",
+        "url": "https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html"
+      },
+      {
+        "title": "SAMHSA — Treatment options for substance use disorder",
+        "url": "https://www.samhsa.gov/substance-use/treatment/options"
+      },
+      {
+        "title": "SAMHSA — What is substance use disorder?",
+        "url": "https://www.samhsa.gov/substance-use/what-is-sud"
+      },
+      {
+        "title": "SAMHSA — National Helpline",
+        "url": "https://www.samhsa.gov/find-help/helplines/national-helpline"
+      }
+    ]
+  },
+  {
+    "id": "substance-stimulants",
+    "title": "Stimulants, cannabis and other drug-category risks",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Differentiate broad health effects, identify when urgent care is needed, and avoid stereotyping prescribed treatment or legal products.",
+    "reading": [
+      "Stimulants affect the central nervous system in ways that may increase alertness and affect cardiovascular function. Some stimulants are prescribed for medically appropriate conditions, including ADHD; misuse or unregulated substances are different circumstances. Stimulant misuse can contribute to anxiety, sleep disturbance and serious cardiovascular problems. Severe signs can include chest pain, seizures, dangerous overheating, collapse or other potentially life-threatening symptoms. If such signs appear, call 911 in the United States and follow the dispatcher. A learner is not expected to identify a particular drug from symptoms, which can overlap with unrelated medical conditions.",
+      "Cannabis is a broad term for products with compounds that can affect perception, coordination, judgment and memory. Frequent use may cause significant difficulty for some people, and cannabis use disorder is a recognized health condition. Adolescents are a particularly important prevention audience because their brains are still developing. Laws differ by location and may change; legality does not establish health or medication safety. Some cannabis-containing food or beverages may resemble ordinary items, and accidental ingestion can seriously harm young children. Caregivers can keep medicines and other potentially harmful products secure. Even without symptoms, for a suspected poisoning in the U.S., contact Poison Control at 1-800-222-1222, and call 911 if the situation is a medical emergency.",
+      "Drug categories are not a way of assigning moral value or diagnosing someone. Different substances can have different physiological effects, and the same person may have a different response because of health conditions, medications and other factors. More than one substance may be involved, intentionally or unintentionally. Mixing substances can make effects more unpredictable, and illicit drug supplies may contain ingredients not known to the person. For example, an opioid overdose could be involved when a person believed they were consuming a stimulant. Emergency response should be based on urgent signs and qualified guidance, not assumptions about what a person intentionally used.",
+      "Consider workplace and classroom accommodations. An adult who takes prescribed stimulant medication under a clinician's care deserves the same respect and privacy as others. A young person experiencing changes in sleep or school performance needs a supportive check-in rather than accusations. A family concerned about a child who may have accidentally accessed an unsafe product should seek professional poisoning guidance promptly rather than waiting to find out the identity through a social-media post. If a learner hears that cannabis is legal in a particular state, they should recognize that legal status is separate from health risk.",
+      "One way to consolidate this topic is to compare three fictional decisions. A caregiver sees an unreadable prescription label and asks a pharmacist for clarification. A student is pressured to consume an unidentified product and declines, then contacts a trusted adult. A coworker collapses with severe chest pain, and someone calls emergency services. All three are evidence-informed responses. None require a class participant to try a substance, collect personal data, conduct a drug test, recommend a dose or diagnose addiction. If someone reports recurrent substance-related concerns, a qualified health professional can discuss appropriate behavioral or other treatment options."
+    ],
+    "visual": [
+      {
+        "label": "Stimulants",
+        "text": "May affect cardiovascular health, sleep and distress."
+      },
+      {
+        "label": "Cannabis",
+        "text": "Can impair judgment; accidental ingestion is a safety concern."
+      },
+      {
+        "label": "Unknown combinations",
+        "text": "Appearance and reported use may not establish exposure."
+      },
+      {
+        "label": "Action",
+        "text": "Use qualified guidance and 911 for immediate emergencies."
+      }
+    ],
+    "practice": {
+      "scenario": "A caregiver finds a young child near a package that may contain a cannabis product. The child is awake.",
+      "prompt": "What next action is appropriate?",
+      "choices": [
+        "Wait for a classroom quiz to identify the type of product.",
+        "Contact Poison Control promptly; call 911 for emergency symptoms.",
+        "Ask an online forum to estimate exposure without medical help.",
+        "Assume the product is safe because it is sold legally."
+      ],
+      "answer": 1,
+      "feedback": [
+        "A quiz cannot safely evaluate a potential poisoning.",
+        "Correct. Professionals can guide possible poisoning response.",
+        "This delays qualified poison or emergency advice.",
+        "Legality does not establish safe exposure."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What is an important distinction about prescription stimulants?",
+        "choices": [
+          "Prescribed stimulant treatment differs from medication misuse.",
+          "A prescription confirms stimulant addiction.",
+          "People receiving treatment must reveal medical details publicly.",
+          "All stimulant medication presents exactly the same risks."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Appropriate medical treatment is not automatically misuse.",
+          "Prescription status alone does not diagnose a disorder.",
+          "People have privacy rights and deserve respect.",
+          "Risks and suitability vary and need clinical assessment."
+        ],
+        "steps": [
+          "Identify a legitimate medical purpose.",
+          "Distinguish use as prescribed from misuse.",
+          "Avoid diagnosis or stigma."
+        ],
+        "visual": "Prescribed care ≠ misuse; both deserve safe medical guidance.",
+        "tutor": "Treatment is not grounds for stereotyping."
+      },
+      {
+        "prompt": "Why can legal cannabis still cause health problems?",
+        "choices": [
+          "Legal status does not determine biological effects.",
+          "A legal label means every product has no impairing effects.",
+          "All products are safe around children when sealed.",
+          "Regulation removes the need for healthcare advice."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Health risks can exist regardless of legal status.",
+          "Cannabis can impair judgment and coordination.",
+          "Secure storage matters because accidental poisoning can occur.",
+          "Health risks and interactions can still require advice."
+        ],
+        "steps": [
+          "Separate law from health.",
+          "Recall impairing effects and child exposure.",
+          "Seek qualified advice where appropriate."
+        ],
+        "visual": "Legal permission and health safety are distinct axes.",
+        "tutor": "Something being legal does not make exposure harmless."
+      },
+      {
+        "prompt": "What should someone do for collapse or severe chest pain in a suspected stimulant-related emergency?",
+        "choices": [
+          "Call 911 regardless of the suspected substance.",
+          "Ask the person to identify the stimulant before seeking help.",
+          "Wait until a counselor can do a routine intake.",
+          "Offer another substance to counteract the suspected stimulant."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Severe medical signs require emergency response.",
+          "Do not delay emergency care to investigate.",
+          "Emergency symptoms need immediate help.",
+          "Unqualified treatment can worsen the emergency."
+        ],
+        "steps": [
+          "Identify a potentially life-threatening sign.",
+          "Call emergency services promptly.",
+          "Follow dispatcher guidance."
+        ],
+        "visual": "Collapse or chest pain → 911.",
+        "tutor": "Treat the emergency, not the guess about its cause."
+      },
+      {
+        "prompt": "What is a responsible practice for homes with children?",
+        "choices": [
+          "Allow older children to manage every household medication.",
+          "Explain that familiar packaging always identifies safe food.",
+          "Rely on children to interpret warning labels alone.",
+          "Safely secure medicines and potentially harmful products."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Age and adult supervision matter for medication safety.",
+          "Some hazardous products resemble ordinary items.",
+          "Adults need to maintain appropriate safeguards.",
+          "Correct. Secure storage reduces accidental access."
+        ],
+        "steps": [
+          "Recognize accessible product risk.",
+          "Plan adult-managed secure storage.",
+          "Know whom to call if exposure is suspected."
+        ],
+        "visual": "Secure storage → less accidental access → safer environment.",
+        "tutor": "Prevention is about environment, not blaming a child."
+      },
+      {
+        "prompt": "Why should a bystander respond to urgent signs instead of trying to identify the exact drug?",
+        "choices": [
+          "Known exposures remove the need to call for help.",
+          "Every substance has a unique visible signature.",
+          "The bystander’s certainty replaces emergency assessment.",
+          "Different exposures and medical conditions can overlap."
+        ],
+        "answer": 3,
+        "feedback": [
+          "A known exposure may still be dangerous.",
+          "Symptoms may overlap.",
+          "Only professional evaluation can assess emergencies reliably.",
+          "Correct. Urgent signs require appropriate care without exact identification."
+        ],
+        "steps": [
+          "Recognize uncertainty and overlapping symptoms.",
+          "Assess urgency by observable signs.",
+          "Call qualified help rather than investigate."
+        ],
+        "visual": "Many causes → urgent sign → emergency care.",
+        "tutor": "A bystander does not need a laboratory result to seek help."
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC — Stimulants and overdose",
+        "url": "https://www.cdc.gov/overdose-prevention/about/stimulant-overdose.html"
+      },
+      {
+        "title": "CDC — Cannabis frequently asked questions",
+        "url": "https://www.cdc.gov/cannabis/faq/"
+      },
+      {
+        "title": "CDC — Cannabis and poisoning",
+        "url": "https://www.cdc.gov/cannabis/health-effects/poisoning.html"
+      },
+      {
+        "title": "HRSA — Poison Help: What you can do",
+        "url": "https://poisonhelp.hrsa.gov/what-you-can-do"
+      },
+      {
+        "title": "CDC — Polysubstance use facts",
+        "url": "https://www.cdc.gov/stop-overdose/caring/polysubstance-use.html"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      }
+    ]
+  },
+  {
+    "id": "substance-sedatives",
+    "title": "Sedatives, medication safety and mixing substances",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Explain physical dependence and interaction risks, and refer medication changes or possible withdrawal to qualified care.",
+    "reading": [
+      "Sedating medications can have legitimate medical uses. Some benzodiazepines, for example, are prescribed for specific medical conditions. They may reduce alertness and can cause physical dependence during appropriate use. Misuse may involve taking a medicine differently from a prescription or sharing medication. A person who takes a medicine under medical supervision should not be treated as automatically having a substance use disorder. The important distinction is whether use is safe and clinically supervised, and whether a harmful pattern or adverse effect requires assessment.",
+      "Physical dependence can make abrupt discontinuation or rapid reductions of certain medicines dangerous. The FDA warns that benzodiazepine withdrawal can include serious reactions, including seizures, and that medication changes need an individualized plan with a healthcare professional. A learner should not invent a taper, instruct a person to stop suddenly or supply someone else's medication. People worried about a missed refill, side effects, withdrawal symptoms or interactions can promptly contact their prescriber or pharmacist. Severe symptoms, such as breathing difficulties, seizures, unresponsiveness or collapse, require emergency care; call 911 in the United States.",
+      "Polysubstance use means exposure to more than one substance close together, which may occur deliberately or unintentionally. It can include medicines, alcohol and other substances. Combined effects may be more unpredictable than the effects of a single drug. Alcohol and sedatives can intensify impairment; combining opioids with other central nervous system depressants can cause dangerous breathing problems. It is not safe to infer a combination's effects from previous experiences or an anecdote. Healthcare professionals should be informed of the medicines and substances a patient is taking so they can check interactions. Never take another person's prescription or give someone a medication to counteract an unknown exposure. If a pharmacist is asked about interacting medicines, accurate information helps identify potential safety concerns; it is safer to ask than to rely on advice from people who do not know the patient’s medication plan.",
+      "Imagine a fictional adult, Jamie, wants to stop a prescribed benzodiazepine after reading a general article. Jamie's friend can say that abrupt changes may be risky and offer to help Jamie contact the prescriber. The friend should not decide an amount or timetable. In a different example, a family member is unusually difficult to awaken after an event where medicines or alcohol may have been involved. The family member needs medical attention, not a home experiment. Call 911 for unresponsiveness or severely abnormal breathing and follow the dispatcher. If opioid overdose is suspected, use available naloxone according to its package or emergency guidance and still call 911.",
+      "A safe medication environment can support prevention. Store medicines securely, keep instructions accessible, talk with a pharmacist about official disposal and encourage communication if instructions are unclear. In a school or workplace role, follow the approved medication and safety procedures; do not start collecting health histories or asking a learner to show a prescription without a legitimate responsibility. Education is most effective when it helps people know where their role ends. Your practical goal is to recognize hazards and connect to clinical assessment while preserving privacy and respecting people who use prescribed medication appropriately."
+    ],
+    "visual": [
+      {
+        "label": "Legitimate use",
+        "text": "Respect medically supervised care."
+      },
+      {
+        "label": "Dependence",
+        "text": "Do not direct abrupt changes or make a taper plan."
+      },
+      {
+        "label": "Interactions",
+        "text": "Combined effects can be hazardous or unpredictable."
+      },
+      {
+        "label": "Support",
+        "text": "Prescriber/pharmacist for questions; 911 emergencies."
+      }
+    ],
+    "practice": {
+      "scenario": "Jamie plans to stop a long-term benzodiazepine abruptly after watching a general health video.",
+      "prompt": "Which response is most appropriate?",
+      "choices": [
+        "Replace the medicine with a friend’s sedative prescription.",
+        "Create a reduction timetable from online examples.",
+        "Encourage Jamie to contact the prescriber before making changes.",
+        "Advise discontinuation now and contact a clinician only if symptoms appear."
+      ],
+      "answer": 2,
+      "feedback": [
+        "Sharing medicines may cause serious adverse effects.",
+        "General schedules cannot determine an individual’s safe treatment.",
+        "Correct. The clinician needs to assess withdrawal risk and guide changes.",
+        "Abrupt changes may lead to serious withdrawal."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Why does the FDA advise against suddenly discontinuing certain benzodiazepines?",
+        "choices": [
+          "Prescribed medications never require follow-up review.",
+          "The medicine can never be stopped.",
+          "One common schedule guarantees safe withdrawal for everyone.",
+          "Abrupt changes can cause serious withdrawal reactions."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Follow-up may be important for benefits and risks.",
+          "Discontinuation is possible but needs clinical guidance.",
+          "A single schedule is not appropriate for everyone.",
+          "Correct. Individual medical planning is needed."
+        ],
+        "steps": [
+          "Recognize physical adaptation.",
+          "Recall serious withdrawal hazards.",
+          "Seek prescriber guidance."
+        ],
+        "visual": "Dependence → change risk → clinician-directed plan.",
+        "tutor": "Do not advise a dose or timetable."
+      },
+      {
+        "prompt": "What is a safe medication practice?",
+        "choices": [
+          "Change the prescription schedule independently.",
+          "Share leftover medicine with someone who reports similar symptoms.",
+          "Combine medicines after reading a stranger’s online experience.",
+          "Ask a pharmacist about potential interactions and safe disposal."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Medication changes require qualified advice.",
+          "Symptoms do not establish a suitable prescription.",
+          "Anecdotes cannot determine individual safety.",
+          "Correct. Qualified guidance supports safety."
+        ],
+        "steps": [
+          "Identify the medication question.",
+          "Use a qualified pharmacist or clinician.",
+          "Avoid sharing or unapproved changes."
+        ],
+        "visual": "Question → professional check → informed guidance.",
+        "tutor": "Your friend’s medication experience is not a prescribing plan."
+      },
+      {
+        "prompt": "Which statement about polysubstance use is accurate?",
+        "choices": [
+          "Previous experience establishes that future combinations are safe.",
+          "It only occurs when the person plans every exposure.",
+          "It may happen without someone knowing all substances involved.",
+          "It always produces a single recognizable symptom pattern."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Effects can vary and may be unpredictable.",
+          "Some exposures are unintentional.",
+          "Correct. Unregulated supplies can have unknown contents.",
+          "Effects depend on multiple factors and can overlap."
+        ],
+        "steps": [
+          "Identify more than one exposure.",
+          "Allow for unknown ingredients.",
+          "Recognize unpredictable effects."
+        ],
+        "visual": "Known exposure + possible unknown substance = uncertainty.",
+        "tutor": "Past experience is not a safety guarantee."
+      },
+      {
+        "prompt": "Someone is unresponsive after medicines or alcohol may have been involved. Choose the safest response.",
+        "choices": [
+          "Call 911 immediately and follow dispatcher guidance.",
+          "Wait to determine which specific medicines were consumed.",
+          "Ask a friend to choose a substance to reverse the effects.",
+          "Arrange a general recovery meeting first."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Unresponsiveness is a medical emergency.",
+          "Do not delay emergency care.",
+          "Unqualified counter-treatment could cause harm.",
+          "A recovery meeting is not emergency care."
+        ],
+        "steps": [
+          "Identify an emergency sign.",
+          "Activate emergency assistance.",
+          "Follow instructions from qualified responders."
+        ],
+        "visual": "Unresponsive → 911 → dispatcher instructions.",
+        "tutor": "Medication identification must not delay help."
+      },
+      {
+        "prompt": "Does physical dependence on an appropriately prescribed medicine alone establish addiction?",
+        "choices": [
+          "Yes. Long-term prescriptions imply misuse.",
+          "Yes. Any adaptation automatically confirms a disorder.",
+          "No. A clinician assesses behavior, effects and medical history.",
+          "No. Medication issues never need medical attention."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Long-term prescribed treatment does not by itself establish misuse.",
+          "Adaptation and diagnosis are separate.",
+          "Correct. Dependence does not equal addiction.",
+          "Withdrawal or effects may require medical guidance."
+        ],
+        "steps": [
+          "Distinguish dependence and harmful behavior.",
+          "Avoid moral labels or diagnosis.",
+          "Refer clinical questions to a professional."
+        ],
+        "visual": "Body adaptation and SUD are different dimensions.",
+        "tutor": "A person can need withdrawal guidance without having addiction."
+      }
+    ],
+    "sources": [
+      {
+        "title": "FDA — Boxed warning on benzodiazepines",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+      },
+      {
+        "title": "CDC — Polysubstance use facts",
+        "url": "https://www.cdc.gov/stop-overdose/caring/polysubstance-use.html"
+      },
+      {
+        "title": "CDC — Opioid risks and how to reduce them",
+        "url": "https://www.cdc.gov/overdose-prevention/manage-treat-pain/reduce-risks.html"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "CDC — Five things to know about naloxone",
+        "url": "https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html"
+      }
+    ]
+  },
+  {
+    "id": "substance-emergency",
+    "title": "Overdose awareness and emergency readiness",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Recognize potentially life-threatening signs, distinguish emergency care from crisis/referral services, and explain naloxone’s role and limitations.",
+    "reading": [
+      "Overdose describes harmful effects of a drug or combination of drugs that can exceed the body's ability to manage the exposure. It can happen intentionally or unintentionally, with prescribed medication or unregulated substances, and circumstances may be unclear. A bystander does not have to know the drug type to seek emergency help. For example, opioid overdose can cause inability to awaken and dangerously slowed, shallow or stopped breathing. Unusual snoring or gurgling in a person who cannot be awakened can signal an emergency. Other dangerous overdose events may involve severe chest pain, seizures, collapse, dangerously elevated temperature or altered consciousness. These signs can also come from unrelated medical problems: call 911 rather than trying to diagnose.",
+      "A simple emergency decision is to prioritize safety and contact trained assistance. In the United States, call 911 for suspected overdose or immediate life-threatening physical danger. Give the dispatcher the location, describe the observable emergency and follow their instructions. If opioid overdose is possible and naloxone is available, administer it according to its product instructions or emergency guidance. Naloxone can temporarily reverse opioid effects on breathing, including those from fentanyl. It is not a treatment for non-opioid overdose, an addiction cure or a replacement for emergency assessment. Do not delay the emergency call while searching for a product or attempting to determine what was taken.",
+      "After an apparent response to naloxone, emergency medical assistance remains essential. Naloxone's effects may wear off while opioids are still affecting the person. A bystander should stay if it is safe, follow the emergency dispatcher's instructions and continue communicating observed changes. If the situation itself is unsafe, prioritize your own safety and call for assistance from a safer place. Avoid trying to force the person to walk, giving unprescribed medication or attempting home treatments. You can learn emergency response skills through qualified first-aid and local public health training; an interactive lesson is not a certification and cannot replace emergency training.",
+      "Three U.S. resources serve different needs. Emergency medical services through 911 respond to immediate medical dangers. Call or text 988 or use 988lifeline.org chat for emotional distress, suicidal thoughts or a substance-related crisis when immediate physical danger does not require 911. SAMHSA's National Helpline, 1-800-662-HELP (4357), is a free treatment referral and information service, while FindTreatment.gov helps locate care. A person need not finish a lesson or answer a question to use any of these resources. Outside the United States, use local emergency and crisis services.",
+      "Practice with a fictional situation: a person collapses in a community center, is difficult to awaken, and is breathing abnormally. Someone speculates that an opioid may be involved. The correct decision is to call 911 and follow instructions; if naloxone is available for suspected opioid overdose, use it according to instructions while ensuring emergency care is underway. Do not hold a discussion about how the person came to be there, assign blame or film them. In a non-emergency setting, a person who worries about future overdose risks can speak with a clinician, pharmacist or public health organization about prevention and naloxone access. The lesson is intended to build awareness, not to make bystanders conduct medical procedures outside their training."
+    ],
+    "visual": [
+      {
+        "label": "Recognize",
+        "text": "Unresponsive, severely abnormal breathing, seizures or collapse are urgent."
+      },
+      {
+        "label": "Call 911",
+        "text": "Do not wait for substance identification."
+      },
+      {
+        "label": "Naloxone",
+        "text": "If opioid overdose is possible and available, use per instructions; emergency care remains necessary."
+      },
+      {
+        "label": "Stay safe",
+        "text": "Follow dispatch; remain with the person if it is safe."
+      }
+    ],
+    "practice": {
+      "scenario": "At a community center someone is unconscious and breathing abnormally. A bystander has naloxone and suspects opioid involvement.",
+      "prompt": "What is the safest priority?",
+      "choices": [
+        "Try to manage the event with an unprescribed stimulant instead.",
+        "Wait for a friend to identify the precise substance first.",
+        "If the person responds to naloxone, cancel emergency assessment.",
+        "Call 911; use available naloxone per instructions and follow dispatcher guidance."
+      ],
+      "answer": 3,
+      "feedback": [
+        "Counter-treatment is unsafe and outside a bystander’s role.",
+        "Delaying emergency care is unsafe.",
+        "Opioid effects may recur after reversal medication wears off.",
+        "Correct. Emergency help and opioid reversal awareness can save lives."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which observation requires emergency escalation?",
+        "choices": [
+          "A person asks about safe medication storage resources.",
+          "A person requests information about future treatment programs.",
+          "A person is attending a peer support group.",
+          "A person cannot be awakened and has abnormal breathing."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Education or pharmacy guidance is more appropriate.",
+          "This is generally a referral need rather than an emergency.",
+          "Meeting attendance does not itself indicate an emergency.",
+          "Correct. These are potentially life-threatening signs."
+        ],
+        "steps": [
+          "Identify immediate physical danger.",
+          "Do not guess the exact substance.",
+          "Call 911 and follow instructions."
+        ],
+        "visual": "Severe medical sign → emergency call.",
+        "tutor": "Response is guided by urgency, not a diagnosis."
+      },
+      {
+        "prompt": "What is naloxone’s role?",
+        "choices": [
+          "It replaces all emergency medical assessment permanently.",
+          "It can temporarily reverse opioid effects on breathing.",
+          "It reverses poisoning from any substance.",
+          "It treats all causes of substance use disorder without further care."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Emergency care is still required.",
+          "Correct. Naloxone can restore breathing affected by opioids.",
+          "It targets opioid effects, not all substances.",
+          "Addiction treatment and overdose reversal serve different roles."
+        ],
+        "steps": [
+          "Identify the specific opioid effect.",
+          "Recognize temporary action and limits.",
+          "Use available naloxone with emergency response."
+        ],
+        "visual": "Suspected opioid overdose → naloxone + 911.",
+        "tutor": "Reversal is not a full emergency treatment plan."
+      },
+      {
+        "prompt": "What is appropriate if someone wakes up after naloxone?",
+        "choices": [
+          "Continue emergency response and follow dispatcher guidance.",
+          "Assume no additional medical evaluation will ever be needed.",
+          "Ask the person to walk alone to demonstrate complete recovery.",
+          "Switch to a routine medical appointment."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Effects may recur and medical assessment remains needed.",
+          "Naloxone can wear off while opioids remain active.",
+          "A response does not establish medical safety.",
+          "Possible overdose requires emergency evaluation."
+        ],
+        "steps": [
+          "Recognize that reversal may be temporary.",
+          "Maintain emergency contact.",
+          "Stay if safe and share changes with dispatch."
+        ],
+        "visual": "Response → continued observation and professional care.",
+        "tutor": "Feeling better briefly does not mean all danger has passed."
+      },
+      {
+        "prompt": "Which service is appropriate for locating substance use treatment in a non-emergency situation?",
+        "choices": [
+          "A class score used to assign care.",
+          "A 911 dispatcher for a routine list of local therapists.",
+          "SAMHSA’s treatment referral helpline or FindTreatment.gov.",
+          "An anonymous forum assigning someone a withdrawal schedule."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Class scores are not clinical assessments.",
+          "911 is for emergencies, not routine referral.",
+          "Correct. Both provide treatment referral information.",
+          "Unqualified advice is not treatment navigation."
+        ],
+        "steps": [
+          "Distinguish referral from emergency care.",
+          "Identify an official resource.",
+          "Encourage professional assessment."
+        ],
+        "visual": "Routine help → SAMHSA referral; emergency → 911.",
+        "tutor": "Different services answer different needs."
+      },
+      {
+        "prompt": "Why should someone avoid filming an overdose emergency?",
+        "choices": [
+          "Sharing someone’s emergency online is a standard course requirement.",
+          "Only a video recording allows emergency responders to come.",
+          "A public recording is necessary to identify a diagnosis.",
+          "It can undermine privacy and distract from emergency help."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The lesson requires no disclosure or recording.",
+          "A dispatcher needs location and information, not public footage.",
+          "Bystanders do not need to diagnose.",
+          "Correct. Treat the person with dignity and focus on response."
+        ],
+        "steps": [
+          "Prioritize emergency action.",
+          "Preserve the person’s dignity.",
+          "Share relevant observations with responders."
+        ],
+        "visual": "Emergency scene → call → professional support, not social sharing.",
+        "tutor": "Safety and privacy can both be respected."
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC — Five things to know about naloxone",
+        "url": "https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html"
+      },
+      {
+        "title": "CDC — Preventing opioid overdose",
+        "url": "https://www.cdc.gov/overdose-prevention/prevention/"
+      },
+      {
+        "title": "CDC — Stimulants and overdose",
+        "url": "https://www.cdc.gov/overdose-prevention/about/stimulant-overdose.html"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "SAMHSA — National Helpline",
+        "url": "https://www.samhsa.gov/find-help/helplines/national-helpline"
+      }
+    ]
+  },
+  {
+    "id": "substance-conversation",
+    "title": "Helping someone ask for help: compassionate conversations",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Practice nonjudgmental conversations, realistic support and boundaries; identify when qualified or emergency help is needed.",
+    "reading": [
+      "A conversation can be an opening to help, but it is not a treatment intervention by itself. When a person seems to be struggling with drugs or alcohol, choose a calm, private opportunity if safe. Start with a concrete observation or something the person directly shared. Ask permission to discuss it, express care and invite their perspective. Avoid accusations, threats, arguing about labels or demanding that they describe private health history. A respectful approach can reduce defensiveness and create room for the person to express what matters to them. Sometimes the person may choose not to talk. Respect that decision when there is no immediate danger or other applicable safety duty.",
+      "Try the Notice–Ask–Listen–Offer–Follow-up sequence. Notice: say what actually happened, not what you think caused it. Ask: use a question that invites more than yes or no. Listen: reflect what the person meant rather than offering immediate advice. Offer: give one realistic option, such as helping locate qualified care or making a call together if they want. Follow-up: ask whether another check-in would be welcome and respect the answer. A support person may help identify barriers such as transportation, childcare, scheduling, communication access or cost. The person can decide which offers are useful.",
+      "Boundaries are equally important. A caregiver, educator, colleague or friend can offer help without becoming the person's sole source of care. State limits calmly: you cannot safely supervise medication withdrawal, give unprescribed medicines, or cover for an unsafe safety-sensitive task. A school employee follows approved safeguarding and emergency policies while involving qualified support staff. A workplace supervisor follows lawful safety and accommodation procedures rather than conducting medical assessments. A friend should not threaten public exposure or search someone's possessions as a substitute for a conversation. Boundaries can be supportive rather than punitive.",
+      "Consider a fictional example. Drew tells a friend, Pat, that using substances has been causing missed obligations, and Drew is worried about asking for help. Pat might answer, 'It sounds like this is becoming hard to manage. Would it help if we looked together for a place that can discuss options with you?' Drew may say that transport is difficult. Pat can offer a ride if willing, help compare telehealth or in-person possibilities, or share the SAMHSA treatment locator. Pat should not promise a specific diagnosis, medication, treatment outcome or confidentiality beyond applicable safety obligations.",
+      "Not every conversation can wait for consent. If someone is in immediate physical danger or has a serious medical emergency, call 911. If someone is in emotional or substance-related crisis without immediate physical danger, the United States 988 Lifeline offers trained crisis counseling. People can also call 988 when concerned about another person. If the situation feels unsafe, move to a safer place before contacting emergency support. In routine situations, treat the person as the decision-maker in their own care. This lesson develops the skill of listening and connecting, not counseling competence. The practice cases are fictional and no learner should disclose their own or another person's history in order to participate."
+    ],
+    "visual": [
+      {
+        "label": "Notice",
+        "text": "Name a specific concern without assigning cause."
+      },
+      {
+        "label": "Ask & listen",
+        "text": "Invite the person’s perspective and reflect it."
+      },
+      {
+        "label": "Offer",
+        "text": "Offer one feasible next step, with permission."
+      },
+      {
+        "label": "Boundaries & follow-up",
+        "text": "Keep role limits and safety obligations; check in by agreement."
+      }
+    ],
+    "practice": {
+      "scenario": "Drew says substance use has made obligations difficult and is worried about asking for help.",
+      "prompt": "Which friend response is most supportive?",
+      "choices": [
+        "“That sounds hard. Would you like help finding a professional?”",
+        "“Tell me every detail so I can decide your diagnosis.”",
+        "“I will tell your whole workplace unless you get treatment.”",
+        "“I can manage your medication changes without a clinician.”"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Correct. Reflect the concern and ask permission to connect to help.",
+        "This demands disclosure and oversteps the friend’s role.",
+        "Threats undermine privacy and trust.",
+        "Unqualified medication management can be dangerous."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which conversation opener uses an observation rather than a label?",
+        "choices": [
+          "“Everyone agrees you need to admit a problem publicly.”",
+          "“Your new clothes prove substance misuse.”",
+          "“You missed our last two appointments. How are things?”",
+          "“I already know why you are having difficulties at work.”"
+        ],
+        "answer": 2,
+        "feedback": [
+          "This uses pressure rather than listening.",
+          "Appearance cannot establish a disorder.",
+          "Correct. It states an event and invites discussion.",
+          "It assumes the cause without asking."
+        ],
+        "steps": [
+          "Identify the concrete event.",
+          "Use an open-ended question.",
+          "Listen without diagnosing."
+        ],
+        "visual": "Observation → open question → listening.",
+        "tutor": "Start where you actually have evidence."
+      },
+      {
+        "prompt": "Which is an example of a healthy support boundary?",
+        "choices": [
+          "Offer a ride to an appointment but decline to manage withdrawal.",
+          "Take over all of the person’s treatment choices without consent.",
+          "Provide your own prescription medication when the person is uncomfortable.",
+          "Promise to hide every emergency from other adults."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Practical help is useful while medical care remains a clinician’s responsibility.",
+          "That undermines autonomy and role boundaries.",
+          "Medication sharing is unsafe.",
+          "Immediate safety can require qualified or emergency support."
+        ],
+        "steps": [
+          "Identify a realistic action you can safely take.",
+          "Recognize where clinical care is needed.",
+          "Communicate the boundary respectfully."
+        ],
+        "visual": "Support within role; clinician for medical treatment.",
+        "tutor": "Being helpful does not mean doing everything."
+      },
+      {
+        "prompt": "An adult declines a routine conversation and there is no immediate safety concern. What next?",
+        "choices": [
+          "Assume declining confirms a diagnosis.",
+          "Continue pressing until private medical details are disclosed.",
+          "Publicly speculate about the cause to force an answer.",
+          "Respect their decision and offer support on another occasion."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Declining conversation does not prove diagnosis.",
+          "Pressure undermines autonomy and trust.",
+          "Public labeling can harm dignity.",
+          "Correct. A person can choose whether to talk."
+        ],
+        "steps": [
+          "Check immediate safety.",
+          "Respect the person’s choice when safe.",
+          "Keep a supportive route open."
+        ],
+        "visual": "No immediate danger → respect choice → available connection.",
+        "tutor": "Readiness can change; do not force disclosure."
+      },
+      {
+        "prompt": "What is an example of reflective listening?",
+        "choices": [
+          "“The appointment would be easy if you really cared.”",
+          "“Transport sounds like a barrier to appointments.”",
+          "“I know the cause even though you haven’t explained it.”",
+          "“You must accept the first program I find.”"
+        ],
+        "answer": 1,
+        "feedback": [
+          "This judges effort and ignores the barrier.",
+          "Correct. It reflects the stated barrier.",
+          "This substitutes an assumption for listening.",
+          "This removes the person’s choice."
+        ],
+        "steps": [
+          "Listen to the stated concern.",
+          "Restate the meaning without judgment.",
+          "Offer practical help by permission."
+        ],
+        "visual": "Barrier described → reflected → practical options.",
+        "tutor": "Reflecting what someone said is different from telling them what to do."
+      },
+      {
+        "prompt": "Which service can support someone worried about a behavioral health crisis involving another person?",
+        "choices": [
+          "Wait for a formal course completion certificate before acting.",
+          "Use a classroom test before contacting any service.",
+          "Find an anonymous comment section to identify a diagnosis.",
+          "Call or text 988; call 911 for immediate medical danger."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Help is available regardless of educational status.",
+          "A score should never delay crisis assistance.",
+          "Unqualified diagnosis does not provide crisis support.",
+          "Correct. Choose support according to urgency."
+        ],
+        "steps": [
+          "Assess whether danger is immediate.",
+          "Use 988 for behavioral crisis or 911 for immediate physical danger.",
+          "Connect to qualified help without delay."
+        ],
+        "visual": "Behavioral crisis → 988; immediate medical danger → 911.",
+        "tutor": "Support is available even if you are calling about someone else."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAMHSA — How to talk to someone about help",
+        "url": "https://www.samhsa.gov/find-support/helping-someone/how-to-talk-to-someone-about-help"
+      },
+      {
+        "title": "SAMHSA — Helping someone with mental health, drugs or alcohol",
+        "url": "https://www.samhsa.gov/find-support/helping-someone"
+      },
+      {
+        "title": "SAMHSA — How to ask for help",
+        "url": "https://www.samhsa.gov/find-support/how-to-cope/how-to-ask-for-help"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "SAMHSA — National Helpline",
+        "url": "https://www.samhsa.gov/find-help/helplines/national-helpline"
+      }
+    ]
+  },
+  {
+    "id": "substance-treatment",
+    "title": "Finding effective treatment and navigating services",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Compare levels of care, understand evidence-based treatment modalities, and practice contacting qualified providers.",
+    "reading": [
+      "Treatment for a substance use disorder should begin with qualified assessment of the person's physical health, mental health, substance-related concerns, goals, safety needs and circumstances. An effective approach considers the whole person rather than a single test result or a predetermined program. Some people may need medical services during withdrawal, while others attend outpatient appointments. A qualified clinician determines needs and discusses options. A learner cannot assign a level of care, determine whether withdrawal is safe at home or prescribe treatment based on a fictional quiz. An individual's choices and preferences should be respected within appropriate medical and safety considerations.",
+      "Levels of care differ. Outpatient care generally involves scheduled visits without staying at the facility overnight; telehealth may be appropriate for some services. More intensive outpatient programs provide more frequent structured support. Residential care involves staying in a treatment setting, while some medically managed services offer intensive medical monitoring for withdrawal or acute concerns. Availability and appropriateness vary. An educational learner should ask practical questions such as whether a service provides qualified clinical assessment, addresses medical and mental health needs, offers medications when appropriate, supports accessibility and works with realistic scheduling and payment options.",
+      "Evidence-based treatment includes behavioral therapies and, when indicated, FDA-approved medications for specific conditions. Behavioral approaches can help people understand patterns, develop coping strategies and build motivation or new routines. Examples include cognitive behavioral therapy, motivational approaches and contingency management provided through appropriate qualified services. Medications for opioid use disorder include buprenorphine, methadone and naltrexone; medications for alcohol use disorder include acamprosate, disulfiram and naltrexone. These names describe established categories of treatment, not an individualized recommendation. A prescriber assesses risks, interactions and the best treatment choice. Mutual-support groups and peer recovery services can offer valuable additional support but are not substitutes for urgent clinical care.",
+      "For U.S. treatment navigation, SAMHSA's National Helpline is 1-800-662-HELP (4357), a free, confidential information and treatment referral service available around the clock. FindTreatment.gov is a resource for locating services, not a guarantee that a particular program has availability or is suitable. A person may also ask a primary care clinician or insurance provider for referrals. A practical phone script for a fictional case is: 'I am helping someone who wants to discuss substance use treatment. Are you accepting new patients? Do you offer an initial assessment, accessibility accommodations and information about costs?' If the person wants a support person present, ask the provider about consent and participation.",
+      "A reliable provider should be willing to describe its qualifications, what treatment methods are offered, how decisions are individualized, how medications are managed and how follow-up is planned. Be cautious about guarantees of a permanent cure, demands to stop essential medication without medical advice or pressure to purchase unrelated products. If a person is in a crisis involving emotional distress, 988 can provide crisis support; immediate medical danger requires 911. The learner's practical task is to compare general service features and prepare for a conversation with qualified care. Do not submit personal health details to this classroom and do not promise treatment access or outcomes."
+    ],
+    "visual": [
+      {
+        "label": "Assessment",
+        "text": "Clinical and safety needs guide suitable care."
+      },
+      {
+        "label": "Levels of care",
+        "text": "Outpatient, residential or medically managed services differ."
+      },
+      {
+        "label": "Evidence-based options",
+        "text": "Therapies, approved medications and support."
+      },
+      {
+        "label": "Navigate",
+        "text": "Ask qualifications, accessibility, cost, availability and follow-up."
+      }
+    ],
+    "practice": {
+      "scenario": "Riley wants care but worries about cost, transportation and choosing a program. A support person has permission to help.",
+      "prompt": "What should they do?",
+      "choices": [
+        "Select a residential program without asking about clinical suitability.",
+        "Contact qualified services through SAMHSA and ask about access, assessment and costs.",
+        "Promise that the most expensive program will guarantee recovery.",
+        "Choose the procedure from a class quiz instead of a clinician."
+      ],
+      "answer": 1,
+      "feedback": [
+        "Level of care needs assessment and individual input.",
+        "Correct. Navigation helps identify realistic care options.",
+        "Price is not proof of effectiveness and no outcome is guaranteed.",
+        "Education cannot assign a treatment plan."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Who can determine the appropriate treatment level?",
+        "choices": [
+          "A program advertisement claiming one approach fits everyone.",
+          "A classmate using a quiz score.",
+          "A qualified professional after individual clinical assessment.",
+          "A friend deciding based on a different person’s experience."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Advertising is not an individual clinical assessment.",
+          "Class tests do not provide clinical information.",
+          "Correct. Safety, health, goals and circumstances matter.",
+          "Other people’s care may not be appropriate for this individual."
+        ],
+        "steps": [
+          "Identify health and safety needs.",
+          "Recognize professional assessment.",
+          "Discuss goals and preferences in care planning."
+        ],
+        "visual": "Assessment → shared decisions → appropriate level of care.",
+        "tutor": "A course introduces care types, not individual placement."
+      },
+      {
+        "prompt": "Which question helps compare treatment providers?",
+        "choices": [
+          "“What qualified assessment, care options and follow-up do you offer?”",
+          "“Can you promise permanent recovery within a fixed number of days?”",
+          "“Can we skip assessment and choose medication immediately?”",
+          "“Will you publish the person’s treatment information for accountability?”"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. This helps clarify evidence-based service features.",
+          "Guarantees are not evidence of quality.",
+          "Medication selection needs a qualified prescriber.",
+          "Privacy and consent matter."
+        ],
+        "steps": [
+          "Ask about qualifications.",
+          "Ask about individualized options.",
+          "Ask about continuity and access."
+        ],
+        "visual": "Provider qualifications + individualized care + follow-up.",
+        "tutor": "Ask how care works, rather than requesting guarantees."
+      },
+      {
+        "prompt": "Which is a recognized evidence-based treatment option?",
+        "choices": [
+          "Substituting a friend’s prescription without any professional assessment.",
+          "Unverified remedies marketed as a guaranteed cure for every drug disorder.",
+          "Behavioral therapy delivered by an appropriate qualified provider.",
+          "A class exercise used to prescribe withdrawal medication."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Sharing medication can be dangerous.",
+          "Marketing cannot establish an evidence base.",
+          "Correct. Behavioral therapies can support recovery.",
+          "Educational practice cannot authorize treatment."
+        ],
+        "steps": [
+          "Identify a supported modality.",
+          "Identify qualified delivery.",
+          "Avoid unverified medical claims."
+        ],
+        "visual": "Evidence → clinician/provider → individualized care.",
+        "tutor": "Support clear information, not a medical prescription."
+      },
+      {
+        "prompt": "Which service can offer U.S. treatment referrals?",
+        "choices": [
+          "A general discussion group that assigns an individual diagnosis.",
+          "SAMHSA’s National Helpline (1-800-662-HELP), a referral service.",
+          "A 911 request for ordinary price comparisons between programs.",
+          "A class score used for treatment placement."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Peer discussions are not professional treatment navigation.",
+          "Correct. This is a treatment information and referral service.",
+          "911 is for emergencies.",
+          "Scores do not establish healthcare needs."
+        ],
+        "steps": [
+          "Distinguish non-emergency referrals.",
+          "Use the official service.",
+          "Verify provider availability and suitability."
+        ],
+        "visual": "Routine referral → SAMHSA → provider contact.",
+        "tutor": "Referral is a connection, not a guaranteed appointment."
+      },
+      {
+        "prompt": "What does evidence-based medication treatment mean?",
+        "choices": [
+          "Any person can choose and dose a medication from the list.",
+          "Approved options may be prescribed based on clinical needs.",
+          "Medication names form a universal prescription for every learner.",
+          "Medication treatment makes all follow-up services unnecessary."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Medication plans require qualified care.",
+          "Correct. A prescriber evaluates suitability and monitoring.",
+          "People need different approaches.",
+          "Recovery can benefit from continuing care and support."
+        ],
+        "steps": [
+          "Distinguish approved treatment from individualized selection.",
+          "Involve a qualified prescriber.",
+          "Plan ongoing care."
+        ],
+        "visual": "Approved options → clinical decision → monitoring.",
+        "tutor": "Knowing medicine names is not being qualified to prescribe."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAMHSA — Treatment options for substance use disorder",
+        "url": "https://www.samhsa.gov/substance-use/treatment/options"
+      },
+      {
+        "title": "SAMHSA — Types of treatment",
+        "url": "https://www.samhsa.gov/find-support/learn-about-treatment/types-of-treatment"
+      },
+      {
+        "title": "NIAAA — Treatment for alcohol problems",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help"
+      },
+      {
+        "title": "SAMHSA — National Helpline",
+        "url": "https://www.samhsa.gov/find-help/helplines/national-helpline"
+      },
+      {
+        "title": "SAMHSA — Find help for recovery",
+        "url": "https://www.samhsa.gov/substance-use/recovery/recoverme/need-help"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      }
+    ]
+  },
+  {
+    "id": "substance-co-occurring",
+    "title": "Co-occurring mental health and substance concerns",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Explain how mental health and substance-related concerns may coexist, and identify supportive coordinated-care responses.",
+    "reading": [
+      "Mental health conditions and substance use disorders can occur together. SAMHSA describes these as co-occurring disorders. Their relationship can be complex: distress may be associated with substance use, substance effects may contribute to mental or physical symptoms, and both conditions may be influenced by shared circumstances. The presence of one does not automatically establish the other or explain every difficulty. Treatment professionals consider each concern and their interactions to identify appropriate support. A person may need assessment, care or accommodations for mental health and substance-related concerns at the same time; they should not be told to solve one alone before they deserve help with another.",
+      "Examples of overlapping concerns include anxiety, low mood, disrupted sleep and difficulty concentrating. These can arise for many reasons, including physical illness, medication effects, stress, trauma or other life events. A learner should not attempt to distinguish a substance-induced symptom from a mental health diagnosis based only on appearance. Instead, use the observable facts and encourage qualified assessment. If someone experiences severe or rapidly changing symptoms, direct them toward timely professional care; immediate medical danger calls for emergency help. A person who is in emotional distress or suicidal crisis can call or text 988 in the United States; call 911 for immediate physical danger or medical emergencies.",
+      "Coordinated care can include medical professionals, qualified mental health clinicians, substance use treatment providers and recovery-support services. The person and clinical team decide what information should be shared and how services can work together, subject to applicable consent and safety requirements. This can help avoid conflicting advice, missed medication interactions, fragmented referrals or unnecessary barriers. A support person may help the individual prepare questions about how providers coordinate care, whether treatment is accessible and who can address medical questions. Do not share another person's information without appropriate permission or a valid safety responsibility.",
+      "People with disabilities, including autistic individuals, can also have mental health or substance-related concerns, but autism itself is not a substance use disorder or mental illness. Support should adapt communication and sensory access based on the person's preferences. A person may prefer clear written information, more time to process options, a communication device, a quiet space or assistance understanding the next appointment. Ask what works rather than assuming the diagnosis dictates a communication style. Avoid treating distress responses or disability-related behaviors as evidence of intoxication or addiction. This improves both dignity and the accuracy of referrals.",
+      "Consider a fictional person, Quinn, who reports difficulty sleeping, anxiety and concern about drinking. Their friend wants to help but has no clinical role. A reasonable response is to listen, acknowledge the concerns and offer help connecting to a qualified provider able to address both sets of needs. If Quinn asks whether specific medicines should be stopped or changed, the friend should encourage talking to the prescriber. If Quinn expresses immediate danger, use emergency assistance as appropriate rather than waiting for an intake. The central learning takeaway is that coordinated care addresses real needs without forcing people to prove a diagnosis or meet a condition before accessing support."
+    ],
+    "visual": [
+      {
+        "label": "Two or more concerns",
+        "text": "Mental and substance-related conditions may coexist."
+      },
+      {
+        "label": "Avoid guessing",
+        "text": "Symptoms overlap and deserve assessment."
+      },
+      {
+        "label": "Coordinate",
+        "text": "Clinical teams address interactions and shared goals."
+      },
+      {
+        "label": "Accessibility",
+        "text": "Ask what communication and environmental support helps."
+      }
+    ],
+    "practice": {
+      "scenario": "Quinn reports sleep difficulties, anxiety and drinking concerns. They prefer written information.",
+      "prompt": "What can a friend offer?",
+      "choices": [
+        "Assign anxiety or addiction as the sole explanation for all symptoms.",
+        "Require Quinn to resolve the drinking concern before seeking mental health care.",
+        "Help find coordinated care and share accessible information with permission.",
+        "Contact multiple providers with Quinn’s private details without consent."
+      ],
+      "answer": 2,
+      "feedback": [
+        "A friend cannot determine the diagnosis.",
+        "Co-occurring needs may require coordinated care.",
+        "Correct. Both concerns deserve assessment and support.",
+        "Information sharing requires appropriate permission or legitimate safety duty."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What does co-occurring mean?",
+        "choices": [
+          "Addiction automatically replaces every mental health diagnosis.",
+          "A symptom can only ever have one health-related explanation.",
+          "Mental health conditions always lead to addiction.",
+          "Mental health and substance use disorders can occur together."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Professionals consider each condition separately and together.",
+          "Symptoms may have overlapping causes.",
+          "One condition does not determine the other.",
+          "Correct. Distinct conditions can coexist."
+        ],
+        "steps": [
+          "Distinguish categories of conditions.",
+          "Recognize possible coexistence.",
+          "Assess interactions through qualified care."
+        ],
+        "visual": "Mental health + substance-related concerns → coordinated assessment.",
+        "tutor": "Both concerns can be real at the same time."
+      },
+      {
+        "prompt": "Why can coordinated care help?",
+        "choices": [
+          "It makes physical emergency services no longer necessary.",
+          "It standardizes medication for every person.",
+          "It removes the need for consent or privacy safeguards.",
+          "It aligns care for interacting health and substance concerns."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Emergency dangers still require immediate care.",
+          "Treatment is individualized.",
+          "Information sharing still requires appropriate authorization.",
+          "Correct. Coordination considers the whole person."
+        ],
+        "steps": [
+          "Identify potentially interacting needs.",
+          "Encourage qualified provider collaboration.",
+          "Preserve patient consent and safety."
+        ],
+        "visual": "Provider A + provider B → shared plan by permission.",
+        "tutor": "Coordination supports people, not endless disclosure."
+      },
+      {
+        "prompt": "How should a support person respond to an autistic learner with distress?",
+        "choices": [
+          "Require spoken communication before sharing resources.",
+          "Assume every distress response proves substance misuse.",
+          "Ask about preferred communication and offer appropriate support.",
+          "Use a classroom test to decide whether a prescription is needed."
+        ],
+        "answer": 2,
+        "feedback": [
+          "AAC and other communication methods must be respected.",
+          "Disability-related behavior is not proof of misuse.",
+          "Correct. Communication and access are individual.",
+          "Education cannot determine medical treatment."
+        ],
+        "steps": [
+          "Separate autism from substance-related diagnosis.",
+          "Ask about communication preferences.",
+          "Connect to appropriate qualified support."
+        ],
+        "visual": "Person’s preferences → accessible support → qualified care if needed.",
+        "tutor": "The same concern may require a different accessible communication method."
+      },
+      {
+        "prompt": "Which response to overlapping symptoms is appropriate?",
+        "choices": [
+          "Describe observations and encourage qualified assessment.",
+          "Identify an exact disorder using behavior alone.",
+          "Decide medication changes without discussing them with a prescriber.",
+          "Assume symptoms are harmless because the person is attending school."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Similar symptoms may have many causes.",
+          "A diagnosis requires qualified evaluation.",
+          "Medication changes can be unsafe without professional care.",
+          "Attendance does not establish medical safety."
+        ],
+        "steps": [
+          "Identify what has been observed.",
+          "Allow for multiple causes.",
+          "Offer assessment and appropriate urgent help."
+        ],
+        "visual": "Observed symptom → possible causes → referral rather than label.",
+        "tutor": "Recognizing uncertainty is part of careful support."
+      },
+      {
+        "prompt": "What should someone do when a person has an immediate medical emergency?",
+        "choices": [
+          "Call 911 regardless of other diagnoses or treatment status.",
+          "Schedule separate routine appointments and wait for both.",
+          "Ask a friend to decide which condition should be treated first.",
+          "Complete a wellness assessment before requesting help."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Emergency care cannot wait for routine assessment.",
+          "Emergency signs require immediate response.",
+          "This delays qualified emergency care.",
+          "Class assessments cannot triage emergencies."
+        ],
+        "steps": [
+          "Recognize immediate danger.",
+          "Call emergency services.",
+          "Follow dispatcher guidance."
+        ],
+        "visual": "Immediate physical danger → 911.",
+        "tutor": "Co-occurring concerns do not change the emergency priority."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAMHSA — Co-occurring disorders",
+        "url": "https://www.samhsa.gov/substance-use/treatment/co-occurring-disorders"
+      },
+      {
+        "title": "SAMHSA — Treatment options for substance use disorder",
+        "url": "https://www.samhsa.gov/substance-use/treatment/options"
+      },
+      {
+        "title": "SAMHSA — Helping someone with mental health, drugs or alcohol",
+        "url": "https://www.samhsa.gov/find-support/helping-someone"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "SAMHSA — Types of treatment",
+        "url": "https://www.samhsa.gov/find-support/learn-about-treatment/types-of-treatment"
+      }
+    ]
+  },
+  {
+    "id": "substance-recovery",
+    "title": "Recovery, coping skills, setbacks and long-term support",
+    "track": "Substance use & recovery",
+    "audience": [
+      "Learners",
+      "Caregivers",
+      "Educators"
+    ],
+    "minutes": 30,
+    "objective": "Build a fictional strengths-based recovery support plan, distinguish setbacks from failure and identify prompt professional follow-up.",
+    "reading": [
+      "Recovery is a personal, ongoing process of improving health and building a meaningful, self-directed life. Recovery may involve clinical treatment, medication, peer support, supportive relationships, self-care and other approaches that fit the person's goals and needs. SAMHSA describes four useful dimensions: health, home, purpose and community. Health refers to managing symptoms and well-being; home refers to a stable and safe living environment; purpose includes meaningful daily activities; community refers to supportive relationships. These dimensions are a framework for understanding practical needs rather than a scorecard for judging people. Different people may prioritize different dimensions at different stages.",
+      "A recovery-support plan can identify strengths and barriers as well as difficulties. A person may want to return to school, reconnect with family, obtain transportation to care or find meaningful work and safe housing. A qualified treatment professional can help plan clinical care, while a peer or trusted supporter may help identify community resources. Ask which supports the person wants, respect privacy and avoid setting unrealistic expectations. A person with an autism-related communication or sensory need may prefer structured information or written choices. Make options accessible without forcing participation or disclosure.",
+      "Coping with stress is one skill involved in recovery. A fictional person can plan how to handle a demanding day: recognize the difficult situation, reach out to a trusted support, choose a feasible activity such as a walk or rest if appropriate, and discuss recurring challenges with their clinician. No single coping technique substitutes for treatment. A class cannot determine the safety of an abrupt medication or substance change. The support plan should include routes for urgent concerns as well as routine appointments. If a person develops immediate medical danger, call 911. For emotional or substance-related crises without immediate physical danger, call or text 988 in the United States.",
+      "A setback, including a return to substance use, is an important signal to review support and reconnect with qualified care. It is not proof that recovery is impossible or that the person lacks character. A return to use can involve serious safety risks, especially after a period of reduced opioid exposure because tolerance may have changed. Continuing treatment, medication as directed by a prescriber, and access to overdose education can be protective. If someone reports a setback, listen, encourage prompt professional follow-up, ask how you can help safely and do not instruct them to manage withdrawal independently. Celebrate progress without demanding that a person hide difficult moments.",
+      "Imagine Dana wants to attend follow-up appointments and rebuild their schedule after treatment. Their strengths include an interest in art and a supportive cousin, but transportation and housing uncertainty are barriers. The practical application is to identify an appointment access plan, a safe housing resource, a meaningful creative activity and a trusted support contact, with Dana's permission. A peer specialist may help navigate recovery resources; clinical decisions stay with the treatment team. The SAMHSA National Helpline at 1-800-662-HELP (4357) and FindTreatment.gov can help locate care in the United States. Recovery is not a perfect straight line or a classroom credential. The goal of the lesson is building realistic support and maintaining hope while responding safely to setbacks."
+    ],
+    "visual": [
+      {
+        "label": "Health",
+        "text": "Clinical care, wellness and safety."
+      },
+      {
+        "label": "Home",
+        "text": "Safe, stable environment and practical resources."
+      },
+      {
+        "label": "Purpose",
+        "text": "Meaningful roles and daily activities."
+      },
+      {
+        "label": "Community",
+        "text": "Trusted support, connection and peer resources."
+      }
+    ],
+    "practice": {
+      "scenario": "Dana wants support with recovery. Transportation and housing are obstacles, while art and a supportive cousin are strengths.",
+      "prompt": "Which support plan best fits?",
+      "choices": [
+        "Use art alone as a replacement for any necessary treatment or safety plan.",
+        "Set a fixed recovery schedule and insist that Dana follows it without input.",
+        "Require Dana to share private health information publicly to receive help.",
+        "Ask Dana’s preferences, address practical access, and encourage continuing care."
+      ],
+      "answer": 3,
+      "feedback": [
+        "Meaningful activity complements, but does not replace, needed care.",
+        "Support should reflect the person’s needs and goals.",
+        "Access should not depend on public disclosure.",
+        "Correct. Recovery is person-directed and benefits from concrete supports."
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which four dimensions are used in SAMHSA’s recovery framework?",
+        "choices": [
+          "Income, test scores, compliance and private disclosure.",
+          "Attendance, punishment, competition and a permanent cure.",
+          "Health, a stable home, meaningful purpose and community.",
+          "Medication, one meeting, privacy and abstinence."
+        ],
+        "answer": 2,
+        "feedback": [
+          "The framework is not a ranking of personal worth.",
+          "These do not describe SAMHSA’s recovery framework.",
+          "Correct. They represent whole-person support needs.",
+          "Recovery has broader and individualized dimensions."
+        ],
+        "steps": [
+          "Recall the four dimensions.",
+          "Connect each to daily practical needs.",
+          "Use them to identify support rather than grade people."
+        ],
+        "visual": "Four-part map: health, home, purpose, community.",
+        "tutor": "Recovery includes more than stopping a behavior."
+      },
+      {
+        "prompt": "What is an appropriate response to a setback?",
+        "choices": [
+          "Recommend self-managed withdrawal regardless of risk.",
+          "Declare that every earlier improvement was meaningless.",
+          "Reconnect with qualified care and revisit the support plan.",
+          "Discourage the person from disclosing concerns to a treatment team."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Withdrawal risks require professional assessment.",
+          "This discourages hope and ignores real progress.",
+          "Correct. Setbacks can identify changing needs.",
+          "Honest communication can help clinicians adjust care."
+        ],
+        "steps": [
+          "Respond without blame.",
+          "Recognize changing risks.",
+          "Encourage prompt clinical follow-up."
+        ],
+        "visual": "Setback → support and reassessment → next steps.",
+        "tutor": "A setback is not a verdict."
+      },
+      {
+        "prompt": "Why can someone in opioid recovery remain at overdose risk if they return to use?",
+        "choices": [
+          "Previous recovery guarantees permanent physical protection.",
+          "Reduced tolerance after a break can raise overdose risk.",
+          "Tolerance remains identical during a break.",
+          "Prior usage history determines future safety."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Recovery does not eliminate all biological risk.",
+          "Correct. Overdose risk can increase after interruption.",
+          "Tolerance can change.",
+          "Past exposure does not reliably establish future safety; tolerance and other circumstances may change."
+        ],
+        "steps": [
+          "Recognize prior reduced exposure.",
+          "Recall tolerance may change.",
+          "Support ongoing care and emergency readiness."
+        ],
+        "visual": "Reduced exposure → changed tolerance → possible higher risk.",
+        "tutor": "Continue to take overdose prevention seriously."
+      },
+      {
+        "prompt": "What is a legitimate role for a peer recovery specialist?",
+        "choices": [
+          "Help navigate community resources and encourage the person’s goals.",
+          "Prescribe and adjust medication without appropriate qualifications.",
+          "Demand that every person follows one fixed recovery style.",
+          "Replace emergency responders in a medical emergency."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Peer support can connect people to resources.",
+          "Prescribing requires qualified professionals.",
+          "Recovery is individualized.",
+          "Emergency care requires trained services."
+        ],
+        "steps": [
+          "Identify the peer support role.",
+          "Recognize clinical and emergency boundaries.",
+          "Respect individual goals."
+        ],
+        "visual": "Peer connection + professional care, with distinct responsibilities.",
+        "tutor": "Peer support is valuable precisely because it complements other care."
+      },
+      {
+        "prompt": "Which example demonstrates supporting purpose?",
+        "choices": [
+          "Ask what creative activity Dana wants to resume and support access.",
+          "Choose a hobby for Dana and require public proof of attendance.",
+          "Remove all responsibilities without considering Dana’s preferences.",
+          "Focus on difficulties rather than strengths."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Purpose reflects person-defined meaningful activity.",
+          "Support should respect autonomy and privacy.",
+          "Purpose is individual and should be discussed.",
+          "Strengths can support long-term wellness."
+        ],
+        "steps": [
+          "Identify a person-defined interest.",
+          "Offer accessible opportunity.",
+          "Encourage recovery support without coercion."
+        ],
+        "visual": "Strength → meaningful activity → purpose.",
+        "tutor": "A person’s goals belong to them."
+      }
+    ],
+    "sources": [
+      {
+        "title": "SAMHSA — About recovery",
+        "url": "https://www.samhsa.gov/substance-use/recovery/about"
+      },
+      {
+        "title": "SAMHSA — What is substance use disorder?",
+        "url": "https://www.samhsa.gov/substance-use/what-is-sud"
+      },
+      {
+        "title": "SAMHSA — Treatment options for substance use disorder",
+        "url": "https://www.samhsa.gov/substance-use/treatment/options"
+      },
+      {
+        "title": "SAMHSA — Find help for recovery",
+        "url": "https://www.samhsa.gov/substance-use/recovery/recoverme/need-help"
+      },
+      {
+        "title": "CDC — Preventing opioid overdose",
+        "url": "https://www.cdc.gov/overdose-prevention/prevention/"
+      },
+      {
+        "title": "SAMHSA — Crisis help",
+        "url": "https://www.samhsa.gov/find-support/in-crisis"
+      },
+      {
+        "title": "SAMHSA — National Helpline",
+        "url": "https://www.samhsa.gov/find-help/helplines/national-helpline"
+      }
+    ]
+  }
+]

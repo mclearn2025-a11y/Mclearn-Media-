@@ -4,7 +4,7 @@
 == intro | Welcome to campus
 Welcome to McLearn Media Learning Headquarters!
 I'm your guide. Hop on the bus, and let's ride across campus together.
-We have nine schools and more than eighty courses. Some are full courses. Others are short introductions to a career, with three classes, a project and a final.
+We have ten schools and more than eighty courses. Some are full courses. Others are short introductions to a career, with three classes, a project and a final.
 Finish a lesson, then test your knowledge. Score 80 percent to pass and open the next one. Try as many times as you like. A perfect score earns Excellence.
 Pause any time. Tap any course to hear what it teaches.
 Ready? Let's roll.
@@ -45,9 +45,8 @@ In {music|Music Production and Creative Business}, you write, record and mix. Yo
 In {publishing|Writing, Publishing and Storytelling}, you outline a book, revise it and get it ready for readers.
 Here, you learn by making something you can finish and share.
 == humanities | School of Humanities and Life
-This is the School of Humanities and Life. Here we study people, faith, history and ourselves.
+This is the School of Humanities and Life. Here we study people, faith and history.
 {black_history|Black History} begins long before slavery, with the first people in Africa, and follows the story to today.
-{autism|Understanding and Living with Autism} is for autistic people, families and anyone who wants to understand.
 {ministry|Ministry and Preaching} builds a foundation for people called to serve.
 {citizenship|Citizenship and Green Card Prep} covers the civics test, English and the forms.
 And {thinking|Thinking Skills} helps you focus, find patterns and solve problems in everyday life.
@@ -61,6 +60,14 @@ There is also {pt|physical therapy}, {ot|occupational therapy}, {ems|emergency m
 Prefer the office? Try {billing_coding|billing and coding} or {health_admin|health administration}.
 And everyone can learn {patient_safety|patient safety}, {bloodborne|bloodborne awareness}, {hipaa|privacy} and {patient_rights|patient rights}.
 These courses help you explore and prepare. Clinical training and licenses come from approved programs and your state.
+== wellness | School of Wellness and Neurodiversity
+Take a slow breath. This is the School of Wellness and Neurodiversity.
+{mental_wellness|Mental Health and Wellness} teaches what wears a mind out, skills for hard days, and how to find care.
+{substance_recovery|Substance Use, Addiction and Recovery} covers the signs, overdose response, treatment, and how to help someone you love.
+It also has a class for people who live with a mental health condition and a substance problem at the same time.
+{autism|Understanding and Living with Autism} is for autistic people, families and anyone who wants to understand.
+In the Wellness Center, you can write a safety plan that stays on your own device.
+This is education, not medical care. If you are in crisis in the United States, call or text nine eight eight, any time.
 == technology | Technology and Digital Careers
 Next, plug in at Technology and Digital Careers.
 Start with {tech_plus|Computer and IT Fundamentals}, a full course that helps you prepare for CompTIA Tech+.
@@ -80,7 +87,7 @@ Need more time? Study Hall has a timer, a to-do list, and a second look at the s
 Homeschool parents can follow a year plan, save each day to their records and look up the rules for their state.
 Families can also learn together. Good places to start are {money_basics|Money Basics}, {black_history|Black History}, {autism|Understanding Autism} and {publishing|Writing and Storytelling}.
 == finish | Pick your first class
-And that's our campus. Nine schools, and one of them has a seat for you.
+And that's our campus. Ten schools, and one of them has a seat for you.
 Tap any school to visit again, or open a course and begin your first lesson today.
 McLearn Media is not an accredited school, and our courses are not college credit. They are here to help you learn, prepare and move forward.
 Learn something. Build something. Move forward. I'll see you in class!
@@ -124,6 +131,8 @@ Learn something. Build something. Move forward. I'll see you in class!
 ~~ music | Music Production | Write, record, arrange and mix a song, then learn about rights and independent release.
 ~~ publishing | Writing and Publishing | Build a writing routine, outline a book, revise it, and prepare it for publication.
 ~~ black_history | Black History | Travel from the first people in Africa, through ancient kingdoms and freedom movements, to today.
+~~ mental_wellness | Mental Health and Wellness | Learn about stress, mood, coping skills, finding care and helping someone in a crisis.
+~~ substance_recovery | Substance Use and Recovery | Learn the signs, what to do in an overdose, how treatment works and how to help someone.
 ~~ autism | Understanding Autism | Learn what autism is, what daily life can be like, and how to give respectful support.
 ~~ ministry | Ministry and Preaching | Learn the foundations of pastoral service, from preparing a message to caring for people.
 ~~ citizenship | Citizenship and Green Card Prep | Study civics and English, and learn how Form N-400 and permanent residence work.

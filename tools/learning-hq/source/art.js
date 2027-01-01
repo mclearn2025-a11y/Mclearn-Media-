@@ -229,6 +229,14 @@ const COVERS = {
     <g ${WS} stroke-width="5" opacity=".6"><path d="M60 170c30-14 70-14 100 0 30-14 70-14 100 0"/><path d="M160 170v-40"/></g>
     <g ${W} opacity=".35"><rect x="290" y="96" width="70" height="80" rx="6"/></g>
     <g ${WS} stroke-width="3" opacity=".7"><path d="M304 116h42M304 130h42M304 144h30"/></g>`},
+  mental_wellness:{c:['#12464d', '#3b8f8a'], a:'#ffd36e', code:'McLearn Original', art:a => `
+    <path d="M196 52a62 62 0 0 0-62 62c0 20 8 34 20 44v24h64v-18h18c8 0 12-5 12-12v-22l14-4-14-30c-2-26-24-44-52-44z" fill="none" ${W}/>
+    <path d="M190 138c-20-12-30-22-30-34a15 15 0 0 1 30-5 15 15 0 0 1 30 5c0 12-10 22-30 34z" fill="${a}"/>
+    <path d="M288 176c0-34 14-54 42-62M300 150c-14-2-24-10-28-24 16 0 26 8 28 24zM312 130c2-16 10-26 26-30 2 16-8 28-26 30z" fill="none" ${W}/>`},
+  substance_recovery:{c:['#23345c', '#4c6fb0'], a:'#8fe3c0', code:'McLearn Original', art:a => `
+    <path d="M40 176h320" ${W}/><path d="M70 176c40-4 60-30 96-34s60-34 96-40 56-26 72-50" fill="none" stroke="${a}" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="336" cy="50" r="22" fill="#ffd36e"/><path d="M336 18v-8M336 90v-8M304 50h-8M376 50h-8" ${W}/>
+    <g fill="#fff"><circle cx="146" cy="104" r="12"/><path d="M130 146c0-20 6-28 16-28s16 8 16 28z"/><circle cx="184" cy="92" r="12"/><path d="M168 138c0-22 6-32 16-32s16 8 16 26z"/></g><path d="M158 124l14-8" stroke="${a}" stroke-width="6" stroke-linecap="round"/>`},
   autism:{c:['#0f2f4a','#2a7f9e'], a:'#ffd36e', code:'McLearn Original', art:a => `
     <g fill="none" stroke-width="12" stroke-linecap="round" opacity=".95">
       <path d="M200 100c-30-46-96-46-96 0s66 46 96 0 96-46 96 0-66 46-96 0" stroke="${a}"/>

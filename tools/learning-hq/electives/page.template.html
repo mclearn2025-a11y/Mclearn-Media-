@@ -47,4 +47,5 @@ function klass(c,i){const b=first(c,i);if(b>=0)return lock(c,i,b);const k=c.id+"
 function route(){const[a,b]=decodeURIComponent(location.hash.slice(1)).split("/");if(a==="m")return;const c=D.find(x=>x.id===a);if(!c)return home();b!==undefined&&/^[0-3]$/.test(b)?klass(c,+b):over(c)}
 document.addEventListener("submit",async e=>{const g=e.target;if(!g.dataset||!g.dataset.mlg)return;e.preventDefault();const key=g.dataset.mlg.slice(10),[id,i]=key.split("/"),c=D.find(x=>x.id===id),d=Object.fromEntries(new FormData(g)),r=await MLGate.add({scope:"electives",key,title:c.t+": "+(i==="3"?"Final":"Class "+(+i+1)),learner:read(APP).name||"",by:d.by,role:d.role,why:d.why},d.pin);if(r){g.querySelector(".mlg-msg").textContent=r;g.elements.pin.value="";return}route()});
 addEventListener("hashchange",route);route();
-}</script></body></html>
+}</script><script src="access.js" defer></script>
+</body></html>
