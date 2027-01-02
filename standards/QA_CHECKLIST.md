@@ -19,8 +19,8 @@ Pass = **95 or more out of 100 and zero critical failures.** Points need evidenc
 | Accessibility | 15 | Automated scan clean; keyboard, screen reader, zoom to 200%, captions and contrast checked | | |
 | Security and privacy | 15 | No secrets; permissions checked on the server; least data collected | | |
 | Content accuracy | 10 | Facts sourced; spelling and contact details right | | |
-| Devices | 10 | iPhone, iPad, Chromebook, desktop | | |
-| Speed and offline | 10 | Loads well on a phone; offline behavior tested | | |
+| Devices | 10 | iPhone, iPad, Chromebook, desktop; 320 px width, both orientations, no sideways page scrolling | | |
+| Speed and offline | 10 | Loads well on a phone; installs; tested with the connection off; update replaces the old version | | |
 | Brand and design | 5 | Tokens used; clear, uncluttered, consistent | | |
 | Recovery | 5 | Backup made; undo steps tested | | |
 | IP and ownership | 5 | Sources and licences recorded | | |

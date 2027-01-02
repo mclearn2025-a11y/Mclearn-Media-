@@ -40,7 +40,11 @@ Covers Learning Headquarters, Communara, McLearn Arena, McLearn Media Central, m
 
 ### 4. Architecture
 - Apps **should** work offline where the feature allows it, and **must** tell the user when something needs a connection.
-- Prefer one web codebase that installs on phones, tablets and computers.
+- Prefer one web codebase that installs on phones, tablets and computers as a progressive web app (PWA).
+- An installable app **must** have a web manifest, a service worker, real icons, and an offline page or offline main screen.
+- The service worker **must** use a new cache version for each release, clear only its own old caches, and never cache sign-in, payment or private replies.
+- Work done offline **must** be kept on the device and synced later without overwriting newer saved data.
+- Offline behavior **must** be tested with the connection turned off, not assumed.
 - Changes **must** be additive and keep existing features, links and saved data working.
 
 ### 5. Cost
@@ -59,7 +63,11 @@ Follow `IP_POLICY.md`.
 ### 8. Deployment
 Follow `DEPLOYMENT_POLICY.md`. Tests come first, then approval, then release, then a live check.
 
-### 9. Compatibility
+### 9. Responsive design and compatibility
+- Layouts **must** work from 320 pixels wide to a large desktop, in portrait and landscape, with no sideways scrolling of the page. Wide tables and maps may scroll inside their own box.
+- Text **must** stay readable and usable at 200% zoom. Never block pinch-zoom.
+- Touch targets **should** be 44 by 44 pixels and **must** be at least 24 by 24 or meet a WCAG 2.2 spacing exception.
+- Content **must not** hide behind a phone's notch, home bar or on-screen keyboard.
 **Must** be checked on iPhone, iPad, Chromebook and desktop. State which were real devices and which were simulated.
 
 ### 10. Business growth and innovation
