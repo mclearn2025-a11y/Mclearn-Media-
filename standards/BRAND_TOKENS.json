@@ -1,0 +1,25 @@
+{
+  "name": "McLearn Media brand tokens",
+  "version": "1.0.0-draft",
+  "status": "Pending approval by Michael McLaurin",
+  "sources": "Burgundy, paper and ink from Learning HQ campus.css; rose gold and white gold from McLearn Arena. Arena and Learning HQ already use these values.",
+  "exempt": ["Client projects", "Communara word-type colors", "Right, wrong and warning colors", "Approved designs until a recolor is approved"],
+  "color": {
+    "burgundy": { "deep": "#3c0d19", "dark": "#5a1426", "base": "#7a1f38" },
+    "roseGold": { "light": "#dfa6af", "base": "#b76e79", "dark": "#9b545f" },
+    "whiteGold": { "light": "#f7f6f4", "base": "#e8e6e1", "dark": "#d5d2cb" },
+    "neutral": { "paper": "#fbf8f2", "ink": "#2b1119", "muted": "#664850" }
+  },
+  "pairs": [
+    { "use": "Body text", "text": "neutral.ink", "background": "neutral.paper", "min": 4.5 },
+    { "use": "Secondary text", "text": "neutral.muted", "background": "neutral.paper", "min": 4.5 },
+    { "use": "Main button", "text": "whiteGold.light", "background": "burgundy.base", "min": 4.5 },
+    { "use": "Burgundy heading or link", "text": "burgundy.base", "background": "neutral.paper", "min": 4.5 },
+    { "use": "Text on dark header", "text": "whiteGold.base", "background": "burgundy.deep", "min": 4.5 },
+    { "use": "Rose-gold accent text on dark", "text": "roseGold.light", "background": "burgundy.deep", "min": 4.5 },
+    { "use": "Small rose-gold text on paper", "text": "roseGold.dark", "background": "neutral.paper", "min": 4.5 },
+    { "use": "Rose-gold lines and icons on paper", "text": "roseGold.base", "background": "neutral.paper", "min": 3.0 }
+  ],
+  "rules": ["Do not use roseGold.base for small text on a light background.", "White gold on paper is decoration only, never text."],
+  "contact": { "email": "Mclearn2025@gmail.com", "phone": "601-808-9559" }
+}

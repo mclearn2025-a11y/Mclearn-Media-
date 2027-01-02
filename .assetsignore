@@ -15,3 +15,7 @@ plan
 drafts
 .env*
 .dev.vars
+standards
+.agents
+.claude
+.gemini
