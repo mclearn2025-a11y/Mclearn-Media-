@@ -1,0 +1,5 @@
+Loudness per chapter, widescreen WAV master (EBU R128 integrated LUFS / true peak dBTP / loudness range LU)
+CH1_WHO_GOT_YOUR_BACK        5.00-  324.17 s  I  -15.8 LUFS  TP  -2.2 dBTP  LRA  7.5 LU
+CH2_WHO_AM_I               325.17-  524.23 s  I  -15.6 LUFS  TP  -3.0 dBTP  LRA  4.5 LU
+CH3_I_CANT_TELL            525.23-  769.00 s  I  -15.4 LUFS  TP  -3.6 dBTP  LRA  5.5 LU
+CH4_WORDS_DONT_WEIGH       770.00-  982.47 s  I  -14.3 LUFS  TP  -0.4 dBTP  LRA  4.1 LU

@@ -1,0 +1,188 @@
+{
+ "title": "The Weight of Truth - Review Assembly v2",
+ "cache": "cache",
+ "segments": [
+  {
+   "id": "SEQ01_SUV_APPROACH",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 6.5,
+   "note": "Operation 100-C2 SEQ01 - Gemini animation; placeholder 1 s black until the clip arrives"
+  },
+  {
+   "id": "SEQ02_SUV_CONVERSATION",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 40,
+   "note": "Operation 100-C2 SEQ02 - Gemini animation; placeholder 1 s black until the clip arrives"
+  },
+  {
+   "id": "SEQ03_STUDIO_ARRIVAL",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 10,
+   "note": "Operation 100-C2 SEQ03 - Gemini animation; placeholder 1 s black until the clip arrives"
+  },
+  {
+   "id": "SEQ04_THEATER_ENTRANCE",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 12.5,
+   "note": "Operation 100-C2 SEQ04 - Gemini animation; placeholder 1 s black until the clip arrives"
+  },
+  {
+   "id": "SEQ05_SCREENING_BEGINS",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 10,
+   "note": "Operation 100-C2 SEQ05 - Gemini animation; placeholder 1 s black until the clip arrives"
+  },
+  {
+   "id": "CH1_WHO_GOT_YOUR_BACK",
+   "video": "Who_Got_Your_Back_Restaurant.mp4",
+   "frames": 9575,
+   "fit": "blurfill",
+   "audio_override": {
+    "file": "MP_Ch1_Opening_24s_v2_dialogue_dewhistled.wav",
+    "until_s": 24.0
+   },
+   "note": "Exact original Ch1 (SHA 552f4e92...), complete and uninterrupted; first 24 s dialogue cleaned (v2, 0-sample sync)"
+  },
+  {
+   "id": "SEQ06_CH1_TO_CH2",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 35,
+   "note": "Transition Ch1->Ch2 dialogue scene; concealed figure only"
+  },
+  {
+   "id": "CH2_WHO_AM_I",
+   "video": "MP_Who_Am_I_Remastered_Mclearn_Media_Production_Master.mp4",
+   "frames": 5972,
+   "fit": "pad",
+   "per_edition": {
+    "vertical": {
+     "video": "MP_Ch2_Who_Am_I_Lyric_9x16_v2.mp4",
+     "frames": 5970
+    },
+    "phone": {
+     "video": "MP_Ch2_Who_Am_I_Lyric_9x16_v2.mp4",
+     "frames": 5970
+    }
+   },
+   "note": "Owner production master (widescreen) / Claude v2 9x16 (vertical); reveal inside \"\u2026\" (first skin song 178.60 s)"
+  },
+  {
+   "id": "SEQ07_CH2_TO_CH3",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 35,
+   "note": "Transition Ch2->Ch3 hallway dialogue scene"
+  },
+  {
+   "id": "CH3_I_CANT_TELL",
+   "video": "MP_Ch3_I_Cant_Tell_71shot_REFCAST_OFFICIAL_LYRICS_16x9_1080p.mp4",
+   "frames": 7313,
+   "fit": "pad",
+   "per_edition": {
+    "vertical": {
+     "video": "MP_Ch3_I_Cant_Tell_71shot_REFCAST_OFFICIAL_LYRICS_9x16_1080x1920_v2.mp4"
+    },
+    "phone": {
+     "video": "MP_Ch3_I_Cant_Tell_71shot_REFCAST_OFFICIAL_LYRICS_9x16_1080x1920_v2.mp4"
+    }
+   },
+   "note": "Per Operation 100-C3: x2 (221.88 s) official. 12 s SUV prelude + song at film +12.000 s (measured, no drift) + tail; 71-shot reference-cast edition with official lyrics. CONFLICTS with Order 033 (207.28 s) - owner to confirm; swap = change this one segment."
+  },
+  {
+   "id": "SEQ08_CH3_TO_CH4",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 35,
+   "note": "Transition Ch3->Ch4 executive lounge + receipt"
+  },
+  {
+   "id": "CH4_WORDS_DONT_WEIGH",
+   "video": "MP_Ch4_Words_Dont_Weigh_OFFICIAL_LYRICS_16x9.mp4",
+   "frames": 6374,
+   "fit": "pad",
+   "per_edition": {
+    "vertical": {
+     "video": "MP_Ch4_Words_Dont_Weigh_OFFICIAL_LYRICS_9x16.mp4"
+    },
+    "phone": {
+     "video": "MP_Ch4_Words_Dont_Weigh_OFFICIAL_LYRICS_9x16.mp4"
+    }
+   },
+   "note": "Version A (2c245bbc...), 0.0 ms vs song; 6,374 frames"
+  },
+  {
+   "id": "SEQ09_FINAL_SCENE",
+   "type": "slot",
+   "clip": null,
+   "placeholder_seconds": 1.0,
+   "target_seconds": 37.5,
+   "note": "Final scene, drive away at sunrise"
+  },
+  {
+   "id": "CLOSING_CREDITS",
+   "video": "MP_Weight_of_Truth_Closing_Credits_v4_16x9_1920x1080.mp4",
+   "frames": 1200,
+   "fit": "pad",
+   "per_edition": {
+    "vertical": {
+     "video": "MP_Weight_of_Truth_Closing_Credits_v4_9x16_1080x1920.mp4"
+    },
+    "phone": {
+     "video": "MP_Weight_of_Truth_Closing_Credits_v4_9x16_1080x1920.mp4"
+    }
+   },
+   "note": "Claude credits v4 (ChatGPT 15 s alternative exists - owner picks)"
+  }
+ ],
+ "editions": [
+  {
+   "name": "widescreen",
+   "size": [
+    1920,
+    1080
+   ],
+   "filename": "MP_The_Weight_of_Truth_Review_Assembly_v2_16x9_1920x1080.mp4",
+   "wav_master": true
+  },
+  {
+   "name": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "filename": "MP_The_Weight_of_Truth_Review_Assembly_v2_9x16_1080x1920.mp4",
+   "wav_master": true
+  },
+  {
+   "name": "phone",
+   "size": [
+    1080,
+    1920
+   ],
+   "filename": "MP_The_Weight_of_Truth_Review_Assembly_v2_Phone_720x1280.mp4",
+   "abitrate": "160k",
+   "reencode": {
+    "size": [
+     720,
+     1280
+    ],
+    "crf": 24,
+    "maxrate": "2500k"
+   }
+  }
+ ]
+}

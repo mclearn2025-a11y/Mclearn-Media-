@@ -1,0 +1,275 @@
+{
+ "edition": "phone",
+ "file": "MP_The_Weight_of_Truth_Review_Assembly_v2_Phone_720x1280.mp4",
+ "checks": {
+  "1_metadata": {
+   "video": "h264 720x1280 30/1 yuv420p",
+   "audio": "aac 48000 Hz 2 ch",
+   "duration_s": 1023.4,
+   "faststart": true,
+   "sha256": "9fd8f9f2def002a0671e3a71a0d173e8368dca0921fb99d631e200f11caa1754",
+   "sha256_matches_manifest": true
+  },
+  "1_full_decode": "PASS",
+  "2_length": {
+   "frames": 30702,
+   "expected": 30702,
+   "audio_s": 1023.4,
+   "expected_s": 1023.4,
+   "result": "PASS"
+  },
+  "3_audio_continuity": [
+   {
+    "segment": "CH1_WHO_GOT_YOUR_BACK",
+    "at_s": 63.83,
+    "lag_samples_48k": 0,
+    "offset_ms": 0.0,
+    "r": 0.9967,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH1_WHO_GOT_YOUR_BACK",
+    "at_s": 159.58,
+    "lag_samples_48k": 0,
+    "offset_ms": 0.0,
+    "r": 0.99837,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH1_WHO_GOT_YOUR_BACK",
+    "at_s": 287.25,
+    "lag_samples_48k": 0,
+    "offset_ms": 0.0,
+    "r": 0.99951,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH2_WHO_AM_I",
+    "at_s": 39.8,
+    "lag_samples_48k": -2,
+    "offset_ms": -0.042,
+    "r": 0.99472,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH2_WHO_AM_I",
+    "at_s": 99.5,
+    "lag_samples_48k": -2,
+    "offset_ms": -0.042,
+    "r": 0.99843,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH2_WHO_AM_I",
+    "at_s": 179.1,
+    "lag_samples_48k": -2,
+    "offset_ms": -0.042,
+    "r": 0.99826,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH3_I_CANT_TELL",
+    "at_s": 48.75,
+    "lag_samples_48k": -2,
+    "offset_ms": -0.042,
+    "r": 0.99785,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH3_I_CANT_TELL",
+    "at_s": 121.88,
+    "lag_samples_48k": -2,
+    "offset_ms": -0.042,
+    "r": 0.99797,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH3_I_CANT_TELL",
+    "at_s": 219.39,
+    "lag_samples_48k": -2,
+    "offset_ms": -0.042,
+    "r": 0.99812,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH4_WORDS_DONT_WEIGH",
+    "at_s": 42.49,
+    "lag_samples_48k": 2,
+    "offset_ms": 0.042,
+    "r": 0.9965,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH4_WORDS_DONT_WEIGH",
+    "at_s": 106.23,
+    "lag_samples_48k": 2,
+    "offset_ms": 0.042,
+    "r": 0.99675,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH4_WORDS_DONT_WEIGH",
+    "at_s": 191.22,
+    "lag_samples_48k": 2,
+    "offset_ms": 0.042,
+    "r": 0.99796,
+    "result": "FAIL"
+   }
+  ],
+  "4_joints": [
+   {
+    "at_s": 1.0,
+    "into": "SEQ02_SUV_CONVERSATION",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 2.0,
+    "into": "SEQ03_STUDIO_ARRIVAL",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 3.0,
+    "into": "SEQ04_THEATER_ENTRANCE",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 4.0,
+    "into": "SEQ05_SCREENING_BEGINS",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 5.0,
+    "into": "CH1_WHO_GOT_YOUR_BACK",
+    "step": 0,
+    "local_p99_step": 11,
+    "result": "PASS"
+   },
+   {
+    "at_s": 324.1667,
+    "into": "SEQ06_CH1_TO_CH2",
+    "step": 7,
+    "local_p99_step": 34,
+    "result": "PASS"
+   },
+   {
+    "at_s": 325.1667,
+    "into": "CH2_WHO_AM_I",
+    "step": 49,
+    "local_p99_step": 1424,
+    "result": "PASS"
+   },
+   {
+    "at_s": 524.1667,
+    "into": "SEQ07_CH2_TO_CH3",
+    "step": 8,
+    "local_p99_step": 30,
+    "result": "PASS"
+   },
+   {
+    "at_s": 525.1667,
+    "into": "CH3_I_CANT_TELL",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 768.9333,
+    "into": "SEQ08_CH3_TO_CH4",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 769.9333,
+    "into": "CH4_WORDS_DONT_WEIGH",
+    "step": 1,
+    "local_p99_step": 11,
+    "result": "PASS"
+   },
+   {
+    "at_s": 982.4,
+    "into": "SEQ09_FINAL_SCENE",
+    "step": 2,
+    "local_p99_step": 7,
+    "result": "PASS"
+   },
+   {
+    "at_s": 983.4,
+    "into": "CLOSING_CREDITS",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   }
+  ],
+  "5_black": {
+   "spans": [
+    {
+     "from": 0.0,
+     "to": 5.0,
+     "allowed": true
+    },
+    {
+     "from": 324.17,
+     "to": 325.17,
+     "allowed": true
+    },
+    {
+     "from": 524.17,
+     "to": 525.17,
+     "allowed": true
+    },
+    {
+     "from": 768.93,
+     "to": 769.93,
+     "allowed": true
+    },
+    {
+     "from": 982.4,
+     "to": 984.03,
+     "allowed": true
+    }
+   ],
+   "result": "PASS"
+  },
+  "5_freeze": {
+   "spans": [
+    {
+     "from": 0.0,
+     "to": 5.0,
+     "allowed": true
+    }
+   ],
+   "result": "PASS"
+  },
+  "6_ch2_reveal_gate": {
+   "lyric_onset_movie_s": 503.307,
+   "frames": [
+    "phone_ch2_reveal_before.jpg",
+    "phone_ch2_reveal_onset.jpg",
+    "phone_ch2_reveal_owner_reveal.jpg",
+    "phone_ch2_reveal_after.jpg"
+   ],
+   "note": "no face may be visible in the \"before\" frame; human look required"
+  },
+  "7_captions": {
+   "cues": 215,
+   "cues_crossing_a_segment_edge": 0,
+   "result": "PASS"
+  }
+ },
+ "technical_pass": false,
+ "human_review_required": [
+  "listening",
+  "Ch2 reveal frames",
+  "device playback",
+  "creative approval"
+ ]
+}

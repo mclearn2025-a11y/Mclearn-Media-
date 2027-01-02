@@ -1,0 +1,273 @@
+{
+ "edition": "widescreen",
+ "file": "MP_The_Weight_of_Truth_Review_Assembly_v2_16x9_1920x1080.mp4",
+ "checks": {
+  "1_metadata": {
+   "video": "h264 1920x1080 30/1 yuv420p",
+   "audio": "aac 48000 Hz 2 ch",
+   "duration_s": 1023.466667,
+   "faststart": true,
+   "sha256": "15e9d331d8d110779bff13a5ae2bac825538c22fbb6727e58cc265153691e894",
+   "sha256_matches_manifest": true
+  },
+  "1_full_decode": "PASS",
+  "2_length": {
+   "frames": 30704,
+   "expected": 30704,
+   "audio_s": 1023.466,
+   "expected_s": 1023.4667,
+   "result": "PASS"
+  },
+  "3_audio_continuity": [
+   {
+    "segment": "CH1_WHO_GOT_YOUR_BACK",
+    "at_s": 63.83,
+    "offset_ms": 0.0,
+    "r": 0.99981,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH1_WHO_GOT_YOUR_BACK",
+    "at_s": 159.58,
+    "offset_ms": 0.0,
+    "r": 0.99982,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH1_WHO_GOT_YOUR_BACK",
+    "at_s": 287.25,
+    "offset_ms": 0.0,
+    "r": 0.99986,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH2_WHO_AM_I",
+    "at_s": 39.81,
+    "offset_ms": 0.0,
+    "r": 0.98248,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH2_WHO_AM_I",
+    "at_s": 99.53,
+    "offset_ms": 0.0,
+    "r": 0.98486,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH2_WHO_AM_I",
+    "at_s": 179.16,
+    "offset_ms": 0.0,
+    "r": 0.98606,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH3_I_CANT_TELL",
+    "at_s": 48.75,
+    "offset_ms": 0.0,
+    "r": 0.97867,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH3_I_CANT_TELL",
+    "at_s": 121.88,
+    "offset_ms": 0.0,
+    "r": 0.97372,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH3_I_CANT_TELL",
+    "at_s": 219.39,
+    "offset_ms": 0.0,
+    "r": 0.96534,
+    "result": "FAIL"
+   },
+   {
+    "segment": "CH4_WORDS_DONT_WEIGH",
+    "at_s": 42.49,
+    "offset_ms": 0.0,
+    "r": 0.99973,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH4_WORDS_DONT_WEIGH",
+    "at_s": 106.23,
+    "offset_ms": 0.0,
+    "r": 0.99978,
+    "result": "PASS"
+   },
+   {
+    "segment": "CH4_WORDS_DONT_WEIGH",
+    "at_s": 191.22,
+    "offset_ms": 0.0,
+    "r": 0.99969,
+    "result": "PASS"
+   }
+  ],
+  "4_joints": [
+   {
+    "at_s": 1.0,
+    "into": "SEQ02_SUV_CONVERSATION",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 2.0,
+    "into": "SEQ03_STUDIO_ARRIVAL",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 3.0,
+    "into": "SEQ04_THEATER_ENTRANCE",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 4.0,
+    "into": "SEQ05_SCREENING_BEGINS",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 5.0,
+    "into": "CH1_WHO_GOT_YOUR_BACK",
+    "step": 0,
+    "local_p99_step": 11,
+    "result": "PASS"
+   },
+   {
+    "at_s": 324.1667,
+    "into": "SEQ06_CH1_TO_CH2",
+    "step": 5,
+    "local_p99_step": 33,
+    "result": "PASS"
+   },
+   {
+    "at_s": 325.1667,
+    "into": "CH2_WHO_AM_I",
+    "step": 1,
+    "local_p99_step": 1499,
+    "result": "PASS"
+   },
+   {
+    "at_s": 524.2333,
+    "into": "SEQ07_CH2_TO_CH3",
+    "step": 0,
+    "local_p99_step": 15,
+    "result": "PASS"
+   },
+   {
+    "at_s": 525.2333,
+    "into": "CH3_I_CANT_TELL",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 769.0,
+    "into": "SEQ08_CH3_TO_CH4",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   },
+   {
+    "at_s": 770.0,
+    "into": "CH4_WORDS_DONT_WEIGH",
+    "step": 6,
+    "local_p99_step": 11,
+    "result": "PASS"
+   },
+   {
+    "at_s": 982.4667,
+    "into": "SEQ09_FINAL_SCENE",
+    "step": 1,
+    "local_p99_step": 7,
+    "result": "PASS"
+   },
+   {
+    "at_s": 983.4667,
+    "into": "CLOSING_CREDITS",
+    "step": 0,
+    "local_p99_step": 1,
+    "result": "PASS"
+   }
+  ],
+  "5_black": {
+   "spans": [
+    {
+     "from": 0.0,
+     "to": 5.0,
+     "allowed": false
+    },
+    {
+     "from": 324.17,
+     "to": 325.17,
+     "allowed": true
+    },
+    {
+     "from": 524.23,
+     "to": 525.23,
+     "allowed": true
+    },
+    {
+     "from": 769.0,
+     "to": 770.0,
+     "allowed": true
+    },
+    {
+     "from": 982.47,
+     "to": 984.2,
+     "allowed": false
+    },
+    {
+     "from": 1022.83,
+     "to": 1023.43,
+     "allowed": false
+    }
+   ],
+   "result": "REVIEW"
+  },
+  "5_freeze": {
+   "spans": [
+    {
+     "from": 0.0,
+     "to": 5.0,
+     "allowed": false
+    },
+    {
+     "from": 513.17,
+     "to": 522.57,
+     "allowed": false
+    }
+   ],
+   "result": "REVIEW (held shots may be intended)"
+  },
+  "6_ch2_reveal_gate": {
+   "lyric_onset_movie_s": 503.307,
+   "frames": [
+    "widescreen_ch2_reveal_before.jpg",
+    "widescreen_ch2_reveal_onset.jpg",
+    "widescreen_ch2_reveal_owner_reveal.jpg",
+    "widescreen_ch2_reveal_after.jpg"
+   ],
+   "note": "no face may be visible in the \"before\" frame; human look required"
+  },
+  "7_captions": {
+   "cues": 215,
+   "cues_crossing_a_segment_edge": 0,
+   "result": "PASS"
+  }
+ },
+ "technical_pass": false,
+ "human_review_required": [
+  "listening",
+  "Ch2 reveal frames",
+  "device playback",
+  "creative approval"
+ ]
+}
