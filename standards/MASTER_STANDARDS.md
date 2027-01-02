@@ -53,7 +53,7 @@ Covers Learning Headquarters, Communara, McLearn Arena, McLearn Media Central, m
 
 ### 6. Security and privacy
 - Secrets **must not** be in code, chat, logs or documents. Use the host's secret storage.
-- If a secret is exposed, treat it as stolen: replace it, then remove it.
+- If a secret is exposed, treat it as stolen. Stop, tell Michael right away, and do not repeat the secret anywhere. He approves the replacement, or makes it himself; then the old one is turned off. An AI agent **must not** change a credential on its own, even in an emergency.
 - Collect the least personal data possible. Children's data needs extra care and legal review before new collection.
 - Server code **must** check permission. Hiding a button is not security.
 

@@ -41,7 +41,10 @@ if 'standards/BRAND_TOKENS.json' in text:
 pts = [int(x) for x in re.findall(r'^\| [^*|]+ \| (\d+) \|', text.get('standards/QA_CHECKLIST.md', ''), re.M)]
 if sum(pts) != 100: errors.append(f'QA points total {sum(pts)}, not 100')
 ig = os.path.join(ROOT, '.assetsignore')
-if os.path.exists(ig):
+SITE = [f for f in ('wrangler.toml', 'wrangler.jsonc', 'wrangler.json', '_headers', '_redirects') if os.path.exists(os.path.join(ROOT, f))]
+if not os.path.exists(ig):
+    if SITE: errors.append(f'.assetsignore is missing but this repository publishes a website ({SITE[0]} found)')
+else:
     have = {l.strip().rstrip('/') for l in open(ig, encoding='utf-8')}
     for d in ('standards', '.agents', '.claude', '.gemini', '*.md'):
         if d not in have: errors.append(f'.assetsignore does not exclude {d}')

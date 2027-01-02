@@ -1,0 +1,17 @@
+# Checks the McLearn Media standards files. Free on a public repository. Reads files only: no secrets, no deployment.
+name: McLearn standards check
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  standards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -I standards/check_standards.py
